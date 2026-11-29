@@ -52,7 +52,7 @@
    "first_seen": "2026-11-28T18:10:26+09:00",
    "flag": 11,
    "id": "pre1h:35086:2026-11-28",
-   "last_seen": "2026-11-29T19:59:10+09:00",
+   "last_seen": "2026-11-29T20:00:42+09:00",
    "last_stricter_date": "2024-07-25",
    "latitude": 38.8117,
    "local_rank": null,
@@ -353,7 +353,7 @@
    "first_seen": "2026-11-29T09:30:35+09:00",
    "flag": 11,
    "id": "pre24h:48066:2026-11-29",
-   "last_seen": "2026-11-29T19:59:10+09:00",
+   "last_seen": "2026-11-29T20:00:42+09:00",
    "last_stricter_date": null,
    "latitude": 36.875,
    "local_rank": null,
@@ -2152,8 +2152,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-11-29T19:59:10+09:00",
- "runs": 10159,
+ "last_run": "2026-11-29T20:00:42+09:00",
+ "runs": 10160,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
