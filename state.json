@@ -52,7 +52,7 @@
    "first_seen": "2026-11-28T18:10:26+09:00",
    "flag": 11,
    "id": "pre1h:35086:2026-11-28",
-   "last_seen": "2026-11-29T09:20:26+09:00",
+   "last_seen": "2026-11-29T09:30:35+09:00",
    "last_stricter_date": "2024-07-25",
    "latitude": 38.8117,
    "local_rank": null,
@@ -343,6 +343,60 @@
    "top3": [],
    "unit": "mm",
    "value": 76.0,
+   "years_since": null
+  },
+  "pre24h:48066:2026-11-29": {
+   "date": "2026-11-29",
+   "elevation": 313,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-11-29T09:30:35+09:00",
+   "flag": 11,
+   "id": "pre24h:48066:2026-11-29",
+   "last_seen": "2026-11-29T09:30:35+09:00",
+   "last_stricter_date": null,
+   "latitude": 36.875,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 138.375,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre24h",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "飯山市",
+   "name": "飯山",
+   "notifiable": true,
+   "notified_at": "2026-11-29T09:30:35+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "長野県",
+   "pref_full": "長野県",
+   "prev": null,
+   "prev_monthly": {
+    "date": "2021-11-28",
+    "value": 53.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "タイ記録",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "48066",
+   "stats_period": null,
+   "stats_start": 1976,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST_TIE"
+   ],
+   "time": "09:10",
+   "top3": [],
+   "unit": "mm",
+   "value": 53.0,
    "years_since": null
   },
   "pre24h:91107:2026-11-27": {
@@ -2094,8 +2148,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-11-29T09:20:26+09:00",
- "runs": 10094,
+ "last_run": "2026-11-29T09:30:35+09:00",
+ "runs": 10095,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -2115,23 +2169,23 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 29 Nov 2026 00:00:47 GMT",
-   "last_success": "2026-11-29T09:10:27+09:00",
-   "source_time": "2026-11-29T08:40"
+   "last_modified": "Sun, 29 Nov 2026 00:20:47 GMT",
+   "last_success": "2026-11-29T09:30:35+09:00",
+   "source_time": "2026-11-29T09:00"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 29 Nov 2026 00:00:45 GMT",
-   "last_success": "2026-11-29T09:10:28+09:00",
-   "source_time": "2026-11-29T08:40"
+   "last_modified": "Sun, 29 Nov 2026 00:20:45 GMT",
+   "last_success": "2026-11-29T09:30:37+09:00",
+   "source_time": "2026-11-29T09:00"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 29 Nov 2026 00:00:45 GMT",
-   "last_success": "2026-11-29T08:30:37+09:00",
-   "source_time": "2026-11-29T08:00"
+   "last_modified": "Sun, 29 Nov 2026 00:20:45 GMT",
+   "last_success": "2026-11-29T09:30:38+09:00",
+   "source_time": "2026-11-29T09:00"
   },
   "snc00": {
    "etag": "",
