@@ -6,8 +6,6 @@
 "pending": {},
 "topics": {},
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261126072738_0_VPFJ50_473000.xml": "2026-11-26T07:30:37.347946+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261126072934_0_VPCJ50_471000.xml": "2026-11-26T07:30:37.347946+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261126181514_0_VXWW50_471000.xml": "2026-11-26T18:20:37.542892+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261126183838_0_VPFJ50_471000.xml": "2026-11-26T18:40:27.663542+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261126184300_0_VXWW50_471000.xml": "2026-11-26T18:50:28.068449+00:00",
