@@ -32,6 +32,60 @@
   "2026-11-29": true
  },
  "events": {
+  "pre1h:13311:2026-12-01": {
+   "date": "2026-12-01",
+   "elevation": 20,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-12-01T02:50:27+09:00",
+   "flag": 12,
+   "id": "pre1h:13311:2026-12-01",
+   "last_seen": "2026-12-01T02:50:27+09:00",
+   "last_stricter_date": null,
+   "latitude": 43.8483,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 141.51,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre1h",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "増毛郡増毛町",
+   "name": "増毛",
+   "notifiable": true,
+   "notified_at": "2026-12-01T02:50:27+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "北海道",
+   "pref_full": "北海道 留萌地方",
+   "prev": null,
+   "prev_monthly": {
+    "date": "1983-12-17",
+    "value": 9.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "タイ記録",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "13311",
+   "stats_period": null,
+   "stats_start": 1978,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST_TIE"
+   ],
+   "time": "02:30",
+   "top3": [],
+   "unit": "mm",
+   "value": 9.0,
+   "years_since": null
+  },
   "pre1h:35086:2026-11-28": {
    "date": "2026-11-28",
    "elevation": 22,
@@ -341,7 +395,7 @@
    "first_seen": "2026-12-01T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:32407:2026-12-01",
-   "last_seen": "2026-12-01T02:40:27+09:00",
+   "last_seen": "2026-12-01T02:50:27+09:00",
    "last_stricter_date": null,
    "latitude": 39.7067,
    "local_rank": null,
@@ -386,10 +440,10 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "02:20",
+   "time": "02:30",
    "top3": [],
    "unit": "mm",
-   "value": 65.0,
+   "value": 66.0,
    "years_since": null
   },
   "pre24h:32451:2026-12-01": {
@@ -400,7 +454,7 @@
    "first_seen": "2026-12-01T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:32451:2026-12-01",
-   "last_seen": "2026-12-01T02:40:27+09:00",
+   "last_seen": "2026-12-01T02:50:27+09:00",
    "last_stricter_date": null,
    "latitude": 39.615,
    "local_rank": null,
@@ -445,7 +499,7 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "02:20",
+   "time": "02:30",
    "top3": [],
    "unit": "mm",
    "value": 56.0,
@@ -875,7 +929,7 @@
    "first_seen": "2026-11-30T07:10:26+09:00",
    "flag": 11,
    "id": "tmin:67151:2026-11-30",
-   "last_seen": "2026-12-01T02:40:27+09:00",
+   "last_seen": "2026-12-01T02:50:27+09:00",
    "last_stricter_date": "2025-02-25",
    "latitude": 34.7683,
    "local_rank": null,
@@ -1054,8 +1108,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-01T02:40:27+09:00",
- "runs": 10347,
+ "last_run": "2026-12-01T02:50:27+09:00",
+ "runs": 10348,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -1075,33 +1129,33 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 17:30:51 GMT",
-   "last_success": "2026-12-01T02:30:38+09:00",
-   "source_time": "2026-12-01T02:00"
+   "last_modified": "Mon, 30 Nov 2026 17:40:53 GMT",
+   "last_success": "2026-12-01T02:50:27+09:00",
+   "source_time": "2026-12-01T02:20"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 17:30:48 GMT",
-   "last_success": "2026-12-01T02:30:39+09:00",
-   "source_time": "2026-12-01T02:00"
+   "last_modified": "Mon, 30 Nov 2026 17:40:50 GMT",
+   "last_success": "2026-12-01T02:50:28+09:00",
+   "source_time": "2026-12-01T02:20"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 17:30:49 GMT",
+   "last_modified": "Mon, 30 Nov 2026 17:40:50 GMT",
    "last_success": "2026-12-01T02:30:41+09:00",
    "source_time": "2026-12-01T02:00"
   },
   "snc00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 16:48:01 GMT"
+   "last_modified": "Mon, 30 Nov 2026 17:47:56 GMT"
   },
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 16:48:25 GMT"
+   "last_modified": "Mon, 30 Nov 2026 17:48:20 GMT"
   }
  }
 }
