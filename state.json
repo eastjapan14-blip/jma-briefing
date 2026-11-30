@@ -5,11 +5,12 @@
    "members": [
     "32096",
     "32126",
-    "32136"
+    "32136",
+    "32146"
    ],
    "metric": "pre1h",
-   "notified_at": "2026-12-01T06:00:43+09:00",
-   "notified_members": 3,
+   "notified_at": "2026-12-01T06:30:36+09:00",
+   "notified_members": 4,
    "pref": "秋田県"
   },
   "pre24h:沖縄県:2026-11-27": {
@@ -53,7 +54,7 @@
    "first_seen": "2026-12-01T02:50:27+09:00",
    "flag": 12,
    "id": "pre1h:13311:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": "2026-08-27",
    "latitude": 43.8483,
    "local_rank": null,
@@ -146,7 +147,7 @@
    "first_seen": "2026-12-01T06:00:43+09:00",
    "flag": 12,
    "id": "pre1h:32096:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": "2026-09-02",
    "latitude": 40.3533,
    "local_rank": null,
@@ -179,7 +180,7 @@
    "muni": "鹿角郡小坂町",
    "name": "藤原",
    "notifiable": true,
-   "notified_at": "2026-12-01T06:00:43+09:00",
+   "notified_at": "2026-12-01T06:30:36+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "秋田県",
@@ -240,7 +241,7 @@
    "first_seen": "2026-12-01T06:00:43+09:00",
    "flag": 12,
    "id": "pre1h:32126:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": "2025-08-20",
    "latitude": 40.2267,
    "local_rank": null,
@@ -273,7 +274,7 @@
    "muni": "北秋田市",
    "name": "鷹巣",
    "notifiable": true,
-   "notified_at": "2026-12-01T06:00:43+09:00",
+   "notified_at": "2026-12-01T06:30:36+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "秋田県",
@@ -334,7 +335,7 @@
    "first_seen": "2026-12-01T06:00:43+09:00",
    "flag": 12,
    "id": "pre1h:32136:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": "2026-08-27",
    "latitude": 40.2517,
    "local_rank": null,
@@ -367,7 +368,7 @@
    "muni": "大館市",
    "name": "大館",
    "notifiable": true,
-   "notified_at": "2026-12-01T06:00:43+09:00",
+   "notified_at": "2026-12-01T06:30:36+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "秋田県",
@@ -419,6 +420,61 @@
    "unit": "mm",
    "value": 13.0,
    "years_since": 0
+  },
+  "pre1h:32146:2026-12-01": {
+   "date": "2026-12-01",
+   "elevation": 123,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-12-01T06:30:36+09:00",
+   "flag": 12,
+   "id": "pre1h:32146:2026-12-01",
+   "last_seen": "2026-12-01T06:30:36+09:00",
+   "last_stricter_date": null,
+   "latitude": 40.215,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 140.7867,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre1h",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "鹿角市",
+   "name": "鹿角",
+   "notifiable": true,
+   "notified_at": "2026-12-01T06:30:36+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "秋田県",
+   "pref_full": "秋田県",
+   "prev": null,
+   "prev_monthly": {
+    "date": "2010-12-03",
+    "value": 10.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "32146",
+   "stats_period": null,
+   "stats_start": 1976,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST",
+    "PREFECTURE_CLUSTER"
+   ],
+   "time": "06:09",
+   "top3": [],
+   "unit": "mm",
+   "value": 10.5,
+   "years_since": null
   },
   "pre1h:35086:2026-11-28": {
    "date": "2026-11-28",
@@ -729,7 +785,7 @@
    "first_seen": "2026-12-01T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:32407:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": null,
    "latitude": 39.7067,
    "local_rank": null,
@@ -774,10 +830,10 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "06:00",
+   "time": "06:10",
    "top3": [],
    "unit": "mm",
-   "value": 73.5,
+   "value": 74.0,
    "years_since": null
   },
   "pre24h:32451:2026-12-01": {
@@ -788,7 +844,7 @@
    "first_seen": "2026-12-01T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:32451:2026-12-01",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": null,
    "latitude": 39.615,
    "local_rank": null,
@@ -833,10 +889,10 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "06:00",
+   "time": "06:10",
    "top3": [],
    "unit": "mm",
-   "value": 59.5,
+   "value": 60.0,
    "years_since": null
   },
   "pre24h:48066:2026-11-29": {
@@ -1263,7 +1319,7 @@
    "first_seen": "2026-11-30T07:10:26+09:00",
    "flag": 11,
    "id": "tmin:67151:2026-11-30",
-   "last_seen": "2026-12-01T06:20:27+09:00",
+   "last_seen": "2026-12-01T06:30:36+09:00",
    "last_stricter_date": "2025-02-25",
    "latitude": 34.7683,
    "local_rank": null,
@@ -1442,8 +1498,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-01T06:20:27+09:00",
- "runs": 10369,
+ "last_run": "2026-12-01T06:30:36+09:00",
+ "runs": 10370,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -1463,23 +1519,23 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 21:10:43 GMT",
-   "last_success": "2026-12-01T06:20:28+09:00",
-   "source_time": "2026-12-01T05:50"
+   "last_modified": "Mon, 30 Nov 2026 21:20:43 GMT",
+   "last_success": "2026-12-01T06:30:37+09:00",
+   "source_time": "2026-12-01T06:00"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 21:10:41 GMT",
-   "last_success": "2026-12-01T06:20:29+09:00",
-   "source_time": "2026-12-01T05:50"
+   "last_modified": "Mon, 30 Nov 2026 21:20:40 GMT",
+   "last_success": "2026-12-01T06:30:38+09:00",
+   "source_time": "2026-12-01T06:00"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 30 Nov 2026 21:10:41 GMT",
-   "last_success": "2026-12-01T05:30:41+09:00",
-   "source_time": "2026-12-01T05:00"
+   "last_modified": "Mon, 30 Nov 2026 21:20:40 GMT",
+   "last_success": "2026-12-01T06:30:40+09:00",
+   "source_time": "2026-12-01T06:00"
   },
   "snc00": {
    "etag": "",
