@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"暴風・高波・落雷": {
-"山形": "2026-12-01T04:20:24.831755+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261128072334_0_VPFJ50_420000.xml": "2026-11-28T07:30:34.678646+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261128074043_0_VPZJ50_010000.xml": "2026-11-28T07:50:27.730007+00:00",
