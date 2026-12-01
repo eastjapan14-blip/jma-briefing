@@ -4,6 +4,9 @@
 "topics": {
 "暴風・氾濫・大雨": {
 "秋田": "2026-12-01T00:40:26.461216+00:00"
+},
+"暴風・高波・大雨": {
+"東北": "2026-12-01T02:40:24.132764+00:00"
 }
 },
 "urls": {
@@ -18,6 +21,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261130231023_0_VPFJ50_050000.xml": "2026-11-30T23:20:27.492047+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261130232012_0_VXKO70_050000.xml": "2026-11-30T23:30:38.470123+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261130232238_0_VPFJ50_060000.xml": "2026-11-30T23:30:38.470123+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261201003017_0_VPFJ50_050000.xml": "2026-12-01T00:40:26.461216+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261201003017_0_VPFJ50_050000.xml": "2026-12-01T00:40:26.461216+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261201023512_0_VPCJ50_040000.xml": "2026-12-01T02:40:24.132764+00:00"
 }
 }
