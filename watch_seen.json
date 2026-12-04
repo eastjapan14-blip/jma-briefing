@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"大雨・落雷・突風": {
-"中国": "2026-12-04T20:10:37.574526+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261202070711_0_VPCJ50_040000.xml": "2026-12-02T07:10:26.736934+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261202200035_0_VPCJ50_040000.xml": "2026-12-02T20:10:29.105413+00:00",
