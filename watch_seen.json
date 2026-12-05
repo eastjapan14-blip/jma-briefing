@@ -9,7 +9,7 @@
 "topics": {
 "大雨・落雷・突風": {
 "中国": "2026-12-05T21:10:24.961911+00:00",
-"九州北部": "2026-12-05T20:40:24.075904+00:00"
+"大分": "2026-12-05T23:40:25.493692+00:00"
 }
 },
 "urls": {
@@ -35,6 +35,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261205221908_0_VPBS50_440000.xml": "2026-12-05T22:20:24.462757+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261205222659_0_VXWW50_400000.xml": "2026-12-05T22:30:36.389511+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261205222900_0_VPBS50_440000.xml": "2026-12-05T22:30:36.389511+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261205224033_0_VXWW50_400000.xml": "2026-12-05T22:50:25.522694+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261205224033_0_VXWW50_400000.xml": "2026-12-05T22:50:25.522694+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261205233117_0_VPFJ50_440000.xml": "2026-12-05T23:40:25.493692+00:00"
 }
 }
