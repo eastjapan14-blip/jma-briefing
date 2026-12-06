@@ -10,6 +10,7 @@
 "pending": {},
 "topics": {
 "大雨・落雷・突風": {
+"中国": "2026-12-06T20:10:26.934833+00:00",
 "九州北部": "2026-12-06T20:00:37.714352+00:00"
 }
 },
@@ -67,6 +68,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261206110628_0_VXWW50_430000.xml": "2026-12-06T11:10:27.095902+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206141851_0_VPCJ50_400000.xml": "2026-12-06T14:20:23.829809+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206165056_0_VXWW50_430000.xml": "2026-12-06T17:00:39.901169+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261206195045_0_VPCJ50_400000.xml": "2026-12-06T20:00:37.714352+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261206195045_0_VPCJ50_400000.xml": "2026-12-06T20:00:37.714352+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261206200051_0_VPCJ50_340000.xml": "2026-12-06T20:10:26.934833+00:00"
 }
 }
