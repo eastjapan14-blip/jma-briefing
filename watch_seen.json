@@ -6,7 +6,11 @@
 "気象庁|福岡県福岡地方、北九州地方、筑豊地方、筑後地方では、今後３時間以内に線状降水帯が発生し、非常に激しい雨が同じ場所で降り続く可能性が高まっています。命に危険が及ぶ災害発生の危険度が急激に高まるおそれがあります。": "2026-12-05T22:20:24.462757+00:00"
 },
 "pending": {},
-"topics": {},
+"topics": {
+"大雨・落雷・突風": {
+"九州北部": "2026-12-06T07:00:38.891927+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261204065516_0_VPCJ50_150000.xml": "2026-12-04T07:00:43.254720+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261204070029_0_VPCJ50_340000.xml": "2026-12-04T07:08:26.599830+00:00",
@@ -40,6 +44,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261206034912_0_VXWW50_420000.xml": "2026-12-06T03:50:27.503254+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206041728_0_VXWW50_400000.xml": "2026-12-06T04:20:23.710187+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206043038_0_VXWW50_420000.xml": "2026-12-06T04:40:33.156359+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261206045127_0_VXWW50_410000.xml": "2026-12-06T05:00:37.934962+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261206045127_0_VXWW50_410000.xml": "2026-12-06T05:00:37.934962+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261206065746_0_VPCJ50_400000.xml": "2026-12-06T07:00:38.891927+00:00"
 }
 }
