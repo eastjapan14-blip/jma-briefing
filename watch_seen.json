@@ -37,6 +37,16 @@
 "topic": "土砂災害警戒情報",
 "updated": "2026-12-06T09:10:46Z",
 "url": "https://www.data.jma.go.jp/developer/xml/data/20261206091048_0_VXWW50_420000.xml"
+},
+"https://www.data.jma.go.jp/developer/xml/data/20261206093257_0_VXKO54_400000.xml": {
+"author": "筑後川河川事務所 福岡管区気象台",
+"content": "【筑後川上中流部レベル２氾濫注意報】【警戒レベル２情報［洪水］】〔継続〕筑後川上中流部では、当分の間、氾濫注意水位付近の水位が続く見込み",
+"held": "2026-12-06T09:40:24.976240+00:00",
+"tier": "B",
+"title": "指定河川洪水予報",
+"topic": "指定河川洪水予報",
+"updated": "2026-12-06T09:32:57Z",
+"url": "https://www.data.jma.go.jp/developer/xml/data/20261206093257_0_VXKO54_400000.xml"
 }
 },
 "topics": {
@@ -93,6 +103,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261206085512_0_VXKO54_410000.xml": "2026-12-06T09:00:40.254154+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206085833_0_VXKO54_400000.xml": "2026-12-06T09:00:40.254154+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261206090446_0_VPCJ50_400000.xml": "2026-12-06T09:10:26.605856+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261206091048_0_VXWW50_420000.xml": "2026-12-06T09:20:25.943809+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261206091048_0_VXWW50_420000.xml": "2026-12-06T09:20:25.943809+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261206093257_0_VXKO54_400000.xml": "2026-12-06T09:40:24.976240+00:00"
 }
 }
