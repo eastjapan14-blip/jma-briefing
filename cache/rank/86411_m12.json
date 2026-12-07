@@ -1,0 +1,332 @@
+{
+ "elements": {
+  "日最大10分間降水量(mm)": {
+   "entries": [
+    {
+     "date": "2026-12-06",
+     "mark": "",
+     "rank": 1,
+     "value": 5.0
+    },
+    {
+     "date": "2019-12-02",
+     "mark": "",
+     "rank": 2,
+     "value": 4.5
+    },
+    {
+     "date": "2023-12-07",
+     "mark": "",
+     "rank": 3,
+     "value": 4.0
+    },
+    {
+     "date": "2021-12-16",
+     "mark": "",
+     "rank": 4,
+     "value": 4.0
+    },
+    {
+     "date": "2015-12-21",
+     "mark": "",
+     "rank": 5,
+     "value": 3.5
+    },
+    {
+     "date": "2015-12-02",
+     "mark": "",
+     "rank": 6,
+     "value": 3.5
+    },
+    {
+     "date": "2025-12-21",
+     "mark": "",
+     "rank": 7,
+     "value": 3.0
+    },
+    {
+     "date": "2023-12-11",
+     "mark": "",
+     "rank": 8,
+     "value": 3.0
+    },
+    {
+     "date": "2016-12-22",
+     "mark": "",
+     "rank": 9,
+     "value": 3.0
+    },
+    {
+     "date": null,
+     "mark": "?",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "2012/122026/12"
+  },
+  "日最大1時間降水量(mm)": {
+   "entries": [
+    {
+     "date": "2021-12-16",
+     "mark": "",
+     "rank": 1,
+     "value": 20.0
+    },
+    {
+     "date": "2016-12-22",
+     "mark": "",
+     "rank": 2,
+     "value": 13.0
+    },
+    {
+     "date": "2015-12-02",
+     "mark": "",
+     "rank": 3,
+     "value": 13.0
+    },
+    {
+     "date": "2015-12-10",
+     "mark": "",
+     "rank": 4,
+     "value": 11.5
+    },
+    {
+     "date": "2019-12-17",
+     "mark": "",
+     "rank": 5,
+     "value": 11.0
+    },
+    {
+     "date": "2019-12-02",
+     "mark": "",
+     "rank": 6,
+     "value": 11.0
+    },
+    {
+     "date": "2012-12-21",
+     "mark": "",
+     "rank": 7,
+     "value": 10.5
+    },
+    {
+     "date": "2012-12-15",
+     "mark": "",
+     "rank": 8,
+     "value": 10.5
+    },
+    {
+     "date": "2012-12-14",
+     "mark": "",
+     "rank": 9,
+     "value": 10.5
+    },
+    {
+     "date": null,
+     "mark": "?",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "2012/122026/12"
+  },
+  "日降水量(mm)": {
+   "entries": [
+    {
+     "date": "2015-12-10",
+     "mark": "",
+     "rank": 1,
+     "value": 69.5
+    },
+    {
+     "date": "2021-12-16",
+     "mark": "",
+     "rank": 2,
+     "value": 59.0
+    },
+    {
+     "date": "2012-12-28",
+     "mark": "",
+     "rank": 3,
+     "value": 51.5
+    },
+    {
+     "date": "2018-12-03",
+     "mark": "",
+     "rank": 4,
+     "value": 51.0
+    },
+    {
+     "date": "2016-12-22",
+     "mark": "",
+     "rank": 5,
+     "value": 42.0
+    },
+    {
+     "date": "2015-12-02",
+     "mark": "",
+     "rank": 6,
+     "value": 40.0
+    },
+    {
+     "date": "2012-12-14",
+     "mark": "",
+     "rank": 7,
+     "value": 36.5
+    },
+    {
+     "date": "2013-12-09",
+     "mark": "",
+     "rank": 8,
+     "value": 34.5
+    },
+    {
+     "date": "2016-12-27",
+     "mark": "",
+     "rank": 9,
+     "value": 32.5
+    },
+    {
+     "date": "2013-12-17",
+     "mark": "",
+     "rank": 10,
+     "value": 32.0
+    }
+   ],
+   "period": "2012/122026/12"
+  },
+  "月降水量の多い方から(mm)": {
+   "entries": [
+    {
+     "date": "2012-12",
+     "mark": "",
+     "rank": 1,
+     "value": 195.5
+    },
+    {
+     "date": "2015-12",
+     "mark": "",
+     "rank": 2,
+     "value": 168.0
+    },
+    {
+     "date": "2019-12",
+     "mark": "",
+     "rank": 3,
+     "value": 164.0
+    },
+    {
+     "date": "2016-12",
+     "mark": "",
+     "rank": 4,
+     "value": 149.0
+    },
+    {
+     "date": "2018-12",
+     "mark": "",
+     "rank": 5,
+     "value": 124.5
+    },
+    {
+     "date": "2013-12",
+     "mark": "",
+     "rank": 6,
+     "value": 116.5
+    },
+    {
+     "date": "2014-12",
+     "mark": "",
+     "rank": 7,
+     "value": 112.0
+    },
+    {
+     "date": "2023-12",
+     "mark": "",
+     "rank": 8,
+     "value": 111.5
+    },
+    {
+     "date": "2021-12",
+     "mark": "",
+     "rank": 9,
+     "value": 75.0
+    },
+    {
+     "date": "2025-12",
+     "mark": "",
+     "rank": 10,
+     "value": 63.5
+    }
+   ],
+   "period": "2012/122025/12"
+  },
+  "月降水量の少ない方から(mm)": {
+   "entries": [
+    {
+     "date": "2024-12",
+     "mark": "",
+     "rank": 1,
+     "value": 15.0
+    },
+    {
+     "date": "2017-12",
+     "mark": "",
+     "rank": 2,
+     "value": 32.5
+    },
+    {
+     "date": "2020-12",
+     "mark": "",
+     "rank": 3,
+     "value": 35.0
+    },
+    {
+     "date": "2022-12",
+     "mark": "",
+     "rank": 4,
+     "value": 63.0
+    },
+    {
+     "date": "2025-12",
+     "mark": "",
+     "rank": 5,
+     "value": 63.5
+    },
+    {
+     "date": "2021-12",
+     "mark": "",
+     "rank": 6,
+     "value": 75.0
+    },
+    {
+     "date": "2023-12",
+     "mark": "",
+     "rank": 7,
+     "value": 111.5
+    },
+    {
+     "date": "2014-12",
+     "mark": "",
+     "rank": 8,
+     "value": 112.0
+    },
+    {
+     "date": "2013-12",
+     "mark": "",
+     "rank": 9,
+     "value": 116.5
+    },
+    {
+     "date": "2018-12",
+     "mark": "",
+     "rank": 10,
+     "value": 124.5
+    }
+   ],
+   "period": "2012/122025/12"
+  }
+ },
+ "fetched_at": "2026-12-07T21:30:54+09:00",
+ "station": "五木（熊本県）",
+ "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=86&block_no=1368&year=&month=12&day=&view=h0"
+}
