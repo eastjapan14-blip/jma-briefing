@@ -1515,7 +1515,8 @@
   "2026-12-04": true,
   "2026-12-05": true,
   "2026-12-06": true,
-  "2026-12-07": true
+  "2026-12-07": true,
+  "2026-12-08": true
  },
  "events": {
   "pre1h:23376:2026-12-03": {
@@ -2044,7 +2045,7 @@
    "station": "41172",
    "stats_period": "2022/112026/11",
    "stats_start": 2022,
-   "status": "PROVISIONAL",
+   "status": "UNLISTED",
    "tags": [
     "MONTHLY_1ST",
     "SHORT_STATS"
@@ -2172,7 +2173,7 @@
    "first_seen": "2026-12-08T04:33:56+09:00",
    "flag": 12,
    "id": "pre1h:44216:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2023-09-08",
    "latitude": 34.1883,
    "local_rank": 7,
@@ -2231,7 +2232,7 @@
    "station": "44216",
    "stats_period": "2003/12026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER",
@@ -2267,7 +2268,7 @@
    "first_seen": "2026-12-08T05:20:27+09:00",
    "flag": 12,
    "id": "pre1h:44228:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-10-19",
    "latitude": 34.0733,
    "local_rank": null,
@@ -2326,7 +2327,7 @@
    "station": "44228",
    "stats_period": "2000/92026/12",
    "stats_start": 2000,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -2512,7 +2513,7 @@
    "station": "48536",
    "stats_period": "2019/92026/11",
    "stats_start": 2019,
-   "status": "PROVISIONAL",
+   "status": "UNLISTED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER",
@@ -2548,7 +2549,7 @@
    "first_seen": "2026-12-08T04:10:30+09:00",
    "flag": 12,
    "id": "pre1h:48681:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-08-02",
    "latitude": 35.7733,
    "local_rank": null,
@@ -2607,7 +2608,7 @@
    "station": "48681",
    "stats_period": "1976/62026/12",
    "stats_start": 1990,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -2642,7 +2643,7 @@
    "first_seen": "2026-12-08T05:50:26+09:00",
    "flag": 12,
    "id": "pre1h:48836:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 35.3133,
    "local_rank": null,
@@ -2701,7 +2702,7 @@
    "station": "48836",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -2736,7 +2737,7 @@
    "first_seen": "2026-12-08T04:33:56+09:00",
    "flag": 12,
    "id": "pre1h:52571:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2020-08-22",
    "latitude": 35.3633,
    "local_rank": null,
@@ -2795,7 +2796,7 @@
    "station": "52571",
    "stats_period": "1976/42026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -3111,7 +3112,7 @@
    "first_seen": "2026-12-08T02:50:28+09:00",
    "flag": 12,
    "id": "pre1h:55091:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-27",
    "latitude": 36.7917,
    "local_rank": null,
@@ -3170,7 +3171,7 @@
    "station": "55091",
    "stats_period": "1924/42026/12",
    "stats_start": 1924,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -3764,7 +3765,7 @@
    "first_seen": "2026-12-08T04:00:46+09:00",
    "flag": 12,
    "id": "pre1h:60102:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-06-26",
    "latitude": 35.3833,
    "local_rank": null,
@@ -3823,7 +3824,7 @@
    "station": "60102",
    "stats_period": "2001/32026/12",
    "stats_start": 2001,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -4136,7 +4137,7 @@
    "first_seen": "2026-12-08T00:40:25+09:00",
    "flag": 12,
    "id": "pre1h:65256:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-06-24",
    "latitude": 33.7917,
    "local_rank": null,
@@ -4195,7 +4196,7 @@
    "station": "65256",
    "stats_period": "1976/12026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -17424,7 +17425,7 @@
    "station": "41172",
    "stats_period": null,
    "stats_start": 2022,
-   "status": "PROVISIONAL",
+   "status": "UNLISTED",
    "tags": [
     "MONTHLY_1ST",
     "SHORT_STATS"
@@ -26087,7 +26088,7 @@
    "station": "86411",
    "stats_period": null,
    "stats_start": 2012,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -26263,7 +26264,7 @@
    "station": "87346",
    "stats_period": null,
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -26341,7 +26342,7 @@
    "first_seen": "2026-12-08T00:30:43+09:00",
    "flag": 12,
    "id": "pre24h:87501:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 31.465,
    "local_rank": null,
@@ -26381,7 +26382,7 @@
    "station": "87501",
    "stats_period": null,
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -26617,7 +26618,7 @@
    "station": "88286",
    "stats_period": null,
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -26695,7 +26696,7 @@
    "first_seen": "2026-12-08T00:30:43+09:00",
    "flag": 12,
    "id": "pre24h:88317:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 31.555,
    "local_rank": null,
@@ -26735,7 +26736,7 @@
    "station": "88317",
    "stats_period": null,
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -26853,7 +26854,7 @@
    "station": "88331",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -26971,7 +26972,7 @@
    "station": "88341",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27049,7 +27050,7 @@
    "first_seen": "2026-12-08T00:30:43+09:00",
    "flag": 12,
    "id": "pre24h:88392:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 31.4583,
    "local_rank": null,
@@ -27089,7 +27090,7 @@
    "station": "88392",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27207,7 +27208,7 @@
    "station": "88406",
    "stats_period": null,
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27325,7 +27326,7 @@
    "station": "88432",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "REVISED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27403,7 +27404,7 @@
    "first_seen": "2026-12-08T00:30:43+09:00",
    "flag": 12,
    "id": "pre24h:88442:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 31.3917,
    "local_rank": null,
@@ -27443,7 +27444,7 @@
    "station": "88442",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27521,7 +27522,7 @@
    "first_seen": "2026-12-08T00:30:43+09:00",
    "flag": 12,
    "id": "pre24h:88447:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 31.34,
    "local_rank": null,
@@ -27561,7 +27562,7 @@
    "station": "88447",
    "stats_period": null,
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -27726,7 +27727,7 @@
    "station": "41172",
    "stats_period": "2022/112026/11",
    "stats_start": 2022,
-   "status": "PROVISIONAL",
+   "status": "UNLISTED",
    "tags": [
     "MONTHLY_1ST",
     "SHORT_STATS"
@@ -37163,7 +37164,7 @@
    "first_seen": "2026-12-08T09:50:25+09:00",
    "flag": 12,
    "id": "tmax:44228:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 34.0733,
    "local_rank": null,
@@ -37222,7 +37223,7 @@
    "station": "44228",
    "stats_period": "2001/72026/12",
    "stats_start": 2001,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -37631,7 +37632,7 @@
    "first_seen": "2026-12-08T14:00:50+09:00",
    "flag": 12,
    "id": "tmax:48606:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 35.84,
    "local_rank": null,
@@ -37690,7 +37691,7 @@
    "station": "48606",
    "stats_period": "1976/32026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -37725,7 +37726,7 @@
    "first_seen": "2026-12-08T13:00:43+09:00",
    "flag": 12,
    "id": "tmax:48767:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 35.5233,
    "local_rank": null,
@@ -37784,7 +37785,7 @@
    "station": "48767",
    "stats_period": "1897/112026/12",
    "stats_start": 1897,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -37819,7 +37820,7 @@
    "first_seen": "2026-12-08T13:00:43+09:00",
    "flag": 12,
    "id": "tmax:48826:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 35.3733,
    "local_rank": null,
@@ -37878,7 +37879,7 @@
    "station": "48826",
    "stats_period": "1978/112026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -37913,7 +37914,7 @@
    "first_seen": "2026-12-08T10:20:25+09:00",
    "flag": 12,
    "id": "tmax:49036:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-23",
    "latitude": 35.8617,
    "local_rank": null,
@@ -37972,7 +37973,7 @@
    "station": "49036",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38007,7 +38008,7 @@
    "first_seen": "2026-12-08T12:40:27+09:00",
    "flag": 12,
    "id": "tmax:49251:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-22",
    "latitude": 35.5,
    "local_rank": null,
@@ -38066,7 +38067,7 @@
    "station": "49251",
    "stats_period": "1933/12026/12",
    "stats_start": 1933,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38101,7 +38102,7 @@
    "first_seen": "2026-12-08T09:30:35+09:00",
    "flag": 12,
    "id": "tmax:50106:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-08-02",
    "latitude": 35.2167,
    "local_rank": null,
@@ -38160,7 +38161,7 @@
    "station": "50106",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38195,7 +38196,7 @@
    "first_seen": "2026-12-08T11:00:47+09:00",
    "flag": 12,
    "id": "tmax:50241:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-07-27",
    "latitude": 35.1017,
    "local_rank": null,
@@ -38254,7 +38255,7 @@
    "station": "50241",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38289,7 +38290,7 @@
    "first_seen": "2026-12-08T14:00:50+09:00",
    "flag": 12,
    "id": "tmax:50456:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 34.7533,
    "local_rank": null,
@@ -38348,7 +38349,7 @@
    "station": "50456",
    "stats_period": "1882/122026/12",
    "stats_start": 1882,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38383,7 +38384,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:50476:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-01",
    "latitude": 34.785,
    "local_rank": null,
@@ -38442,7 +38443,7 @@
    "station": "50476",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38477,7 +38478,7 @@
    "first_seen": "2026-12-08T11:20:25+09:00",
    "flag": 12,
    "id": "tmax:50477:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-30",
    "latitude": 34.795,
    "local_rank": null,
@@ -38536,7 +38537,7 @@
    "station": "50477",
    "stats_period": "2009/62026/12",
    "stats_start": 2009,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38571,7 +38572,7 @@
    "first_seen": "2026-12-08T14:50:26+09:00",
    "flag": 12,
    "id": "tmax:50491:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-16",
    "latitude": 34.755,
    "local_rank": null,
@@ -38630,7 +38631,7 @@
    "station": "50491",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -38665,7 +38666,7 @@
    "first_seen": "2026-12-08T13:30:35+09:00",
    "flag": 12,
    "id": "tmax:50536:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-08-16",
    "latitude": 34.6917,
    "local_rank": null,
@@ -38724,7 +38725,7 @@
    "station": "50536",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38759,7 +38760,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:51031:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-24",
    "latitude": 35.2167,
    "local_rank": null,
@@ -38818,7 +38819,7 @@
    "station": "51031",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -38853,7 +38854,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:51116:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 35.1317,
    "local_rank": null,
@@ -38912,7 +38913,7 @@
    "station": "51116",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -38947,7 +38948,7 @@
    "first_seen": "2026-12-08T13:40:26+09:00",
    "flag": 12,
    "id": "tmax:51247:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 34.9067,
    "local_rank": null,
@@ -39006,7 +39007,7 @@
    "station": "51247",
    "stats_period": "2002/122026/12",
    "stats_start": 2002,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39041,7 +39042,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:51261:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 34.8583,
    "local_rank": null,
@@ -39100,7 +39101,7 @@
    "station": "51261",
    "stats_period": "2005/22026/12",
    "stats_start": 2005,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39228,7 +39229,7 @@
    "first_seen": "2026-12-08T12:40:27+09:00",
    "flag": 12,
    "id": "tmax:52461:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-25",
    "latitude": 35.555,
    "local_rank": null,
@@ -39287,7 +39288,7 @@
    "station": "52461",
    "stats_period": "1978/112026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39322,7 +39323,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:52511:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-24",
    "latitude": 35.485,
    "local_rank": null,
@@ -39381,7 +39382,7 @@
    "station": "52511",
    "stats_period": "1978/112026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39416,7 +39417,7 @@
    "first_seen": "2026-12-08T14:20:26+09:00",
    "flag": 12,
    "id": "tmax:52556:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 35.4467,
    "local_rank": null,
@@ -39475,7 +39476,7 @@
    "station": "52556",
    "stats_period": "1976/32026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39510,7 +39511,7 @@
    "first_seen": "2026-12-08T10:30:34+09:00",
    "flag": 12,
    "id": "tmax:53041:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 35.05,
    "local_rank": null,
@@ -39569,7 +39570,7 @@
    "station": "53041",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -39604,7 +39605,7 @@
    "first_seen": "2026-12-08T10:50:24+09:00",
    "flag": 12,
    "id": "tmax:53401:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-07-31",
    "latitude": 33.9317,
    "local_rank": null,
@@ -39663,7 +39664,7 @@
    "station": "53401",
    "stats_period": "2001/122026/12",
    "stats_start": 2001,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -40262,7 +40263,7 @@
    "first_seen": "2026-12-08T02:00:46+09:00",
    "flag": 12,
    "id": "tmax:57317:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-08-04",
    "latitude": 35.4833,
    "local_rank": null,
@@ -40321,7 +40322,7 @@
    "station": "57317",
    "stats_period": "1978/112026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -40448,7 +40449,7 @@
    "first_seen": "2026-12-08T11:50:25+09:00",
    "flag": 12,
    "id": "tmax:60051:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-24",
    "latitude": 35.4117,
    "local_rank": null,
@@ -40507,7 +40508,7 @@
    "station": "60051",
    "stats_period": "1978/112026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -40728,7 +40729,7 @@
    "first_seen": "2026-12-08T00:50:25+09:00",
    "flag": 12,
    "id": "tmax:63071:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-07",
    "latitude": 35.4317,
    "local_rank": null,
@@ -40787,7 +40788,7 @@
    "station": "63071",
    "stats_period": "2005/122026/12",
    "stats_start": 2005,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -40822,7 +40823,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:63366:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.8583,
    "local_rank": null,
@@ -40881,7 +40882,7 @@
    "station": "63366",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -40916,7 +40917,7 @@
    "first_seen": "2026-12-08T11:50:25+09:00",
    "flag": 12,
    "id": "tmax:63517:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-09-09",
    "latitude": 34.6317,
    "local_rank": null,
@@ -40975,7 +40976,7 @@
    "station": "63517",
    "stats_period": "2006/22026/12",
    "stats_start": 2006,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41104,7 +41105,7 @@
    "first_seen": "2026-12-08T11:20:25+09:00",
    "flag": 12,
    "id": "tmax:63588:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-27",
    "latitude": 34.2183,
    "local_rank": null,
@@ -41163,7 +41164,7 @@
    "station": "63588",
    "stats_period": "2004/12026/12",
    "stats_start": 2004,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41291,7 +41292,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:64206:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-01",
    "latitude": 34.1367,
    "local_rank": null,
@@ -41350,7 +41351,7 @@
    "station": "64206",
    "stats_period": "1978/122026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41385,7 +41386,7 @@
    "first_seen": "2026-12-08T10:50:24+09:00",
    "flag": 12,
    "id": "tmax:64227:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 34.045,
    "local_rank": null,
@@ -41444,7 +41445,7 @@
    "station": "64227",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41479,7 +41480,7 @@
    "first_seen": "2026-12-08T11:20:25+09:00",
    "flag": 12,
    "id": "tmax:65162:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.945,
    "local_rank": null,
@@ -41538,7 +41539,7 @@
    "station": "65162",
    "stats_period": "1994/32026/12",
    "stats_start": 1994,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41573,7 +41574,7 @@
    "first_seen": "2026-12-08T10:50:24+09:00",
    "flag": 12,
    "id": "tmax:65201:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-30",
    "latitude": 33.8933,
    "local_rank": null,
@@ -41632,7 +41633,7 @@
    "station": "65201",
    "stats_period": "1999/32026/12",
    "stats_start": 1999,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41760,7 +41761,7 @@
    "first_seen": "2026-12-08T10:20:25+09:00",
    "flag": 12,
    "id": "tmax:65256:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.7917,
    "local_rank": null,
@@ -41819,7 +41820,7 @@
    "station": "65256",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -41854,7 +41855,7 @@
    "first_seen": "2026-12-08T05:50:26+09:00",
    "flag": 12,
    "id": "tmax:65276:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-08-16",
    "latitude": 33.6867,
    "local_rank": null,
@@ -41913,7 +41914,7 @@
    "station": "65276",
    "stats_period": "1979/32026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42041,7 +42042,7 @@
    "first_seen": "2026-12-08T12:30:36+09:00",
    "flag": 12,
    "id": "tmax:65288:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.6617,
    "local_rank": null,
@@ -42100,7 +42101,7 @@
    "station": "65288",
    "stats_period": "2006/32026/12",
    "stats_start": 2006,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42135,7 +42136,7 @@
    "first_seen": "2026-12-08T03:00:43+09:00",
    "flag": 12,
    "id": "tmax:65306:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.6383,
    "local_rank": null,
@@ -42194,7 +42195,7 @@
    "station": "65306",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42229,7 +42230,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:65356:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 33.45,
    "local_rank": null,
@@ -42288,7 +42289,7 @@
    "station": "65356",
    "stats_period": "1913/12026/12",
    "stats_start": 1913,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42323,7 +42324,7 @@
    "first_seen": "2026-12-08T09:30:35+09:00",
    "flag": 12,
    "id": "tmax:66346:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.7567,
    "local_rank": null,
@@ -42382,7 +42383,7 @@
    "station": "66346",
    "stats_period": "2003/12026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42417,7 +42418,7 @@
    "first_seen": "2026-12-08T10:40:25+09:00",
    "flag": 12,
    "id": "tmax:66421:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 34.6817,
    "local_rank": null,
@@ -42476,7 +42477,7 @@
    "station": "66421",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42604,7 +42605,7 @@
    "first_seen": "2026-12-08T09:30:35+09:00",
    "flag": 12,
    "id": "tmax:66446:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-25",
    "latitude": 34.59,
    "local_rank": null,
@@ -42663,7 +42664,7 @@
    "station": "66446",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42698,7 +42699,7 @@
    "first_seen": "2026-12-08T09:30:35+09:00",
    "flag": 12,
    "id": "tmax:66481:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 34.5017,
    "local_rank": null,
@@ -42757,7 +42758,7 @@
    "station": "66481",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42792,7 +42793,7 @@
    "first_seen": "2026-12-08T10:10:25+09:00",
    "flag": 12,
    "id": "tmax:66501:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 34.4867,
    "local_rank": null,
@@ -42851,7 +42852,7 @@
    "station": "66501",
    "stats_period": "1976/22026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -42980,7 +42981,7 @@
    "first_seen": "2026-12-08T01:50:24+09:00",
    "flag": 12,
    "id": "tmax:67151:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-24",
    "latitude": 34.7683,
    "local_rank": null,
@@ -43039,7 +43040,7 @@
    "station": "67151",
    "stats_period": "1977/122026/11",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43168,7 +43169,7 @@
    "first_seen": "2026-12-08T13:10:25+09:00",
    "flag": 12,
    "id": "tmax:67316:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.5833,
    "local_rank": null,
@@ -43227,7 +43228,7 @@
    "station": "67316",
    "stats_period": "1977/22026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43262,7 +43263,7 @@
    "first_seen": "2026-12-08T11:20:25+09:00",
    "flag": 12,
    "id": "tmax:67326:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.5617,
    "local_rank": null,
@@ -43321,7 +43322,7 @@
    "station": "67326",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43356,7 +43357,7 @@
    "first_seen": "2026-12-08T03:20:28+09:00",
    "flag": 12,
    "id": "tmax:67376:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.4167,
    "local_rank": null,
@@ -43415,7 +43416,7 @@
    "station": "67376",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43450,7 +43451,7 @@
    "first_seen": "2026-12-08T14:00:50+09:00",
    "flag": 12,
    "id": "tmax:67386:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 34.435,
    "local_rank": null,
@@ -43509,7 +43510,7 @@
    "station": "67386",
    "stats_period": "2003/12026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43544,7 +43545,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:67401:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 34.4467,
    "local_rank": null,
@@ -43603,7 +43604,7 @@
    "station": "67401",
    "stats_period": "1942/12026/11",
    "stats_start": 1942,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43638,7 +43639,7 @@
    "first_seen": "2026-12-08T05:10:27+09:00",
    "flag": 12,
    "id": "tmax:67461:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-09-01",
    "latitude": 34.33,
    "local_rank": null,
@@ -43697,7 +43698,7 @@
    "station": "67461",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -43732,7 +43733,7 @@
    "first_seen": "2026-12-08T03:00:43+09:00",
    "flag": 12,
    "id": "tmax:67471:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-08-26",
    "latitude": 34.2783,
    "local_rank": null,
@@ -43791,7 +43792,7 @@
    "station": "67471",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43826,7 +43827,7 @@
    "first_seen": "2026-12-08T13:10:25+09:00",
    "flag": 12,
    "id": "tmax:67496:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 34.2217,
    "local_rank": null,
@@ -43885,7 +43886,7 @@
    "station": "67496",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -43920,7 +43921,7 @@
    "first_seen": "2026-12-08T11:00:47+09:00",
    "flag": 12,
    "id": "tmax:67576:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-26",
    "latitude": 34.165,
    "local_rank": null,
@@ -43979,7 +43980,7 @@
    "station": "67576",
    "stats_period": "2009/22026/12",
    "stats_start": 2009,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -44482,7 +44483,7 @@
    "first_seen": "2026-12-08T10:50:24+09:00",
    "flag": 12,
    "id": "tmax:71087:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-26",
    "latitude": 34.04,
    "local_rank": null,
@@ -44541,7 +44542,7 @@
    "station": "71087",
    "stats_period": "2001/32026/12",
    "stats_start": 2001,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -44857,7 +44858,7 @@
    "first_seen": "2026-12-08T02:50:28+09:00",
    "flag": 12,
    "id": "tmax:71231:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.8367,
    "local_rank": null,
@@ -44916,7 +44917,7 @@
    "station": "71231",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45139,7 +45140,7 @@
    "first_seen": "2026-12-08T11:30:35+09:00",
    "flag": 12,
    "id": "tmax:71251:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 33.7717,
    "local_rank": null,
@@ -45198,7 +45199,7 @@
    "station": "71251",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45233,7 +45234,7 @@
    "first_seen": "2026-12-08T11:30:35+09:00",
    "flag": 12,
    "id": "tmax:71266:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.7317,
    "local_rank": null,
@@ -45292,7 +45293,7 @@
    "station": "71266",
    "stats_period": "1976/42026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45327,7 +45328,7 @@
    "first_seen": "2026-12-08T12:40:27+09:00",
    "flag": 12,
    "id": "tmax:71291:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.6117,
    "local_rank": null,
@@ -45386,7 +45387,7 @@
    "station": "71291",
    "stats_period": "2009/22026/12",
    "stats_start": 2009,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45421,7 +45422,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:72061:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-30",
    "latitude": 34.4717,
    "local_rank": null,
@@ -45480,7 +45481,7 @@
    "station": "72061",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45515,7 +45516,7 @@
    "first_seen": "2026-12-08T10:50:24+09:00",
    "flag": 12,
    "id": "tmax:72111:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-01",
    "latitude": 34.275,
    "local_rank": null,
@@ -45574,7 +45575,7 @@
    "station": "72111",
    "stats_period": "1892/72026/12",
    "stats_start": 1892,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45609,7 +45610,7 @@
    "first_seen": "2026-12-08T13:30:35+09:00",
    "flag": 12,
    "id": "tmax:72121:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-26",
    "latitude": 34.2367,
    "local_rank": null,
@@ -45668,7 +45669,7 @@
    "station": "72121",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45703,7 +45704,7 @@
    "first_seen": "2026-12-08T13:40:26+09:00",
    "flag": 12,
    "id": "tmax:72126:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.2133,
    "local_rank": null,
@@ -45762,7 +45763,7 @@
    "station": "72126",
    "stats_period": "2003/12026/11",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45797,7 +45798,7 @@
    "first_seen": "2026-12-08T11:50:25+09:00",
    "flag": 12,
    "id": "tmax:72146:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-09-01",
    "latitude": 34.2133,
    "local_rank": null,
@@ -45856,7 +45857,7 @@
    "station": "72146",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -45984,7 +45985,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:72161:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-26",
    "latitude": 34.12,
    "local_rank": null,
@@ -46043,7 +46044,7 @@
    "station": "72161",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46078,7 +46079,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:73001:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 34.25,
    "local_rank": null,
@@ -46137,7 +46138,7 @@
    "station": "73001",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46172,7 +46173,7 @@
    "first_seen": "2026-12-08T02:50:28+09:00",
    "flag": 12,
    "id": "tmax:73126:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.915,
    "local_rank": null,
@@ -46231,7 +46232,7 @@
    "station": "73126",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46266,7 +46267,7 @@
    "first_seen": "2026-12-08T11:20:25+09:00",
    "flag": 12,
    "id": "tmax:73141:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-30",
    "latitude": 33.9367,
    "local_rank": null,
@@ -46325,7 +46326,7 @@
    "station": "73141",
    "stats_period": "2016/82026/12",
    "stats_start": 2016,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46453,7 +46454,7 @@
    "first_seen": "2026-12-08T00:40:25+09:00",
    "flag": 12,
    "id": "tmax:73256:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-07",
    "latitude": 33.6167,
    "local_rank": null,
@@ -46512,7 +46513,7 @@
    "station": "73256",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46735,7 +46736,7 @@
    "first_seen": "2026-12-08T02:50:28+09:00",
    "flag": 12,
    "id": "tmax:73341:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-09-02",
    "latitude": 33.4467,
    "local_rank": null,
@@ -46794,7 +46795,7 @@
    "station": "73341",
    "stats_period": "1997/82026/12",
    "stats_start": 1997,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -46923,7 +46924,7 @@
    "first_seen": "2026-12-08T14:20:26+09:00",
    "flag": 12,
    "id": "tmax:73442:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "1969-08-13",
    "latitude": 33.2267,
    "local_rank": null,
@@ -46982,7 +46983,7 @@
    "station": "73442",
    "stats_period": "1922/42026/12",
    "stats_start": 1922,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47111,7 +47112,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:73446:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 33.2533,
    "local_rank": null,
@@ -47170,7 +47171,7 @@
    "station": "73446",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -47205,7 +47206,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:73516:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 32.9633,
    "local_rank": null,
@@ -47264,7 +47265,7 @@
    "station": "73516",
    "stats_period": "1978/12026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47299,7 +47300,7 @@
    "first_seen": "2026-12-08T12:20:26+09:00",
    "flag": 12,
    "id": "tmax:74056:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-31",
    "latitude": 33.765,
    "local_rank": null,
@@ -47358,7 +47359,7 @@
    "station": "74056",
    "stats_period": "1979/12026/12",
    "stats_start": 1979,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47393,7 +47394,7 @@
    "first_seen": "2026-12-08T13:10:25+09:00",
    "flag": 12,
    "id": "tmax:74071:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 33.7533,
    "local_rank": null,
@@ -47452,7 +47453,7 @@
    "station": "74071",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47581,7 +47582,7 @@
    "first_seen": "2026-12-08T12:30:36+09:00",
    "flag": 12,
    "id": "tmax:74136:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.6983,
    "local_rank": null,
@@ -47640,7 +47641,7 @@
    "station": "74136",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47769,7 +47770,7 @@
    "first_seen": "2026-12-08T09:50:25+09:00",
    "flag": 12,
    "id": "tmax:74182:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.5667,
    "local_rank": null,
@@ -47828,7 +47829,7 @@
    "station": "74182",
    "stats_period": "1886/12026/12",
    "stats_start": 1886,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -47957,7 +47958,7 @@
    "first_seen": "2026-12-08T10:40:25+09:00",
    "flag": 12,
    "id": "tmax:74187:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-30",
    "latitude": 33.59,
    "local_rank": null,
@@ -48016,7 +48017,7 @@
    "station": "74187",
    "stats_period": "1978/32026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48145,7 +48146,7 @@
    "first_seen": "2026-12-08T10:10:25+09:00",
    "flag": 12,
    "id": "tmax:74188:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-11",
    "latitude": 33.545,
    "local_rank": null,
@@ -48204,7 +48205,7 @@
    "station": "74188",
    "stats_period": "2003/12026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48333,7 +48334,7 @@
    "first_seen": "2026-12-08T10:20:25+09:00",
    "flag": 12,
    "id": "tmax:74271:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-06",
    "latitude": 33.4883,
    "local_rank": null,
@@ -48392,7 +48393,7 @@
    "station": "74271",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48521,7 +48522,7 @@
    "first_seen": "2026-12-08T11:00:47+09:00",
    "flag": 12,
    "id": "tmax:74311:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-07-29",
    "latitude": 33.385,
    "local_rank": null,
@@ -48580,7 +48581,7 @@
    "station": "74311",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48709,7 +48710,7 @@
    "first_seen": "2026-12-08T12:20:26+09:00",
    "flag": 12,
    "id": "tmax:74361:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.2067,
    "local_rank": null,
@@ -48768,7 +48769,7 @@
    "station": "74361",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48803,7 +48804,7 @@
    "first_seen": "2026-12-08T11:00:47+09:00",
    "flag": 12,
    "id": "tmax:74372:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.2517,
    "local_rank": null,
@@ -48862,7 +48863,7 @@
    "station": "74372",
    "stats_period": "1920/72026/12",
    "stats_start": 1920,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -48991,7 +48992,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:74381:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 33.17,
    "local_rank": null,
@@ -49050,7 +49051,7 @@
    "station": "74381",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -49085,7 +49086,7 @@
    "first_seen": "2026-12-08T01:20:28+09:00",
    "flag": 12,
    "id": "tmax:74436:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-30",
    "latitude": 33.0783,
    "local_rank": null,
@@ -49144,7 +49145,7 @@
    "station": "74436",
    "stats_period": "1977/122026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -49273,7 +49274,7 @@
    "first_seen": "2026-12-08T13:00:43+09:00",
    "flag": 12,
    "id": "tmax:74447:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-08-16",
    "latitude": 32.905,
    "local_rank": null,
@@ -49332,7 +49333,7 @@
    "station": "74447",
    "stats_period": "1943/12026/12",
    "stats_start": 1943,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -49555,7 +49556,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:74456:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 32.99,
    "local_rank": null,
@@ -49614,7 +49615,7 @@
    "station": "74456",
    "stats_period": "1976/22026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -49837,7 +49838,7 @@
    "first_seen": "2026-12-08T13:20:25+09:00",
    "flag": 12,
    "id": "tmax:81231:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-23",
    "latitude": 34.2617,
    "local_rank": null,
@@ -49896,7 +49897,7 @@
    "station": "81231",
    "stats_period": "1976/22026/12",
    "stats_start": 1976,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -49931,7 +49932,7 @@
    "first_seen": "2026-12-08T10:30:34+09:00",
    "flag": 12,
    "id": "tmax:81321:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 34.155,
    "local_rank": null,
@@ -49990,7 +49991,7 @@
    "station": "81321",
    "stats_period": "1977/22026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -50212,7 +50213,7 @@
    "first_seen": "2026-12-08T02:00:46+09:00",
    "flag": 12,
    "id": "tmax:81486:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-07",
    "latitude": 33.9033,
    "local_rank": null,
@@ -50271,7 +50272,7 @@
    "station": "81486",
    "stats_period": "1977/22026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -51338,7 +51339,7 @@
    "first_seen": "2026-12-08T11:50:25+09:00",
    "flag": 12,
    "id": "tmax:83431:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 32.845,
    "local_rank": null,
@@ -51397,7 +51398,7 @@
    "station": "83431",
    "stats_period": "1977/32026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -51432,7 +51433,7 @@
    "first_seen": "2026-12-08T11:50:25+09:00",
    "flag": 12,
    "id": "tmax:83476:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 32.795,
    "local_rank": null,
@@ -51491,7 +51492,7 @@
    "station": "83476",
    "stats_period": "1977/22026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -54964,7 +54965,7 @@
    "first_seen": "2026-12-08T12:20:26+09:00",
    "flag": 12,
    "id": "tmax:87141:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-02",
    "latitude": 32.5817,
    "local_rank": null,
@@ -55023,7 +55024,7 @@
    "station": "87141",
    "stats_period": "1961/62026/12",
    "stats_start": 1961,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST"
    ],
@@ -58870,7 +58871,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:88821:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-03",
    "latitude": 28.43,
    "local_rank": null,
@@ -58929,7 +58930,7 @@
    "station": "88821",
    "stats_period": "2003/12026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -59058,7 +59059,7 @@
    "first_seen": "2026-12-08T11:30:35+09:00",
    "flag": 12,
    "id": "tmax:88851:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2017-08-31",
    "latitude": 28.32,
    "local_rank": null,
@@ -59117,7 +59118,7 @@
    "station": "88851",
    "stats_period": "2000/32026/12",
    "stats_start": 2000,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -59622,7 +59623,7 @@
    "first_seen": "2026-12-08T12:20:26+09:00",
    "flag": 12,
    "id": "tmax:88931:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-07-26",
    "latitude": 27.835,
    "local_rank": null,
@@ -59681,7 +59682,7 @@
    "station": "88931",
    "stats_period": "2003/32026/12",
    "stats_start": 2003,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -59998,7 +59999,7 @@
    "first_seen": "2026-12-08T14:10:25+09:00",
    "flag": 12,
    "id": "tmax:88971:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2024-08-17",
    "latitude": 27.4317,
    "local_rank": null,
@@ -60057,7 +60058,7 @@
    "station": "88971",
    "stats_period": "1969/52026/12",
    "stats_start": 1969,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -60186,7 +60187,7 @@
    "first_seen": "2026-12-08T12:00:48+09:00",
    "flag": 12,
    "id": "tmax:88986:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2025-07-06",
    "latitude": 27.0433,
    "local_rank": null,
@@ -60245,7 +60246,7 @@
    "station": "88986",
    "stats_period": "2000/32026/12",
    "stats_start": 2000,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -60750,7 +60751,7 @@
    "first_seen": "2026-12-08T14:00:50+09:00",
    "flag": 12,
    "id": "tmax:94001:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2022-08-25",
    "latitude": 24.5067,
    "local_rank": null,
@@ -60809,7 +60810,7 @@
    "station": "94001",
    "stats_period": "1977/32026/12",
    "stats_start": 1977,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -60937,7 +60938,7 @@
    "first_seen": "2026-12-08T14:40:26+09:00",
    "flag": 12,
    "id": "tmax:94017:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-05",
    "latitude": 24.4667,
    "local_rank": null,
@@ -60996,7 +60997,7 @@
    "station": "94017",
    "stats_period": "1956/112026/12",
    "stats_start": 1956,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
@@ -61218,7 +61219,7 @@
    "first_seen": "2026-12-08T13:00:43+09:00",
    "flag": 12,
    "id": "tmax:94101:2026-12-08",
-   "last_seen": "2026-12-09T04:50:24+09:00",
+   "last_seen": "2026-12-09T05:00:43+09:00",
    "last_stricter_date": "2026-08-04",
    "latitude": 24.265,
    "local_rank": null,
@@ -61277,7 +61278,7 @@
    "station": "94101",
    "stats_period": "1978/32026/12",
    "stats_start": 1978,
-   "status": "PROVISIONAL",
+   "status": "CONFIRMED",
    "tags": [
     "MONTHLY_1ST_TIE",
     "PREFECTURE_CLUSTER"
@@ -61305,42 +61306,42 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-09T04:50:24+09:00",
- "runs": 11527,
+ "last_run": "2026-12-09T05:00:43+09:00",
+ "runs": 11528,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 08 Dec 2026 18:46:12 GMT",
-   "last_success": "2026-12-09T04:00:47+09:00",
-   "source_time": "2026-12-09T03:00"
+   "last_modified": "Tue, 08 Dec 2026 19:46:04 GMT",
+   "last_success": "2026-12-09T05:00:45+09:00",
+   "source_time": "2026-12-09T04:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 08 Dec 2026 18:46:12 GMT",
-   "last_success": "2026-12-09T04:00:46+09:00",
-   "source_time": "2026-12-09T03:00"
+   "last_modified": "Tue, 08 Dec 2026 19:46:04 GMT",
+   "last_success": "2026-12-09T05:00:43+09:00",
+   "source_time": "2026-12-09T04:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 08 Dec 2026 19:40:48 GMT",
-   "last_success": "2026-12-09T04:50:25+09:00",
-   "source_time": "2026-12-09T04:20"
+   "last_modified": "Tue, 08 Dec 2026 19:50:48 GMT",
+   "last_success": "2026-12-09T05:00:47+09:00",
+   "source_time": "2026-12-09T04:40"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 08 Dec 2026 19:40:46 GMT",
-   "last_success": "2026-12-09T04:50:26+09:00",
-   "source_time": "2026-12-09T04:20"
+   "last_modified": "Tue, 08 Dec 2026 19:50:46 GMT",
+   "last_success": "2026-12-09T05:00:48+09:00",
+   "source_time": "2026-12-09T04:40"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 08 Dec 2026 19:40:47 GMT",
+   "last_modified": "Tue, 08 Dec 2026 20:00:42 GMT",
    "last_success": "2026-12-09T04:30:40+09:00",
    "source_time": "2026-12-09T04:00"
   },
