@@ -59803,7 +59803,7 @@
    "first_seen": "2026-12-09T12:00:44+09:00",
    "flag": 12,
    "id": "tmax:92006:2026-12-09",
-   "last_seen": "2026-12-10T01:50:28+09:00",
+   "last_seen": "2026-12-10T02:00:51+09:00",
    "last_stricter_date": "2024-08-17",
    "latitude": 25.9433,
    "local_rank": null,
@@ -60733,42 +60733,42 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-10T01:50:28+09:00",
- "runs": 11655,
+ "last_run": "2026-12-10T02:00:51+09:00",
+ "runs": 11656,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 09 Dec 2026 15:50:23 GMT",
-   "last_success": "2026-12-10T01:00:47+09:00",
-   "source_time": "2026-12-09T24:00"
+   "last_modified": "Wed, 09 Dec 2026 16:46:02 GMT",
+   "last_success": "2026-12-10T02:00:52+09:00",
+   "source_time": "2026-12-10T01:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 09 Dec 2026 15:50:22 GMT",
-   "last_success": "2026-12-10T01:00:46+09:00",
-   "source_time": "2026-12-09T24:00"
+   "last_modified": "Wed, 09 Dec 2026 16:46:02 GMT",
+   "last_success": "2026-12-10T02:00:51+09:00",
+   "source_time": "2026-12-10T01:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 09 Dec 2026 16:40:42 GMT",
-   "last_success": "2026-12-10T01:50:28+09:00",
-   "source_time": "2026-12-10T01:20"
+   "last_modified": "Wed, 09 Dec 2026 16:50:46 GMT",
+   "last_success": "2026-12-10T02:00:54+09:00",
+   "source_time": "2026-12-10T01:40"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 09 Dec 2026 16:40:38 GMT",
-   "last_success": "2026-12-10T01:50:29+09:00",
-   "source_time": "2026-12-10T01:20"
+   "last_modified": "Wed, 09 Dec 2026 16:50:42 GMT",
+   "last_success": "2026-12-10T02:00:55+09:00",
+   "source_time": "2026-12-10T01:40"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 09 Dec 2026 16:40:39 GMT",
+   "last_modified": "Wed, 09 Dec 2026 17:00:41 GMT",
    "last_success": "2026-12-10T01:30:40+09:00",
    "source_time": "2026-12-10T01:00"
   },
