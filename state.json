@@ -6895,7 +6895,7 @@
    "first_seen": "2026-12-11T09:00:47+09:00",
    "flag": 12,
    "id": "pre1h:69101:2026-12-11",
-   "last_seen": "2026-12-11T09:00:47+09:00",
+   "last_seen": "2026-12-11T09:10:27+09:00",
    "last_stricter_date": "2021-07-07",
    "latitude": 35.4733,
    "local_rank": null,
@@ -6958,7 +6958,7 @@
    "tags": [
     "MONTHLY_1ST"
    ],
-   "time": "08:40",
+   "time": "08:45",
    "top3": [
     [
      1,
@@ -58247,8 +58247,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-11T09:00:47+09:00",
- "runs": 11844,
+ "last_run": "2026-12-11T09:10:27+09:00",
+ "runs": 11845,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -58268,7 +58268,7 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Thu, 10 Dec 2026 23:50:39 GMT",
+   "last_modified": "Fri, 11 Dec 2026 00:00:48 GMT",
    "last_success": "2026-12-11T09:00:50+09:00",
    "source_time": "2026-12-11T08:40"
   },
