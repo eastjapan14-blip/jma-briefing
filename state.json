@@ -1122,17 +1122,6 @@
    "notified_members": 2,
    "pref": "東京都"
   },
-  "tmax:沖縄県:2026-12-05": {
-   "date": "2026-12-05",
-   "members": [
-    "93012",
-    "94101"
-   ],
-   "metric": "tmax",
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_members": 2,
-   "pref": "沖縄県"
-  },
   "tmax:沖縄県:2026-12-07": {
    "date": "2026-12-07",
    "members": [
@@ -1211,20 +1200,6 @@
    "notified_members": 2,
    "pref": "福岡県"
   },
-  "tmax:長崎県:2026-12-05": {
-   "date": "2026-12-05",
-   "members": [
-    "84012",
-    "84072",
-    "84076",
-    "84306",
-    "84597"
-   ],
-   "metric": "tmax",
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_members": 5,
-   "pref": "長崎県"
-  },
   "tmax:長崎県:2026-12-06": {
    "date": "2026-12-06",
    "members": [
@@ -1251,17 +1226,6 @@
    "notified_at": "2026-12-07T17:40:24+09:00",
    "notified_members": 3,
    "pref": "長崎県"
-  },
-  "tmax:長野県:2026-12-05": {
-   "date": "2026-12-05",
-   "members": [
-    "48466",
-    "48571"
-   ],
-   "metric": "tmax",
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_members": 2,
-   "pref": "長野県"
   },
   "tmax:長野県:2026-12-08": {
    "date": "2026-12-08",
@@ -1359,17 +1323,6 @@
    "notified_members": 14,
    "pref": "高知県"
   },
-  "tmax:鹿児島県:2026-12-05": {
-   "date": "2026-12-05",
-   "members": [
-    "88166",
-    "88931"
-   ],
-   "metric": "tmax",
-   "notified_at": "2026-12-05T14:50:25+09:00",
-   "notified_members": 2,
-   "pref": "鹿児島県"
-  },
   "tmax:鹿児島県:2026-12-06": {
    "date": "2026-12-06",
    "members": [
@@ -1438,7 +1391,6 @@
   }
  },
  "confirm_checked": {
-  "2026-12-05": true,
   "2026-12-06": true,
   "2026-12-07": true,
   "2026-12-08": true,
@@ -35783,194 +35735,6 @@
    "value": 24.9,
    "years_since": 2
   },
-  "tmax:48466:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 1068,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T14:00:57+09:00",
-   "first_seen": "2026-12-05T13:10:23+09:00",
-   "flag": 12,
-   "id": "tmax:48466:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-07-25",
-   "latitude": 36.0883,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 137.6833,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     17.3,
-     "2004-12-05"
-    ],
-    [
-     2,
-     17.2,
-     "2026-12-02"
-    ],
-    [
-     3,
-     16.3,
-     "2023-12-10"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "松本市",
-   "name": "奈川",
-   "notifiable": true,
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長野県",
-   "pref_full": "長野県",
-   "prev": {
-    "date": "2020-08-20",
-    "value": 34.4
-   },
-   "prev_monthly": {
-    "date": "2004-12-05",
-    "value": 17.3
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=48&block_no=1312&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "48466",
-   "stats_period": "1978/112026/12",
-   "stats_start": 1978,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "13:02",
-   "top3": [
-    [
-     1,
-     34.4,
-     "2020-08-20"
-    ],
-    [
-     2,
-     34.1,
-     "2026-07-23"
-    ],
-    [
-     3,
-     33.9,
-     "2022-08-02"
-    ]
-   ],
-   "unit": "℃",
-   "value": 17.9,
-   "years_since": 0
-  },
-  "tmax:48571:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 1350,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T14:01:00+09:00",
-   "first_seen": "2026-12-05T13:10:23+09:00",
-   "flag": 12,
-   "id": "tmax:48571:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2025-08-05",
-   "latitude": 35.9483,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 138.4717,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     16.9,
-     "1990-12-01"
-    ],
-    [
-     2,
-     16.0,
-     "2023-12-09"
-    ],
-    [
-     3,
-     15.9,
-     "2023-12-10"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "南佐久郡南牧村",
-   "name": "野辺山",
-   "notifiable": true,
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長野県",
-   "pref_full": "長野県",
-   "prev": {
-    "date": "2003-08-23",
-    "value": 31.0
-   },
-   "prev_monthly": {
-    "date": "1990-12-01",
-    "value": 16.9
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=48&block_no=0415&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "48571",
-   "stats_period": "1978/112026/12",
-   "stats_start": 1978,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "12:46",
-   "top3": [
-    [
-     1,
-     31.0,
-     "2003-08-23"
-    ],
-    [
-     2,
-     30.8,
-     "2022-06-29"
-    ],
-    [
-     3,
-     30.8,
-     "2020-08-15"
-    ]
-   ],
-   "unit": "℃",
-   "value": 17.2,
-   "years_since": 1
-  },
   "tmax:48606:2026-12-08": {
    "date": "2026-12-08",
    "elevation": 750,
@@ -47897,99 +47661,6 @@
    "value": 26.3,
    "years_since": 0
   },
-  "tmax:83201:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 435,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T16:00:58+09:00",
-   "first_seen": "2026-12-05T14:30:32+09:00",
-   "flag": 12,
-   "id": "tmax:83201:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-03",
-   "latitude": 33.2533,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 131.3467,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": true,
-   "monthly_top3": [
-    [
-     1,
-     21.8,
-     "2018-12-04"
-    ],
-    [
-     2,
-     21.5,
-     "2023-12-15"
-    ],
-    [
-     3,
-     20.7,
-     "2026-12-02"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "由布市",
-   "name": "湯布院",
-   "notifiable": true,
-   "notified_at": "2026-12-05T14:30:32+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "大分県",
-   "pref_full": "大分県",
-   "prev": {
-    "date": "2013-08-10",
-    "value": 35.9
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 21.8
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=83&block_no=0799&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "83201",
-   "stats_period": "1977/22026/12",
-   "stats_start": 1977,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST_TIE"
-   ],
-   "time": "14:07",
-   "top3": [
-    [
-     1,
-     35.9,
-     "2013-08-10"
-    ],
-    [
-     2,
-     35.8,
-     "2026-08-02"
-    ],
-    [
-     3,
-     35.7,
-     "2026-07-25"
-    ]
-   ],
-   "unit": "℃",
-   "value": 21.8,
-   "years_since": 0
-  },
   "tmax:83201:2026-12-07": {
    "date": "2026-12-07",
    "elevation": 435,
@@ -48554,194 +48225,6 @@
    "value": 24.3,
    "years_since": 0
   },
-  "tmax:84012:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 63,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T22:00:54+09:00",
-   "first_seen": "2026-12-05T19:40:32+09:00",
-   "flag": 12,
-   "id": "tmax:84012:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-02",
-   "latitude": 34.6983,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 129.445,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     21.5,
-     "2018-12-03"
-    ],
-    [
-     2,
-     21.3,
-     "2018-12-04"
-    ],
-    [
-     3,
-     20.8,
-     "2023-12-15"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "対馬市",
-   "name": "鰐浦",
-   "notifiable": true,
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長崎県",
-   "pref_full": "長崎県",
-   "prev": {
-    "date": "2026-08-02",
-    "value": 36.7
-   },
-   "prev_monthly": {
-    "date": "2018-12-03",
-    "value": 21.5
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=84&block_no=1453&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "84012",
-   "stats_period": "1995/82026/12",
-   "stats_start": 1995,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "22:33",
-   "top3": [
-    [
-     1,
-     36.7,
-     "2026-08-02"
-    ],
-    [
-     2,
-     36.0,
-     "2013-08-19"
-    ],
-    [
-     3,
-     35.6,
-     "2026-07-26"
-    ]
-   ],
-   "unit": "℃",
-   "value": 23.4,
-   "years_since": 0
-  },
-  "tmax:84072:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 5,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-06T00:01:02+09:00",
-   "first_seen": "2026-12-05T21:30:36+09:00",
-   "flag": 12,
-   "id": "tmax:84072:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-02",
-   "latitude": 34.1967,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 129.2917,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     22.3,
-     "1954-12-01"
-    ],
-    [
-     2,
-     22.3,
-     "1890-12-03"
-    ],
-    [
-     3,
-     21.9,
-     "1904-12-07"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "対馬市",
-   "name": "厳原",
-   "notifiable": true,
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長崎県",
-   "pref_full": "長崎県",
-   "prev": {
-    "date": "2018-07-26",
-    "value": 36.9
-   },
-   "prev_monthly": {
-    "date": "1954-12-01",
-    "value": 22.3
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=84&block_no=47800&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "84072",
-   "stats_period": "1886/92026/12",
-   "stats_start": 1886,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "23:56",
-   "top3": [
-    [
-     1,
-     36.9,
-     "2018-07-26"
-    ],
-    [
-     2,
-     36.8,
-     "2016-08-13"
-    ],
-    [
-     3,
-     36.6,
-     "2013-08-20"
-    ]
-   ],
-   "unit": "℃",
-   "value": 23.3,
-   "years_since": 0
-  },
   "tmax:84072:2026-12-06": {
    "date": "2026-12-06",
    "elevation": 5,
@@ -48796,194 +48279,6 @@
    "unit": "℃",
    "value": 22.8,
    "years_since": null
-  },
-  "tmax:84076:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 63,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T22:00:57+09:00",
-   "first_seen": "2026-12-05T21:00:42+09:00",
-   "flag": 12,
-   "id": "tmax:84076:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-02",
-   "latitude": 34.285,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 129.33,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     21.9,
-     "2018-12-04"
-    ],
-    [
-     2,
-     21.8,
-     "2003-12-05"
-    ],
-    [
-     3,
-     21.7,
-     "2023-12-15"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "対馬市",
-   "name": "美津島",
-   "notifiable": true,
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長崎県",
-   "pref_full": "長崎県",
-   "prev": {
-    "date": "2013-08-10",
-    "value": 35.7
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 21.9
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=84&block_no=1538&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "84076",
-   "stats_period": "2003/12026/12",
-   "stats_start": 2003,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "22:33",
-   "top3": [
-    [
-     1,
-     35.7,
-     "2013-08-10"
-    ],
-    [
-     2,
-     35.4,
-     "2026-08-01"
-    ],
-    [
-     3,
-     35.4,
-     "2026-07-27"
-    ]
-   ],
-   "unit": "℃",
-   "value": 22.9,
-   "years_since": 0
-  },
-  "tmax:84306:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 18,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T21:01:01+09:00",
-   "first_seen": "2026-12-05T21:00:42+09:00",
-   "flag": 12,
-   "id": "tmax:84306:2026-12-05",
-   "last_seen": "2026-12-06T01:00:42+09:00",
-   "last_stricter_date": "2026-08-07",
-   "latitude": 33.0133,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 129.6517,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": true,
-   "monthly_top3": [
-    [
-     1,
-     22.4,
-     "2025-12-20"
-    ],
-    [
-     2,
-     22.1,
-     "2026-12-02"
-    ],
-    [
-     3,
-     21.9,
-     "2023-12-15"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": null,
-   "name": "西海",
-   "notifiable": true,
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長崎県",
-   "pref_full": "長崎県",
-   "prev": {
-    "date": "2026-08-07",
-    "value": 38.2
-   },
-   "prev_monthly": {
-    "date": "2025-12-20",
-    "value": 22.4
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": true,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=84&block_no=1672&year=&month=&day=&view=",
-   "sources": [
-    "csv"
-   ],
-   "station": "84306",
-   "stats_period": "2021/32026/12",
-   "stats_start": 2021,
-   "status": "UNLISTED",
-   "tags": [
-    "MONTHLY_1ST_TIE",
-    "PREFECTURE_CLUSTER",
-    "SHORT_STATS"
-   ],
-   "time": "20:15",
-   "top3": [
-    [
-     1,
-     38.2,
-     "2026-08-07"
-    ],
-    [
-     2,
-     38.1,
-     "2026-08-03"
-    ],
-    [
-     3,
-     38.0,
-     "2023-08-06"
-    ]
-   ],
-   "unit": "℃",
-   "value": 22.4,
-   "years_since": 0
   },
   "tmax:84306:2026-12-06": {
    "date": "2026-12-06",
@@ -49641,100 +48936,6 @@
    ],
    "unit": "℃",
    "value": 25.1,
-   "years_since": 0
-  },
-  "tmax:84597:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 4,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-06T01:00:55+09:00",
-   "first_seen": "2026-12-05T19:00:41+09:00",
-   "flag": 12,
-   "id": "tmax:84597:2026-12-05",
-   "last_seen": "2026-12-06T01:00:42+09:00",
-   "last_stricter_date": "2026-08-26",
-   "latitude": 32.5817,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 129.7767,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     21.5,
-     "2025-12-01"
-    ],
-    [
-     2,
-     21.3,
-     "2025-12-20"
-    ],
-    [
-     3,
-     21.0,
-     "2023-12-15"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": null,
-   "name": "脇岬",
-   "notifiable": true,
-   "notified_at": "2026-12-05T21:30:36+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "長崎県",
-   "pref_full": "長崎県",
-   "prev": {
-    "date": "2026-08-06",
-    "value": 36.8
-   },
-   "prev_monthly": {
-    "date": "2026-12-01",
-    "value": 22.0
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": true,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=84&block_no=1670&year=&month=&day=&view=",
-   "sources": [
-    "csv"
-   ],
-   "station": "84597",
-   "stats_period": "2021/12026/12",
-   "stats_start": 2021,
-   "status": "UNLISTED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER",
-    "SHORT_STATS"
-   ],
-   "time": "23:32",
-   "top3": [
-    [
-     1,
-     36.8,
-     "2026-08-06"
-    ],
-    [
-     2,
-     36.2,
-     "2023-08-05"
-    ],
-    [
-     3,
-     35.7,
-     "2025-07-25"
-    ]
-   ],
-   "unit": "℃",
-   "value": 22.7,
    "years_since": 0
   },
   "tmax:84597:2026-12-06": {
@@ -50959,99 +50160,6 @@
    "value": 22.6,
    "years_since": 0
   },
-  "tmax:86236:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 52,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T15:00:55+09:00",
-   "first_seen": "2026-12-05T13:50:31+09:00",
-   "flag": 12,
-   "id": "tmax:86236:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-28",
-   "latitude": 32.6717,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 130.8167,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     24.6,
-     "2018-12-04"
-    ],
-    [
-     2,
-     23.9,
-     "2026-12-01"
-    ],
-    [
-     3,
-     23.4,
-     "2023-12-15"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "上益城郡甲佐町",
-   "name": "甲佐",
-   "notifiable": true,
-   "notified_at": "2026-12-05T13:50:31+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "熊本県",
-   "pref_full": "熊本県",
-   "prev": {
-    "date": "2026-08-03",
-    "value": 39.8
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 24.6
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=86&block_no=0842&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "86236",
-   "stats_period": "1977/22026/12",
-   "stats_start": 1977,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST"
-   ],
-   "time": "13:13",
-   "top3": [
-    [
-     1,
-     39.8,
-     "2026-08-03"
-    ],
-    [
-     2,
-     39.1,
-     "2026-08-26"
-    ],
-    [
-     3,
-     38.9,
-     "2024-08-24"
-    ]
-   ],
-   "unit": "℃",
-   "value": 24.9,
-   "years_since": 0
-  },
   "tmax:86236:2026-12-06": {
    "date": "2026-12-06",
    "elevation": 52,
@@ -52177,99 +51285,6 @@
    ],
    "unit": "℃",
    "value": 29.7,
-   "years_since": 0
-  },
-  "tmax:87206:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 250,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T15:00:58+09:00",
-   "first_seen": "2026-12-05T14:00:42+09:00",
-   "flag": 12,
-   "id": "tmax:87206:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-02",
-   "latitude": 32.385,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 131.3317,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     23.7,
-     "1992-12-01"
-    ],
-    [
-     2,
-     23.0,
-     "2023-12-15"
-    ],
-    [
-     3,
-     23.0,
-     "2018-12-04"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "東臼杵郡美郷町",
-   "name": "神門",
-   "notifiable": true,
-   "notified_at": "2026-12-05T14:00:42+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "宮崎県",
-   "pref_full": "宮崎県",
-   "prev": {
-    "date": "2026-08-02",
-    "value": 39.9
-   },
-   "prev_monthly": {
-    "date": "1992-12-01",
-    "value": 23.7
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=87&block_no=1353&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "87206",
-   "stats_period": "1979/22026/12",
-   "stats_start": 1979,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST"
-   ],
-   "time": "13:29",
-   "top3": [
-    [
-     1,
-     39.9,
-     "2026-08-02"
-    ],
-    [
-     2,
-     39.5,
-     "2026-08-01"
-    ],
-    [
-     3,
-     39.2,
-     "2026-07-31"
-    ]
-   ],
-   "unit": "℃",
-   "value": 23.8,
    "years_since": 0
   },
   "tmax:87206:2026-12-06": {
@@ -53868,100 +52883,6 @@
    ],
    "unit": "℃",
    "value": 25.8,
-   "years_since": 0
-  },
-  "tmax:88166:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 272,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T15:00:58+09:00",
-   "first_seen": "2026-12-05T13:50:31+09:00",
-   "flag": 12,
-   "id": "tmax:88166:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-02",
-   "latitude": 31.8033,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 130.7183,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": true,
-   "monthly_top3": [
-    [
-     1,
-     21.7,
-     "2018-12-04"
-    ],
-    [
-     2,
-     21.4,
-     "2023-12-15"
-    ],
-    [
-     3,
-     21.3,
-     "2023-12-10"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "霧島市",
-   "name": "溝辺",
-   "notifiable": true,
-   "notified_at": "2026-12-05T14:50:25+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "鹿児島県",
-   "pref_full": "鹿児島県",
-   "prev": {
-    "date": "2026-08-02",
-    "value": 36.7
-   },
-   "prev_monthly": {
-    "date": "2026-12-01",
-    "value": 21.7
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=88&block_no=0881&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "88166",
-   "stats_period": "1995/32026/12",
-   "stats_start": 1995,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST_TIE",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "13:19",
-   "top3": [
-    [
-     1,
-     36.7,
-     "2026-08-02"
-    ],
-    [
-     2,
-     36.2,
-     "2020-08-18"
-    ],
-    [
-     3,
-     36.0,
-     "2020-08-17"
-    ]
-   ],
-   "unit": "℃",
-   "value": 21.7,
    "years_since": 0
   },
   "tmax:88166:2026-12-06": {
@@ -56275,100 +55196,6 @@
    "value": 27.7,
    "years_since": 0
   },
-  "tmax:88931:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 2,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T16:01:01+09:00",
-   "first_seen": "2026-12-05T14:50:25+09:00",
-   "flag": 12,
-   "id": "tmax:88931:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-07-26",
-   "latitude": 27.835,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 128.88,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": true,
-   "monthly_top3": [
-    [
-     1,
-     27.2,
-     "2018-12-04"
-    ],
-    [
-     2,
-     27.1,
-     "2023-12-11"
-    ],
-    [
-     3,
-     26.8,
-     "2018-12-03"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "大島郡天城町",
-   "name": "天城",
-   "notifiable": true,
-   "notified_at": "2026-12-05T14:50:25+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "鹿児島県",
-   "pref_full": "鹿児島県",
-   "prev": {
-    "date": "2024-07-20",
-    "value": 35.9
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 27.2
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=88&block_no=1542&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "88931",
-   "stats_period": "2003/32026/12",
-   "stats_start": 2003,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST_TIE",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "14:23",
-   "top3": [
-    [
-     1,
-     35.9,
-     "2024-07-20"
-    ],
-    [
-     2,
-     35.5,
-     "2024-07-16"
-    ],
-    [
-     3,
-     35.4,
-     "2024-08-02"
-    ]
-   ],
-   "unit": "℃",
-   "value": 27.2,
-   "years_since": 0
-  },
   "tmax:88931:2026-12-06": {
    "date": "2026-12-06",
    "elevation": 2,
@@ -57590,100 +56417,6 @@
    "value": 28.4,
    "years_since": 0
   },
-  "tmax:93012:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 8,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T14:01:03+09:00",
-   "first_seen": "2026-12-05T13:10:23+09:00",
-   "flag": 12,
-   "id": "tmax:93012:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2024-07-21",
-   "latitude": 24.8267,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 125.1433,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     28.8,
-     "2018-12-04"
-    ],
-    [
-     2,
-     28.6,
-     "2016-12-04"
-    ],
-    [
-     3,
-     28.5,
-     "2018-12-06"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "宮古島市",
-   "name": "下地島",
-   "notifiable": true,
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "沖縄県",
-   "pref_full": "沖縄県",
-   "prev": {
-    "date": "2016-07-05",
-    "value": 36.1
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 28.8
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=91&block_no=1490&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "93012",
-   "stats_period": "2003/12026/12",
-   "stats_start": 2003,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "12:38",
-   "top3": [
-    [
-     1,
-     36.1,
-     "2016-07-05"
-    ],
-    [
-     2,
-     35.2,
-     "2014-07-05"
-    ],
-    [
-     3,
-     35.1,
-     "2024-07-20"
-    ]
-   ],
-   "unit": "℃",
-   "value": 29.0,
-   "years_since": 2
-  },
   "tmax:94001:2026-12-08": {
    "date": "2026-12-08",
    "elevation": 11,
@@ -57870,100 +56603,6 @@
    ],
    "unit": "℃",
    "value": 28.1,
-   "years_since": 0
-  },
-  "tmax:94101:2026-12-05": {
-   "date": "2026-12-05",
-   "elevation": 33,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-05T14:01:06+09:00",
-   "first_seen": "2026-12-05T12:30:35+09:00",
-   "flag": 12,
-   "id": "tmax:94101:2026-12-05",
-   "last_seen": "2026-12-06T23:50:25+09:00",
-   "last_stricter_date": "2026-08-04",
-   "latitude": 24.265,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 123.8717,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     28.4,
-     "2018-12-04"
-    ],
-    [
-     2,
-     28.3,
-     "2022-12-04"
-    ],
-    [
-     3,
-     28.3,
-     "2022-12-03"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "八重山郡竹富町",
-   "name": "大原",
-   "notifiable": true,
-   "notified_at": "2026-12-05T13:10:23+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "沖縄県",
-   "pref_full": "沖縄県",
-   "prev": {
-    "date": "2003-07-24",
-    "value": 35.7
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 28.4
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "タイ記録",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=91&block_no=1251&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "94101",
-   "stats_period": "1978/32026/12",
-   "stats_start": 1978,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "13:26",
-   "top3": [
-    [
-     1,
-     35.7,
-     "2003-07-24"
-    ],
-    [
-     2,
-     35.6,
-     "2003-07-23"
-    ],
-    [
-     3,
-     35.3,
-     "2024-07-20"
-    ]
-   ],
-   "unit": "℃",
-   "value": 28.6,
    "years_since": 0
   },
   "tmax:94101:2026-12-06": {
@@ -58154,54 +56793,54 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-12T23:50:23+09:00",
- "runs": 12079,
+ "last_run": "2026-12-13T00:00:50+09:00",
+ "runs": 12080,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 13:50:10 GMT",
-   "last_success": "2026-12-12T23:00:42+09:00",
-   "source_time": "2026-12-12T22:00"
+   "last_modified": "Sat, 12 Dec 2026 14:49:44 GMT",
+   "last_success": "2026-12-13T00:00:52+09:00",
+   "source_time": "2026-12-12T23:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 13:50:09 GMT",
-   "last_success": "2026-12-12T23:00:41+09:00",
-   "source_time": "2026-12-12T22:00"
+   "last_modified": "Sat, 12 Dec 2026 14:49:43 GMT",
+   "last_success": "2026-12-13T00:00:51+09:00",
+   "source_time": "2026-12-12T23:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 14:30:42 GMT",
-   "last_success": "2026-12-12T23:40:24+09:00",
-   "source_time": "2026-12-12T23:10"
+   "last_modified": "Sat, 12 Dec 2026 14:50:43 GMT",
+   "last_success": "2026-12-13T00:00:53+09:00",
+   "source_time": "2026-12-12T23:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 14:30:40 GMT",
-   "last_success": "2026-12-12T23:40:25+09:00",
-   "source_time": "2026-12-12T23:10"
+   "last_modified": "Sat, 12 Dec 2026 14:50:40 GMT",
+   "last_success": "2026-12-13T00:00:55+09:00",
+   "source_time": "2026-12-12T23:30"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 14:30:40 GMT",
+   "last_modified": "Sat, 12 Dec 2026 15:00:43 GMT",
    "last_success": "2026-12-12T23:30:35+09:00",
    "source_time": "2026-12-12T23:00"
   },
   "snc00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 13:52:01 GMT"
+   "last_modified": "Sat, 12 Dec 2026 14:51:37 GMT"
   },
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 12 Dec 2026 13:52:24 GMT"
+   "last_modified": "Sat, 12 Dec 2026 14:52:02 GMT"
   }
  }
 }
