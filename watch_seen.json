@@ -3,6 +3,7 @@
 "pending": {},
 "topics": {
 "大雨・落雷・突風": {
+"九州南部・奄美": "2026-12-13T19:30:31.531540+00:00",
 "沖縄": "2026-12-13T19:20:24.895508+00:00"
 }
 },
@@ -14,6 +15,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261213070807_0_VPCJ50_460100.xml": "2026-12-13T07:10:24.330864+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261213072139_0_VPFJ50_473000.xml": "2026-12-13T07:30:32.055318+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261213072831_0_VPCJ50_471000.xml": "2026-12-13T07:30:32.055318+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261213191751_0_VPCJ50_471000.xml": "2026-12-13T19:20:24.895508+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261213191751_0_VPCJ50_471000.xml": "2026-12-13T19:20:24.895508+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261213192034_0_VPCJ50_460100.xml": "2026-12-13T19:30:31.531540+00:00"
 }
 }
