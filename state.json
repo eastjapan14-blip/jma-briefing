@@ -15983,7 +15983,7 @@
    "first_seen": "2026-12-13T20:30:32+09:00",
    "flag": 12,
    "id": "pre1h:87406:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": "2025-08-07",
    "latitude": 31.8433,
    "local_rank": null,
@@ -25231,7 +25231,7 @@
    "first_seen": "2026-12-13T22:20:24+09:00",
    "flag": 12,
    "id": "pre24h:87293:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": null,
    "latitude": 32.1233,
    "local_rank": null,
@@ -25408,7 +25408,7 @@
    "first_seen": "2026-12-13T22:30:31+09:00",
    "flag": 12,
    "id": "pre24h:87406:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": null,
    "latitude": 31.8433,
    "local_rank": null,
@@ -34662,7 +34662,7 @@
    "first_seen": "2026-12-13T22:20:24+09:00",
    "flag": 12,
    "id": "preday:87293:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": "2026-09-04",
    "latitude": 32.1233,
    "local_rank": null,
@@ -34850,7 +34850,7 @@
    "first_seen": "2026-12-13T21:20:23+09:00",
    "flag": 12,
    "id": "preday:87406:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": "2026-09-04",
    "latitude": 31.8433,
    "local_rank": null,
@@ -56940,7 +56940,7 @@
    "first_seen": "2026-12-13T13:20:23+09:00",
    "flag": 12,
    "id": "tmax:94001:2026-12-13",
-   "last_seen": "2026-12-13T23:10:25+09:00",
+   "last_seen": "2026-12-13T23:20:27+09:00",
    "last_stricter_date": "2022-08-25",
    "latitude": 24.5067,
    "local_rank": null,
@@ -57307,8 +57307,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-13T23:10:25+09:00",
- "runs": 12221,
+ "last_run": "2026-12-13T23:20:27+09:00",
+ "runs": 12222,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -57328,21 +57328,21 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 13 Dec 2026 14:00:49 GMT",
-   "last_success": "2026-12-13T23:10:25+09:00",
-   "source_time": "2026-12-13T22:40"
+   "last_modified": "Sun, 13 Dec 2026 14:10:48 GMT",
+   "last_success": "2026-12-13T23:20:27+09:00",
+   "source_time": "2026-12-13T22:50"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 13 Dec 2026 14:00:47 GMT",
-   "last_success": "2026-12-13T23:10:27+09:00",
-   "source_time": "2026-12-13T22:40"
+   "last_modified": "Sun, 13 Dec 2026 14:10:45 GMT",
+   "last_success": "2026-12-13T23:20:29+09:00",
+   "source_time": "2026-12-13T22:50"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 13 Dec 2026 14:00:47 GMT",
+   "last_modified": "Sun, 13 Dec 2026 14:10:46 GMT",
    "last_success": "2026-12-13T22:30:34+09:00",
    "source_time": "2026-12-13T22:00"
   },
