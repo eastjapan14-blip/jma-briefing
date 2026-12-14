@@ -1,7 +1,11 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"大雨・落雷・突風": {
+"宮古島": "2026-12-14T01:50:24.184350+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261212065851_0_VPCJ50_460100.xml": "2026-12-12T07:00:44.112023+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261212195506_0_VPCJ50_460100.xml": "2026-12-12T20:00:45.271387+00:00",
@@ -14,6 +18,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261213192034_0_VPCJ50_460100.xml": "2026-12-13T19:30:31.531540+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261213195317_0_VPFJ50_473000.xml": "2026-12-13T20:00:38.614678+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261213195706_0_VPFJ50_474000.xml": "2026-12-13T20:00:38.614678+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261213203743_0_VPFJ50_420000.xml": "2026-12-13T20:40:24.183479+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261213203743_0_VPFJ50_420000.xml": "2026-12-13T20:40:24.183479+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261214014409_0_VPFJ50_473000.xml": "2026-12-14T01:50:24.184350+00:00"
 }
 }
