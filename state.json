@@ -1499,7 +1499,7 @@
    "first_seen": "2026-12-14T01:50:24+09:00",
    "flag": 12,
    "id": "pre1h:88756:2026-12-14",
-   "last_seen": "2026-12-15T00:10:24+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": "2023-03-23",
    "latitude": 29.61,
    "local_rank": null,
@@ -1531,7 +1531,7 @@
    "monthly_years_since": null,
    "muni": "鹿児島郡十島村",
    "name": "諏訪之瀬島",
-   "notifiable": false,
+   "notifiable": true,
    "notified_at": "2026-12-14T01:50:24+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1545,7 +1545,7 @@
     "date": "2015-12-23",
     "value": 44.5
    },
-   "quality": "CAUTION",
+   "quality": "NORMAL",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1650,7 +1650,7 @@
    "first_seen": "2026-12-14T10:40:22+09:00",
    "flag": 12,
    "id": "pre24h:44281:2026-12-14",
-   "last_seen": "2026-12-15T00:00:44+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 32.4667,
    "local_rank": null,
@@ -1694,7 +1694,7 @@
    "tags": [
     "MONTHLY_1ST"
    ],
-   "time": "23:40",
+   "time": "24:00",
    "top3": [],
    "unit": "mm",
    "value": 83.0,
@@ -1825,7 +1825,7 @@
    "first_seen": "2026-12-14T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:87293:2026-12-14",
-   "last_seen": "2026-12-15T00:00:44+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 32.1233,
    "local_rank": null,
@@ -2002,7 +2002,7 @@
    "first_seen": "2026-12-14T00:30:39+09:00",
    "flag": 12,
    "id": "pre24h:87406:2026-12-14",
-   "last_seen": "2026-12-15T00:00:44+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 31.8433,
    "local_rank": null,
@@ -2651,7 +2651,7 @@
    "first_seen": "2026-12-14T01:50:24+09:00",
    "flag": 12,
    "id": "pre24h:88756:2026-12-14",
-   "last_seen": "2026-12-15T00:00:44+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 29.61,
    "local_rank": null,
@@ -2802,7 +2802,7 @@
    "first_seen": "2026-12-14T11:30:33+09:00",
    "flag": 12,
    "id": "preday:44281:2026-12-14",
-   "last_seen": "2026-12-15T00:10:24+09:00",
+   "last_seen": "2026-12-15T00:20:26+09:00",
    "last_stricter_date": "2022-10-14",
    "latitude": 32.4667,
    "local_rank": null,
@@ -2834,7 +2834,7 @@
    "monthly_years_since": null,
    "muni": "青ヶ島村",
    "name": "青ヶ島",
-   "notifiable": false,
+   "notifiable": true,
    "notified_at": "2026-12-14T11:30:33+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -2848,7 +2848,7 @@
     "date": "2025-12-21",
     "value": 57.0
    },
-   "quality": "CAUTION",
+   "quality": "NORMAL",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -2884,7 +2884,7 @@
     ]
    ],
    "unit": "mm",
-   "value": 82.5,
+   "value": 83.0,
    "years_since": 4
   },
   "preday:87293:2026-12-13": {
@@ -12658,8 +12658,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-15T00:10:24+09:00",
- "runs": 12373,
+ "last_run": "2026-12-15T00:20:26+09:00",
+ "runs": 12374,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -12679,21 +12679,21 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 14 Dec 2026 14:50:40 GMT",
-   "last_success": "2026-12-15T00:00:47+09:00",
-   "source_time": "2026-12-14T23:30"
+   "last_modified": "Mon, 14 Dec 2026 15:10:48 GMT",
+   "last_success": "2026-12-15T00:20:27+09:00",
+   "source_time": "2026-12-14T23:50"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 14 Dec 2026 15:00:47 GMT",
-   "last_success": "2026-12-15T00:00:51+09:00",
-   "source_time": "2026-12-14T23:40"
+   "last_modified": "Mon, 14 Dec 2026 15:10:46 GMT",
+   "last_success": "2026-12-15T00:20:28+09:00",
+   "source_time": "2026-12-14T23:50"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Mon, 14 Dec 2026 15:00:47 GMT",
+   "last_modified": "Mon, 14 Dec 2026 15:10:46 GMT",
    "last_success": "2026-12-14T23:30:39+09:00",
    "source_time": "2026-12-14T23:00"
   },
