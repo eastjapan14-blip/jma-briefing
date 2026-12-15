@@ -398,7 +398,7 @@
    "first_seen": "2026-12-15T00:40:25+09:00",
    "flag": 12,
    "id": "pre24h:44281:2026-12-15",
-   "last_seen": "2026-12-16T06:50:29+09:00",
+   "last_seen": "2026-12-16T07:00:39+09:00",
    "last_stricter_date": null,
    "latitude": 32.4667,
    "local_rank": null,
@@ -1304,42 +1304,42 @@
    "years_since": 4
   }
  },
- "last_run": "2026-12-16T06:50:29+09:00",
- "runs": 12557,
+ "last_run": "2026-12-16T07:00:39+09:00",
+ "runs": 12558,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 20:45:58 GMT",
-   "last_success": "2026-12-16T06:00:42+09:00",
-   "source_time": "2026-12-16T05:00"
+   "last_modified": "Tue, 15 Dec 2026 21:48:44 GMT",
+   "last_success": "2026-12-16T07:00:41+09:00",
+   "source_time": "2026-12-16T06:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 20:45:58 GMT",
-   "last_success": "2026-12-16T06:00:40+09:00",
-   "source_time": "2026-12-16T05:00"
+   "last_modified": "Tue, 15 Dec 2026 21:48:44 GMT",
+   "last_success": "2026-12-16T07:00:39+09:00",
+   "source_time": "2026-12-16T06:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 21:40:43 GMT",
-   "last_success": "2026-12-16T06:50:30+09:00",
-   "source_time": "2026-12-16T06:20"
+   "last_modified": "Tue, 15 Dec 2026 21:50:40 GMT",
+   "last_success": "2026-12-16T07:00:42+09:00",
+   "source_time": "2026-12-16T06:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 21:40:40 GMT",
-   "last_success": "2026-12-16T06:50:31+09:00",
-   "source_time": "2026-12-16T06:20"
+   "last_modified": "Tue, 15 Dec 2026 21:50:35 GMT",
+   "last_success": "2026-12-16T07:00:45+09:00",
+   "source_time": "2026-12-16T06:40"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 21:40:41 GMT",
+   "last_modified": "Tue, 15 Dec 2026 21:50:35 GMT",
    "last_success": "2026-12-16T06:30:36+09:00",
    "source_time": "2026-12-16T06:00"
   },
@@ -1351,7 +1351,7 @@
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Tue, 15 Dec 2026 20:48:16 GMT"
+   "last_modified": "Tue, 15 Dec 2026 21:50:56 GMT"
   }
  }
 }
