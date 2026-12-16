@@ -4,10 +4,12 @@
 "topics": {
 "暴風・落雷・降ひょう": {
 "東北": "2026-12-16T20:20:23.838100+00:00"
+},
+"暴風・高波・落雷": {
+"新潟": "2026-12-16T20:40:25.025947+00:00"
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261213203743_0_VPFJ50_420000.xml": "2026-12-13T20:40:24.183479+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261214014409_0_VPFJ50_473000.xml": "2026-12-14T01:50:24.184350+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261214062709_0_VPFJ50_420000.xml": "2026-12-14T06:30:32.925682+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261215200007_0_VPCJ50_040000.xml": "2026-12-15T20:10:23.746138+00:00",
@@ -16,6 +18,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261216070726_0_VPCJ50_040000.xml": "2026-12-16T07:10:24.759638+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261216072322_0_VPFJ50_050000.xml": "2026-12-16T07:30:32.668272+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261216073107_0_VPFJ50_060000.xml": "2026-12-16T07:40:25.809966+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261216201906_0_VPCJ50_040000.xml": "2026-12-16T20:20:23.838100+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261216201906_0_VPCJ50_040000.xml": "2026-12-16T20:20:23.838100+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261216203532_0_VPFJ50_150000.xml": "2026-12-16T20:40:25.025947+00:00"
 }
 }
