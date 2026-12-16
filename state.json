@@ -32,21 +32,9 @@
    "notified_at": "2026-12-13T22:20:24+09:00",
    "notified_members": 2,
    "pref": "宮崎県"
-  },
-  "tmax:沖縄県:2026-12-09": {
-   "date": "2026-12-09",
-   "members": [
-    "92006",
-    "92011"
-   ],
-   "metric": "tmax",
-   "notified_at": "2026-12-09T13:00:42+09:00",
-   "notified_members": 2,
-   "pref": "沖縄県"
   }
  },
  "confirm_checked": {
-  "2026-12-09": true,
   "2026-12-11": true,
   "2026-12-13": true,
   "2026-12-14": true,
@@ -1023,193 +1011,6 @@
    "value": 65.0,
    "years_since": 0
   },
-  "tmax:92006:2026-12-09": {
-   "date": "2026-12-09",
-   "elevation": 22,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-09T13:00:54+09:00",
-   "first_seen": "2026-12-09T12:00:44+09:00",
-   "flag": 12,
-   "id": "tmax:92006:2026-12-09",
-   "last_seen": "2026-12-10T23:50:30+09:00",
-   "last_stricter_date": "2024-08-17",
-   "latitude": 25.9433,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 131.3267,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     28.3,
-     "2016-12-05"
-    ],
-    [
-     2,
-     27.9,
-     "2022-12-05"
-    ],
-    [
-     3,
-     27.9,
-     "2018-12-04"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "島尻郡北大東村",
-   "name": "北大東",
-   "notifiable": true,
-   "notified_at": "2026-12-09T13:00:42+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "沖縄県",
-   "pref_full": "沖縄県",
-   "prev": {
-    "date": "2024-08-16",
-    "value": 35.1
-   },
-   "prev_monthly": {
-    "date": "2026-12-07",
-    "value": 28.3
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=91&block_no=1517&year=&month=&day=&view=",
-   "sources": [
-    "rank_update",
-    "csv"
-   ],
-   "station": "92006",
-   "stats_period": "2003/12026/12",
-   "stats_start": 2003,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "12:56",
-   "top3": [
-    [
-     1,
-     35.1,
-     "2024-08-16"
-    ],
-    [
-     2,
-     35.1,
-     "2024-07-14"
-    ],
-    [
-     3,
-     34.9,
-     "2017-09-07"
-    ]
-   ],
-   "unit": "℃",
-   "value": 28.6,
-   "years_since": 2
-  },
-  "tmax:92011:2026-12-09": {
-   "date": "2026-12-09",
-   "elevation": 15,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-09T13:00:57+09:00",
-   "first_seen": "2026-12-09T13:00:42+09:00",
-   "flag": 12,
-   "id": "tmax:92011:2026-12-09",
-   "last_seen": "2026-12-10T01:00:45+09:00",
-   "last_stricter_date": "2026-07-25",
-   "latitude": 25.8283,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 131.2283,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "tmax",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     28.3,
-     "2018-12-04"
-    ],
-    [
-     2,
-     28.2,
-     "2026-12-03"
-    ],
-    [
-     3,
-     28.1,
-     "2016-12-05"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": null,
-   "name": "南大東",
-   "notifiable": true,
-   "notified_at": "2026-12-09T13:00:42+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "沖縄県",
-   "pref_full": "沖縄県",
-   "prev": {
-    "date": "1991-07-12",
-    "value": 35.3
-   },
-   "prev_monthly": {
-    "date": "2018-12-04",
-    "value": 28.3
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=91&block_no=47945&year=&month=&day=&view=",
-   "sources": [
-    "csv"
-   ],
-   "station": "92011",
-   "stats_period": "1942/22026/12",
-   "stats_start": 1942,
-   "status": "REVISED",
-   "tags": [
-    "MONTHLY_1ST",
-    "PREFECTURE_CLUSTER"
-   ],
-   "time": "12:00",
-   "top3": [
-    [
-     1,
-     35.3,
-     "1991-07-12"
-    ],
-    [
-     2,
-     35.1,
-     "1945-07-23"
-    ],
-    [
-     3,
-     34.9,
-     "1991-07-09"
-    ]
-   ],
-   "unit": "℃",
-   "value": 28.4,
-   "years_since": 0
-  },
   "tmax:94001:2026-12-13": {
    "date": "2026-12-13",
    "elevation": 11,
@@ -1304,54 +1105,54 @@
    "years_since": 4
   }
  },
- "last_run": "2026-12-16T23:50:43+09:00",
- "runs": 12661,
+ "last_run": "2026-12-17T00:00:57+09:00",
+ "runs": 12662,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 13:50:09 GMT",
-   "last_success": "2026-12-16T23:00:48+09:00",
-   "source_time": "2026-12-16T22:00"
+   "last_modified": "Wed, 16 Dec 2026 14:50:05 GMT",
+   "last_success": "2026-12-17T00:00:58+09:00",
+   "source_time": "2026-12-16T23:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 13:50:08 GMT",
-   "last_success": "2026-12-16T23:00:47+09:00",
-   "source_time": "2026-12-16T22:00"
+   "last_modified": "Wed, 16 Dec 2026 14:50:04 GMT",
+   "last_success": "2026-12-17T00:00:57+09:00",
+   "source_time": "2026-12-16T23:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 14:40:55 GMT",
-   "last_success": "2026-12-16T23:50:44+09:00",
-   "source_time": "2026-12-16T23:20"
+   "last_modified": "Wed, 16 Dec 2026 14:50:53 GMT",
+   "last_success": "2026-12-17T00:01:00+09:00",
+   "source_time": "2026-12-16T23:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 14:40:51 GMT",
-   "last_success": "2026-12-16T23:50:44+09:00",
-   "source_time": "2026-12-16T23:20"
+   "last_modified": "Wed, 16 Dec 2026 14:50:49 GMT",
+   "last_success": "2026-12-17T00:01:01+09:00",
+   "source_time": "2026-12-16T23:30"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 14:40:51 GMT",
+   "last_modified": "Wed, 16 Dec 2026 15:00:53 GMT",
    "last_success": "2026-12-16T23:30:39+09:00",
    "source_time": "2026-12-16T23:00"
   },
   "snc00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 13:52:02 GMT"
+   "last_modified": "Wed, 16 Dec 2026 14:51:56 GMT"
   },
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Wed, 16 Dec 2026 13:52:27 GMT"
+   "last_modified": "Wed, 16 Dec 2026 14:52:21 GMT"
   }
  }
 }
