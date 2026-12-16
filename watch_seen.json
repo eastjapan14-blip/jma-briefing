@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"暴風": {
-"山形": "2026-12-16T07:40:25.809966+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261213191751_0_VPCJ50_471000.xml": "2026-12-13T19:20:24.895508+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261213192034_0_VPCJ50_460100.xml": "2026-12-13T19:30:31.531540+00:00",
