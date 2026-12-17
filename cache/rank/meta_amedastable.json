@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-17T21:10:28+09:00",
+ "fetched_at": "2026-12-17T21:10:30+09:00",
  "table": {
   "11001": {
    "alt": 26,
@@ -34,7 +34,7 @@
    "type": "A"
   },
   "11046": {
-   "alt": 65,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Rebun",
    "kjName": "礼文",
@@ -66,7 +66,7 @@
    "type": "C"
   },
   "11076": {
-   "alt": 13,
+   "alt": 12,
    "elems": "11112110",
    "enName": "Hamaoni-Shibetsu",
    "kjName": "浜鬼志別",
@@ -98,7 +98,7 @@
    "type": "C"
   },
   "11121": {
-   "alt": 23,
+   "alt": 29,
    "elems": "11112110",
    "enName": "Numakawa",
    "kjName": "沼川",
@@ -114,7 +114,7 @@
    "type": "C"
   },
   "11151": {
-   "alt": 14,
+   "alt": 17,
    "elems": "11112010",
    "enName": "Kutsugata",
    "kjName": "沓形",
@@ -130,7 +130,7 @@
    "type": "C"
   },
   "11176": {
-   "alt": 14,
+   "alt": 15,
    "elems": "11112110",
    "enName": "Toyotomi",
    "kjName": "豊富",
@@ -146,7 +146,7 @@
    "type": "C"
   },
   "11206": {
-   "alt": 18,
+   "alt": 13,
    "elems": "11112010",
    "enName": "Hamatonbetsu",
    "kjName": "浜頓別",
@@ -162,7 +162,7 @@
    "type": "C"
   },
   "11276": {
-   "alt": 25,
+   "alt": 23,
    "elems": "11112110",
    "enName": "Nakatonbetsu",
    "kjName": "中頓別",
@@ -210,7 +210,7 @@
    "type": "C"
   },
   "12011": {
-   "alt": 22,
+   "alt": 18,
    "elems": "11112010",
    "enName": "Nakagawa",
    "kjName": "中川",
@@ -226,7 +226,7 @@
    "type": "C"
   },
   "12041": {
-   "alt": 40,
+   "alt": 44,
    "elems": "11112110",
    "enName": "Otoineppu",
    "kjName": "音威子府",
@@ -258,7 +258,7 @@
    "type": "C"
   },
   "12141": {
-   "alt": 77,
+   "alt": 75,
    "elems": "11112110",
    "enName": "Bifuka",
    "kjName": "美深",
@@ -274,7 +274,7 @@
    "type": "C"
   },
   "12181": {
-   "alt": 89,
+   "alt": 93,
    "elems": "11112110",
    "enName": "Nayoro",
    "kjName": "名寄",
@@ -306,7 +306,7 @@
    "type": "C"
   },
   "12231": {
-   "alt": 143,
+   "alt": 142,
    "elems": "11112110",
    "enName": "Shimokawa",
    "kjName": "下川",
@@ -338,7 +338,7 @@
    "type": "C"
   },
   "12261": {
-   "alt": 135,
+   "alt": 138,
    "elems": "11112010",
    "enName": "Shibetsu",
    "kjName": "士別",
@@ -354,7 +354,7 @@
    "type": "C"
   },
   "12266": {
-   "alt": 225,
+   "alt": 215,
    "elems": "11112010",
    "enName": "Asahi",
    "kjName": "朝日",
@@ -370,7 +370,7 @@
    "type": "C"
   },
   "12301": {
-   "alt": 150,
+   "alt": 134,
    "elems": "11112110",
    "enName": "Wassamu",
    "kjName": "和寒",
@@ -386,7 +386,7 @@
    "type": "C"
   },
   "12386": {
-   "alt": 140,
+   "alt": 132,
    "elems": "11112010",
    "enName": "Etanbetsu",
    "kjName": "江丹別",
@@ -418,7 +418,7 @@
    "type": "C"
   },
   "12411": {
-   "alt": 324,
+   "alt": 327,
    "elems": "11112110",
    "enName": "Kamikawa",
    "kjName": "上川",
@@ -450,7 +450,7 @@
    "type": "A"
   },
   "12451": {
-   "alt": 215,
+   "alt": 211,
    "elems": "11112010",
    "enName": "Higashikawa",
    "kjName": "東川",
@@ -466,7 +466,7 @@
    "type": "C"
   },
   "12457": {
-   "alt": 289,
+   "alt": 287,
    "elems": "01000000",
    "enName": "Mizuho",
    "kjName": "瑞穂",
@@ -482,7 +482,7 @@
    "type": "C"
   },
   "12471": {
-   "alt": 540,
+   "alt": 548,
    "elems": "01000100",
    "enName": "Sounkyo",
    "kjName": "層雲峡",
@@ -514,7 +514,7 @@
    "type": "C"
   },
   "12512": {
-   "alt": 310,
+   "alt": 309,
    "elems": "11112010",
    "enName": "Shibinai",
    "kjName": "志比内",
@@ -530,7 +530,7 @@
    "type": "C"
   },
   "12551": {
-   "alt": 250,
+   "alt": 256,
    "elems": "11112110",
    "enName": "Biei",
    "kjName": "美瑛",
@@ -546,7 +546,7 @@
    "type": "C"
   },
   "12596": {
-   "alt": 220,
+   "alt": 210,
    "elems": "11112010",
    "enName": "Kami-Furano",
    "kjName": "上富良野",
@@ -562,7 +562,7 @@
    "type": "C"
   },
   "12607": {
-   "alt": 658,
+   "alt": 653,
    "elems": "01000000",
    "enName": "Shirogane",
    "kjName": "白金",
@@ -578,7 +578,7 @@
    "type": "C"
   },
   "12626": {
-   "alt": 174,
+   "alt": 173,
    "elems": "11112110",
    "enName": "Furano",
    "kjName": "富良野",
@@ -594,7 +594,7 @@
    "type": "C"
   },
   "12632": {
-   "alt": 315,
+   "alt": 317,
    "elems": "11112010",
    "enName": "Rokugo",
    "kjName": "麓郷",
@@ -610,7 +610,7 @@
    "type": "C"
   },
   "12686": {
-   "alt": 284,
+   "alt": 283,
    "elems": "01000000",
    "enName": "Kanayama",
    "kjName": "金山",
@@ -626,7 +626,7 @@
    "type": "C"
   },
   "12691": {
-   "alt": 350,
+   "alt": 349,
    "elems": "11112110",
    "enName": "Ikutora",
    "kjName": "幾寅",
@@ -642,7 +642,7 @@
    "type": "C"
   },
   "12746": {
-   "alt": 332,
+   "alt": 331,
    "elems": "11112110",
    "enName": "Shimukappu",
    "kjName": "占冠",
@@ -658,7 +658,7 @@
    "type": "C"
   },
   "13011": {
-   "alt": 5,
+   "alt": 8,
    "elems": "01000000",
    "enName": "Horonobe",
    "kjName": "幌延",
@@ -674,7 +674,7 @@
    "type": "C"
   },
   "13061": {
-   "alt": 9,
+   "alt": 10,
    "elems": "11112110",
    "enName": "Teshio",
    "kjName": "天塩",
@@ -690,7 +690,7 @@
    "type": "C"
   },
   "13086": {
-   "alt": 7,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Enbetsu",
    "kjName": "遠別",
@@ -706,7 +706,7 @@
    "type": "C"
   },
   "13121": {
-   "alt": 27,
+   "alt": 22,
    "elems": "11112110",
    "enName": "Shosanbetsu",
    "kjName": "初山別",
@@ -722,7 +722,7 @@
    "type": "C"
   },
   "13146": {
-   "alt": 38,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Yagishiri",
    "kjName": "焼尻",
@@ -754,7 +754,7 @@
    "type": "B"
   },
   "13206": {
-   "alt": 15,
+   "alt": 12,
    "elems": "01000100",
    "enName": "Kotanbetsu",
    "kjName": "古丹別",
@@ -770,7 +770,7 @@
    "type": "C"
   },
   "13261": {
-   "alt": 30,
+   "alt": 38,
    "elems": "11112010",
    "enName": "Tappu",
    "kjName": "達布",
@@ -802,7 +802,7 @@
    "type": "B"
   },
   "13311": {
-   "alt": 20,
+   "alt": 19,
    "elems": "11112010",
    "enName": "Mashike",
    "kjName": "増毛",
@@ -834,7 +834,7 @@
    "type": "C"
   },
   "14026": {
-   "alt": 3,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Hamamasu",
    "kjName": "浜益",
@@ -850,7 +850,7 @@
    "type": "C"
   },
   "14071": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112110",
    "enName": "Atsuta",
    "kjName": "厚田",
@@ -866,7 +866,7 @@
    "type": "C"
   },
   "14101": {
-   "alt": 9,
+   "alt": 8,
    "elems": "11112110",
    "enName": "Shinshinotsu",
    "kjName": "新篠津",
@@ -898,7 +898,7 @@
    "type": "C"
   },
   "14121": {
-   "alt": 5,
+   "alt": 6,
    "elems": "11112110",
    "enName": "Ishikari",
    "kjName": "石狩",
@@ -914,7 +914,7 @@
    "type": "C"
   },
   "14136": {
-   "alt": 8,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Ebetsu",
    "kjName": "江別",
@@ -930,7 +930,7 @@
    "type": "C"
   },
   "14157": {
-   "alt": 568,
+   "alt": 576,
    "elems": "01000000",
    "enName": "Mt. Teine",
    "kjName": "手稲山",
@@ -962,7 +962,7 @@
    "type": "A"
   },
   "14191": {
-   "alt": 230,
+   "alt": 231,
    "elems": "01000100",
    "enName": "Koganeyu",
    "kjName": "小金湯",
@@ -978,7 +978,7 @@
    "type": "C"
   },
   "14206": {
-   "alt": 30,
+   "alt": 27,
    "elems": "11112110",
    "enName": "Eniwa-Shimamatsu",
    "kjName": "恵庭島松",
@@ -1026,7 +1026,7 @@
    "type": "C"
   },
   "15041": {
-   "alt": 255,
+   "alt": 256,
    "elems": "11112110",
    "enName": "Shumarinai",
    "kjName": "朱鞠内",
@@ -1042,7 +1042,7 @@
    "type": "C"
   },
   "15076": {
-   "alt": 159,
+   "alt": 160,
    "elems": "11112110",
    "enName": "Horokanai",
    "kjName": "幌加内",
@@ -1058,7 +1058,7 @@
    "type": "C"
   },
   "15116": {
-   "alt": 63,
+   "alt": 62,
    "elems": "11112110",
    "enName": "Ishikari-Numata",
    "kjName": "石狩沼田",
@@ -1085,12 +1085,12 @@
    ],
    "lon": [
     141,
-    57.7
+    57.8
    ],
    "type": "G"
   },
   "15161": {
-   "alt": 55,
+   "alt": 54,
    "elems": "11112110",
    "enName": "Fukagawa",
    "kjName": "深川",
@@ -1106,7 +1106,7 @@
    "type": "C"
   },
   "15197": {
-   "alt": 42,
+   "alt": 43,
    "elems": "01000000",
    "enName": "Uryu",
    "kjName": "雨竜",
@@ -1122,7 +1122,7 @@
    "type": "C"
   },
   "15216": {
-   "alt": 147,
+   "alt": 154,
    "elems": "01000000",
    "enName": "Shinjo",
    "kjName": "新城",
@@ -1138,7 +1138,7 @@
    "type": "C"
   },
   "15231": {
-   "alt": 100,
+   "alt": 98,
    "elems": "11112010",
    "enName": "Sorachi-Yoshino",
    "kjName": "空知吉野",
@@ -1154,7 +1154,7 @@
    "type": "C"
   },
   "15241": {
-   "alt": 50,
+   "alt": 51,
    "elems": "11112110",
    "enName": "Takikawa",
    "kjName": "滝川",
@@ -1170,7 +1170,7 @@
    "type": "C"
   },
   "15247": {
-   "alt": 120,
+   "alt": 101,
    "elems": "01000000",
    "enName": "Akabira",
    "kjName": "赤平",
@@ -1186,7 +1186,7 @@
    "type": "C"
   },
   "15251": {
-   "alt": 91,
+   "alt": 92,
    "elems": "11112110",
    "enName": "Ashibetsu",
    "kjName": "芦別",
@@ -1202,7 +1202,7 @@
    "type": "C"
   },
   "15276": {
-   "alt": 25,
+   "alt": 26,
    "elems": "01000000",
    "enName": "Urausu",
    "kjName": "浦臼",
@@ -1218,7 +1218,7 @@
    "type": "C"
   },
   "15311": {
-   "alt": 50,
+   "alt": 48,
    "elems": "11112010",
    "enName": "Tsukigata",
    "kjName": "月形",
@@ -1266,7 +1266,7 @@
    "type": "B"
   },
   "15391": {
-   "alt": 20,
+   "alt": 23,
    "elems": "01000000",
    "enName": "Kurisawa",
    "kjName": "栗沢",
@@ -1282,7 +1282,7 @@
    "type": "C"
   },
   "15431": {
-   "alt": 13,
+   "alt": 11,
    "elems": "11112010",
    "enName": "Naganuma",
    "kjName": "長沼",
@@ -1298,7 +1298,7 @@
    "type": "C"
   },
   "15442": {
-   "alt": 293,
+   "alt": 292,
    "elems": "11112110",
    "enName": "Yubari",
    "kjName": "夕張",
@@ -1330,7 +1330,7 @@
    "type": "C"
   },
   "15491": {
-   "alt": 161,
+   "alt": 160,
    "elems": "01000000",
    "enName": "Numanosawa",
    "kjName": "沼の沢",
@@ -1346,7 +1346,7 @@
    "type": "C"
   },
   "16026": {
-   "alt": 75,
+   "alt": 79,
    "elems": "11112010",
    "enName": "Bikuni",
    "kjName": "美国",
@@ -1362,7 +1362,7 @@
    "type": "C"
   },
   "16061": {
-   "alt": 50,
+   "alt": 52,
    "elems": "11112010",
    "enName": "Kamoenai",
    "kjName": "神恵内",
@@ -1378,7 +1378,7 @@
    "type": "C"
   },
   "16076": {
-   "alt": 20,
+   "alt": 25,
    "elems": "11112110",
    "enName": "Yoichi",
    "kjName": "余市",
@@ -1410,7 +1410,7 @@
    "type": "B"
   },
   "16126": {
-   "alt": 148,
+   "alt": 145,
    "elems": "01000100",
    "enName": "Akaigawa",
    "kjName": "赤井川",
@@ -1426,7 +1426,7 @@
    "type": "C"
   },
   "16156": {
-   "alt": 15,
+   "alt": 11,
    "elems": "11112110",
    "enName": "Kyowa",
    "kjName": "共和",
@@ -1442,7 +1442,7 @@
    "type": "C"
   },
   "16206": {
-   "alt": 39,
+   "alt": 38,
    "elems": "11112110",
    "enName": "Rankoshi",
    "kjName": "蘭越",
@@ -1506,7 +1506,7 @@
    "type": "C"
   },
   "16281": {
-   "alt": 440,
+   "alt": 431,
    "elems": "11112010",
    "enName": "Makkari",
    "kjName": "真狩",
@@ -1522,7 +1522,7 @@
    "type": "C"
   },
   "16286": {
-   "alt": 264,
+   "alt": 263,
    "elems": "11112110",
    "enName": "Kimobetsu",
    "kjName": "喜茂別",
@@ -1538,7 +1538,7 @@
    "type": "C"
   },
   "16321": {
-   "alt": 27,
+   "alt": 28,
    "elems": "11112110",
    "enName": "Kuromatsunai",
    "kjName": "黒松内",
@@ -1570,7 +1570,7 @@
    "type": "B"
   },
   "17076": {
-   "alt": 8,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Okoppe",
    "kjName": "興部",
@@ -1586,7 +1586,7 @@
    "type": "C"
   },
   "17091": {
-   "alt": 120,
+   "alt": 122,
    "elems": "11112110",
    "enName": "Nishi-Okoppe",
    "kjName": "西興部",
@@ -1650,7 +1650,7 @@
    "type": "C"
   },
   "17196": {
-   "alt": 165,
+   "alt": 164,
    "elems": "11112110",
    "enName": "Takinoue",
    "kjName": "滝上",
@@ -1666,7 +1666,7 @@
    "type": "C"
   },
   "17211": {
-   "alt": 94,
+   "alt": 92,
    "elems": "01000000",
    "enName": "Kamimobetsu",
    "kjName": "上藻別",
@@ -1682,7 +1682,7 @@
    "type": "C"
   },
   "17246": {
-   "alt": 3,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Tokoro",
    "kjName": "常呂",
@@ -1698,7 +1698,7 @@
    "type": "C"
   },
   "17306": {
-   "alt": 80,
+   "alt": 78,
    "elems": "11112110",
    "enName": "Engaru",
    "kjName": "遠軽",
@@ -1714,7 +1714,7 @@
    "type": "C"
   },
   "17316": {
-   "alt": 54,
+   "alt": 52,
    "elems": "11112110",
    "enName": "Saroma",
    "kjName": "佐呂間",
@@ -1746,7 +1746,7 @@
    "type": "A"
   },
   "17351": {
-   "alt": 144,
+   "alt": 141,
    "elems": "11112110",
    "enName": "Utoro",
    "kjName": "宇登呂",
@@ -1762,7 +1762,7 @@
    "type": "C"
   },
   "17386": {
-   "alt": 242,
+   "alt": 246,
    "elems": "01000000",
    "enName": "Maruseppu",
    "kjName": "丸瀬布",
@@ -1778,7 +1778,7 @@
    "type": "C"
   },
   "17482": {
-   "alt": 475,
+   "alt": 472,
    "elems": "11112110",
    "enName": "Shirataki",
    "kjName": "白滝",
@@ -1794,7 +1794,7 @@
    "type": "C"
   },
   "17501": {
-   "alt": 199,
+   "alt": 187,
    "elems": "11112010",
    "enName": "Ikutahara",
    "kjName": "生田原",
@@ -1826,7 +1826,7 @@
    "type": "C"
   },
   "17521": {
-   "alt": 104,
+   "alt": 106,
    "elems": "11112110",
    "enName": "Kitami",
    "kjName": "北見",
@@ -1874,7 +1874,7 @@
    "type": "C"
   },
   "17546": {
-   "alt": 52,
+   "alt": 57,
    "elems": "11112010",
    "enName": "Koshimizu",
    "kjName": "小清水",
@@ -1890,7 +1890,7 @@
    "type": "C"
   },
   "17561": {
-   "alt": 15,
+   "alt": 10,
    "elems": "11112110",
    "enName": "Shari",
    "kjName": "斜里",
@@ -1906,7 +1906,7 @@
    "type": "C"
   },
   "17596": {
-   "alt": 325,
+   "alt": 322,
    "elems": "11112110",
    "enName": "Rubeshibe",
    "kjName": "留辺蘂",
@@ -1922,7 +1922,7 @@
    "type": "C"
   },
   "17607": {
-   "alt": 184,
+   "alt": 183,
    "elems": "11112010",
    "enName": "Sakaino",
    "kjName": "境野",
@@ -1938,7 +1938,7 @@
    "type": "C"
   },
   "17631": {
-   "alt": 60,
+   "alt": 63,
    "elems": "11112010",
    "enName": "Bihoro",
    "kjName": "美幌",
@@ -1954,7 +1954,7 @@
    "type": "C"
   },
   "17642": {
-   "alt": 361,
+   "alt": 350,
    "elems": "01000000",
    "enName": "Yamazono",
    "kjName": "山園",
@@ -1970,7 +1970,7 @@
    "type": "C"
   },
   "17686": {
-   "alt": 368,
+   "alt": 358,
    "elems": "01000000",
    "enName": "Oketo-Tsunemoto",
    "kjName": "置戸常元",
@@ -1986,7 +1986,7 @@
    "type": "C"
   },
   "17717": {
-   "alt": 100,
+   "alt": 101,
    "elems": "11112110",
    "enName": "Tsubetsu",
    "kjName": "津別",
@@ -2002,7 +2002,7 @@
    "type": "C"
   },
   "17776": {
-   "alt": 210,
+   "alt": 207,
    "elems": "01000000",
    "enName": "Tsubetsu-Futamata",
    "kjName": "津別二又",
@@ -2018,7 +2018,7 @@
    "type": "C"
   },
   "18038": {
-   "alt": 15,
+   "alt": 17,
    "elems": "11112110",
    "enName": "Rausu",
    "kjName": "羅臼",
@@ -2034,7 +2034,7 @@
    "type": "C"
   },
   "18091": {
-   "alt": 115,
+   "alt": 97,
    "elems": "01000000",
    "enName": "Itokushibetsu",
    "kjName": "糸櫛別",
@@ -2050,7 +2050,7 @@
    "type": "C"
   },
   "18136": {
-   "alt": 3,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Shibetsu",
    "kjName": "標津",
@@ -2066,7 +2066,7 @@
    "type": "C"
   },
   "18161": {
-   "alt": 160,
+   "alt": 159,
    "elems": "11112010",
    "enName": "Kami-shibetsu",
    "kjName": "上標津",
@@ -2146,7 +2146,7 @@
    "type": "B"
   },
   "18281": {
-   "alt": 12,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Nosappu",
    "kjName": "納沙布",
@@ -2162,7 +2162,7 @@
    "type": "C"
   },
   "18311": {
-   "alt": 41,
+   "alt": 42,
    "elems": "11112110",
    "enName": "Attoko",
    "kjName": "厚床",
@@ -2194,7 +2194,7 @@
    "type": "C"
   },
   "19051": {
-   "alt": 170,
+   "alt": 171,
    "elems": "11112010",
    "enName": "Teshikaga",
    "kjName": "弟子屈",
@@ -2226,7 +2226,7 @@
    "type": "C"
   },
   "19151": {
-   "alt": 20,
+   "alt": 21,
    "elems": "11112110",
    "enName": "Shibecha",
    "kjName": "標茶",
@@ -2242,7 +2242,7 @@
    "type": "C"
   },
   "19191": {
-   "alt": 38,
+   "alt": 39,
    "elems": "11112110",
    "enName": "Tsurui",
    "kjName": "鶴居",
@@ -2258,7 +2258,7 @@
    "type": "C"
   },
   "19261": {
-   "alt": 80,
+   "alt": 81,
    "elems": "11112110",
    "enName": "Nakateshibetsu",
    "kjName": "中徹別",
@@ -2274,7 +2274,7 @@
    "type": "C"
   },
   "19281": {
-   "alt": 25,
+   "alt": 23,
    "elems": "01000000",
    "enName": "Toro",
    "kjName": "塘路",
@@ -2290,7 +2290,7 @@
    "type": "C"
   },
   "19301": {
-   "alt": 70,
+   "alt": 69,
    "elems": "01000000",
    "enName": "Chyanaigenya",
    "kjName": "茶内原野",
@@ -2322,7 +2322,7 @@
    "type": "C"
   },
   "19346": {
-   "alt": 40,
+   "alt": 30,
    "elems": "01000000",
    "enName": "Akan",
    "kjName": "阿寒",
@@ -2354,7 +2354,7 @@
    "type": "C"
   },
   "19376": {
-   "alt": 85,
+   "alt": 86,
    "elems": "11112110",
    "enName": "Ota",
    "kjName": "太田",
@@ -2370,7 +2370,7 @@
    "type": "C"
   },
   "19406": {
-   "alt": 45,
+   "alt": 39,
    "elems": "01000000",
    "enName": "Futamata",
    "kjName": "二俣",
@@ -2386,7 +2386,7 @@
    "type": "C"
   },
   "19416": {
-   "alt": 9,
+   "alt": 10,
    "elems": "11112110",
    "enName": "Shiranuka",
    "kjName": "白糠",
@@ -2434,7 +2434,7 @@
    "type": "C"
   },
   "20047": {
-   "alt": 660,
+   "alt": 663,
    "elems": "01000000",
    "enName": "Mitsumata",
    "kjName": "三股",
@@ -2450,7 +2450,7 @@
    "type": "C"
   },
   "20071": {
-   "alt": 313,
+   "alt": 314,
    "elems": "01000000",
    "enName": "Shotoshibetsu",
    "kjName": "小利別",
@@ -2482,7 +2482,7 @@
    "type": "C"
   },
   "20186": {
-   "alt": 540,
+   "alt": 537,
    "elems": "11112110",
    "enName": "Nukabiragensenkyo",
    "kjName": "ぬかびら源泉郷",
@@ -2514,7 +2514,7 @@
    "type": "C"
   },
   "20222": {
-   "alt": 232,
+   "alt": 231,
    "elems": "01000000",
    "enName": "Kami-rawan",
    "kjName": "上螺湾",
@@ -2530,7 +2530,7 @@
    "type": "C"
   },
   "20266": {
-   "alt": 287,
+   "alt": 288,
    "elems": "11112110",
    "enName": "Kamishihoro",
    "kjName": "上士幌",
@@ -2562,7 +2562,7 @@
    "type": "C"
   },
   "20331": {
-   "alt": 104,
+   "alt": 111,
    "elems": "01000000",
    "enName": "Oshoppu",
    "kjName": "押帯",
@@ -2578,7 +2578,7 @@
    "type": "C"
   },
   "20341": {
-   "alt": 67,
+   "alt": 58,
    "elems": "11112110",
    "enName": "Honbetsu",
    "kjName": "本別",
@@ -2594,7 +2594,7 @@
    "type": "C"
   },
   "20356": {
-   "alt": 178,
+   "alt": 177,
    "elems": "11112110",
    "enName": "Shintoku",
    "kjName": "新得",
@@ -2626,7 +2626,7 @@
    "type": "C"
   },
   "20371": {
-   "alt": 112,
+   "alt": 114,
    "elems": "11112010",
    "enName": "Komaba",
    "kjName": "駒場",
@@ -2637,12 +2637,12 @@
    ],
    "lon": [
     143,
-    11.0
+    11.1
    ],
    "type": "C"
   },
   "20421": {
-   "alt": 90,
+   "alt": 92,
    "elems": "11112110",
    "enName": "Memuro",
    "kjName": "芽室",
@@ -2674,7 +2674,7 @@
    "type": "B"
   },
   "20441": {
-   "alt": 42,
+   "alt": 48,
    "elems": "11112010",
    "enName": "Ikeda",
    "kjName": "池田",
@@ -2690,7 +2690,7 @@
    "type": "C"
   },
   "20451": {
-   "alt": 40,
+   "alt": 51,
    "elems": "01000000",
    "enName": "Rushin",
    "kjName": "留真",
@@ -2706,7 +2706,7 @@
    "type": "C"
   },
   "20506": {
-   "alt": 20,
+   "alt": 17,
    "elems": "11112110",
    "enName": "Urahoro",
    "kjName": "浦幌",
@@ -2738,7 +2738,7 @@
    "type": "C"
   },
   "20556": {
-   "alt": 70,
+   "alt": 61,
    "elems": "11112010",
    "enName": "Nukanai",
    "kjName": "糠内",
@@ -2754,7 +2754,7 @@
    "type": "C"
   },
   "20601": {
-   "alt": 251,
+   "alt": 248,
    "elems": "11112110",
    "enName": "Kami-satsunai",
    "kjName": "上札内",
@@ -2770,7 +2770,7 @@
    "type": "C"
   },
   "20606": {
-   "alt": 185,
+   "alt": 183,
    "elems": "11112010",
    "enName": "Sarabetsu",
    "kjName": "更別",
@@ -2786,7 +2786,7 @@
    "type": "C"
   },
   "20631": {
-   "alt": 4,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Otsu",
    "kjName": "大津",
@@ -2802,7 +2802,7 @@
    "type": "C"
   },
   "20696": {
-   "alt": 87,
+   "alt": 86,
    "elems": "11112110",
    "enName": "Taiki",
    "kjName": "大樹",
@@ -2866,7 +2866,7 @@
    "type": "C"
   },
   "21126": {
-   "alt": 56,
+   "alt": 58,
    "elems": "11112110",
    "enName": "Hobetsu",
    "kjName": "穂別",
@@ -2882,7 +2882,7 @@
    "type": "C"
   },
   "21161": {
-   "alt": 390,
+   "alt": 393,
    "elems": "11112110",
    "enName": "Otaki",
    "kjName": "大滝",
@@ -2898,7 +2898,7 @@
    "type": "C"
   },
   "21171": {
-   "alt": 170,
+   "alt": 174,
    "elems": "11112010",
    "enName": "Morino",
    "kjName": "森野",
@@ -2946,7 +2946,7 @@
    "type": "C"
   },
   "21237": {
-   "alt": 85,
+   "alt": 86,
    "elems": "01000000",
    "enName": "Toyako Onsen",
    "kjName": "洞爺湖温泉",
@@ -2962,7 +2962,7 @@
    "type": "C"
   },
   "21251": {
-   "alt": 300,
+   "alt": 319,
    "elems": "01000000",
    "enName": "Karurusu",
    "kjName": "カルルス",
@@ -2994,7 +2994,7 @@
    "type": "C"
   },
   "21276": {
-   "alt": 10,
+   "alt": 8,
    "elems": "11112010",
    "enName": "Mukawa",
    "kjName": "鵡川",
@@ -3026,7 +3026,7 @@
    "type": "C"
   },
   "21312": {
-   "alt": 197,
+   "alt": 192,
    "elems": "11112110",
    "enName": "Noboribetsu",
    "kjName": "登別",
@@ -3074,7 +3074,7 @@
    "type": "C"
   },
   "22072": {
-   "alt": 150,
+   "alt": 153,
    "elems": "01000000",
    "enName": "Niseu",
    "kjName": "仁世宇",
@@ -3090,7 +3090,7 @@
    "type": "C"
   },
   "22106": {
-   "alt": 245,
+   "alt": 243,
    "elems": "01000100",
    "enName": "Asahi",
    "kjName": "旭",
@@ -3122,7 +3122,7 @@
    "type": "C"
   },
   "22156": {
-   "alt": 60,
+   "alt": 61,
    "elems": "11112010",
    "enName": "Shinwa",
    "kjName": "新和",
@@ -3138,7 +3138,7 @@
    "type": "C"
   },
   "22206": {
-   "alt": 110,
+   "alt": 115,
    "elems": "01000000",
    "enName": "Sasayama",
    "kjName": "笹山",
@@ -3154,7 +3154,7 @@
    "type": "C"
   },
   "22241": {
-   "alt": 10,
+   "alt": 7,
    "elems": "11112110",
    "enName": "Shizunai",
    "kjName": "静内",
@@ -3170,7 +3170,7 @@
    "type": "C"
   },
   "22291": {
-   "alt": 10,
+   "alt": 5,
    "elems": "11112010",
    "enName": "Mitsuishi",
    "kjName": "三石",
@@ -3186,7 +3186,7 @@
    "type": "C"
   },
   "22306": {
-   "alt": 98,
+   "alt": 99,
    "elems": "11112110",
    "enName": "Nakakineusu",
    "kjName": "中杵臼",
@@ -3234,7 +3234,7 @@
    "type": "C"
   },
   "22366": {
-   "alt": 0,
+   "alt": 4,
    "elems": "01000000",
    "enName": "Horoman",
    "kjName": "幌満",
@@ -3298,7 +3298,7 @@
    "type": "C"
   },
   "23166": {
-   "alt": 125,
+   "alt": 126,
    "elems": "11112110",
    "enName": "Mori",
    "kjName": "森",
@@ -3314,7 +3314,7 @@
    "type": "C"
   },
   "23191": {
-   "alt": 165,
+   "alt": 162,
    "elems": "01000100",
    "enName": "Lake Onuma",
    "kjName": "大沼",
@@ -3346,7 +3346,7 @@
    "type": "C"
   },
   "23226": {
-   "alt": 25,
+   "alt": 26,
    "elems": "11112010",
    "enName": "Hokuto",
    "kjName": "北斗",
@@ -3394,7 +3394,7 @@
    "type": "C"
   },
   "23291": {
-   "alt": 20,
+   "alt": 19,
    "elems": "01000000",
    "enName": "Toitomari",
    "kjName": "戸井泊",
@@ -3410,7 +3410,7 @@
    "type": "C"
   },
   "23321": {
-   "alt": 24,
+   "alt": 13,
    "elems": "01000000",
    "enName": "Shiriuchi",
    "kjName": "知内",
@@ -3458,7 +3458,7 @@
    "type": "C"
   },
   "23376": {
-   "alt": 30,
+   "alt": 32,
    "elems": "11112010",
    "enName": "Matsumae",
    "kjName": "松前",
@@ -3474,7 +3474,7 @@
    "type": "C"
   },
   "24041": {
-   "alt": 10,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Setana",
    "kjName": "せたな",
@@ -3490,7 +3490,7 @@
    "type": "C"
   },
   "24051": {
-   "alt": 19,
+   "alt": 20,
    "elems": "11112110",
    "enName": "Imakane",
    "kjName": "今金",
@@ -3522,7 +3522,7 @@
    "type": "C"
   },
   "24141": {
-   "alt": 12,
+   "alt": 6,
    "elems": "11112110",
    "enName": "Kumaishi",
    "kjName": "熊石",
@@ -3554,7 +3554,7 @@
    "type": "C"
   },
   "24166": {
-   "alt": 50,
+   "alt": 49,
    "elems": "01000000",
    "enName": "Shiomi",
    "kjName": "潮見",
@@ -3570,7 +3570,7 @@
    "type": "C"
   },
   "24201": {
-   "alt": 53,
+   "alt": 52,
    "elems": "11112110",
    "enName": "Uzura",
    "kjName": "鶉",
@@ -3602,7 +3602,7 @@
    "type": "B"
   },
   "24236": {
-   "alt": 5,
+   "alt": 6,
    "elems": "01000000",
    "enName": "Ishizaki",
    "kjName": "石崎",
@@ -3618,7 +3618,7 @@
    "type": "C"
   },
   "31001": {
-   "alt": 14,
+   "alt": 11,
    "elems": "11112110",
    "enName": "Oma",
    "kjName": "大間",
@@ -3634,7 +3634,7 @@
    "type": "C"
   },
   "31036": {
-   "alt": 162,
+   "alt": 100,
    "elems": "01000000",
    "enName": "Yunokawa",
    "kjName": "湯野川",
@@ -3682,7 +3682,7 @@
    "type": "C"
   },
   "31136": {
-   "alt": 30,
+   "alt": 29,
    "elems": "11112110",
    "enName": "Imabetsu",
    "kjName": "今別",
@@ -3698,7 +3698,7 @@
    "type": "C"
   },
   "31156": {
-   "alt": 15,
+   "alt": 16,
    "elems": "11112110",
    "enName": "Wakinosawa",
    "kjName": "脇野沢",
@@ -3714,7 +3714,7 @@
    "type": "C"
   },
   "31186": {
-   "alt": 20,
+   "alt": 21,
    "elems": "11112010",
    "enName": "Shiura",
    "kjName": "市浦",
@@ -3730,7 +3730,7 @@
    "type": "C"
   },
   "31201": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Kanita",
    "kjName": "蟹田",
@@ -3746,7 +3746,7 @@
    "type": "C"
   },
   "31296": {
-   "alt": 9,
+   "alt": 7,
    "elems": "11112110",
    "enName": "Goshogawara",
    "kjName": "五所川原",
@@ -3778,7 +3778,7 @@
    "type": "A"
   },
   "31321": {
-   "alt": 137,
+   "alt": 148,
    "elems": "01000000",
    "enName": "Mt. Yamato",
    "kjName": "大和山",
@@ -3810,7 +3810,7 @@
    "type": "C"
   },
   "31336": {
-   "alt": 80,
+   "alt": 81,
    "elems": "11112010",
    "enName": "Rokkasho",
    "kjName": "六ケ所",
@@ -3826,7 +3826,7 @@
    "type": "C"
   },
   "31366": {
-   "alt": 40,
+   "alt": 38,
    "elems": "11112110",
    "enName": "Ajigasawa",
    "kjName": "鰺ケ沢",
@@ -3858,7 +3858,7 @@
    "type": "C"
   },
   "31411": {
-   "alt": 57,
+   "alt": 56,
    "elems": "01000000",
    "enName": "Shichinohe",
    "kjName": "七戸",
@@ -3890,7 +3890,7 @@
    "type": "B"
   },
   "31451": {
-   "alt": 438,
+   "alt": 433,
    "elems": "01000000",
    "enName": "Dake",
    "kjName": "岳",
@@ -3906,14 +3906,14 @@
    "type": "C"
   },
   "31461": {
-   "alt": 30,
+   "alt": 31,
    "elems": "11112110",
    "enName": "Hirosaki",
    "kjName": "弘前",
    "knName": "ヒロサキ",
    "lat": [
     40,
-    36.7
+    36.6
    ],
    "lon": [
     140,
@@ -3922,7 +3922,7 @@
    "type": "C"
   },
   "31466": {
-   "alt": 30,
+   "alt": 28,
    "elems": "11112010",
    "enName": "Kuroishi",
    "kjName": "黒石",
@@ -3938,7 +3938,7 @@
    "type": "C"
   },
   "31482": {
-   "alt": 890,
+   "alt": 889,
    "elems": "11112110",
    "enName": "Sukayu",
    "kjName": "酸ケ湯",
@@ -3954,7 +3954,7 @@
    "type": "C"
   },
   "31506": {
-   "alt": 39,
+   "alt": 45,
    "elems": "11112010",
    "enName": "Misawa",
    "kjName": "三沢",
@@ -3970,7 +3970,7 @@
    "type": "C"
   },
   "31551": {
-   "alt": 63,
+   "alt": 64,
    "elems": "01000000",
    "enName": "Owani",
    "kjName": "大鰐",
@@ -3986,7 +3986,7 @@
    "type": "C"
   },
   "31562": {
-   "alt": 404,
+   "alt": 401,
    "elems": "01000000",
    "enName": "Nurukawa",
    "kjName": "温川",
@@ -4034,7 +4034,7 @@
    "type": "B"
   },
   "31646": {
-   "alt": 135,
+   "alt": 137,
    "elems": "11112110",
    "enName": "Ikarigaseki",
    "kjName": "碇ケ関",
@@ -4066,7 +4066,7 @@
    "type": "C"
   },
   "31671": {
-   "alt": 125,
+   "alt": 119,
    "elems": "01000000",
    "enName": "Herai",
    "kjName": "戸来",
@@ -4082,7 +4082,7 @@
    "type": "C"
   },
   "31721": {
-   "alt": 60,
+   "alt": 62,
    "elems": "11112110",
    "enName": "Sannohe",
    "kjName": "三戸",
@@ -4098,7 +4098,7 @@
    "type": "C"
   },
   "32056": {
-   "alt": 34,
+   "alt": 41,
    "elems": "11112010",
    "enName": "Hachimori",
    "kjName": "八森",
@@ -4114,7 +4114,7 @@
    "type": "C"
   },
   "32071": {
-   "alt": 68,
+   "alt": 71,
    "elems": "01000000",
    "enName": "Fujisato",
    "kjName": "藤里",
@@ -4130,7 +4130,7 @@
    "type": "C"
   },
   "32091": {
-   "alt": 218,
+   "alt": 213,
    "elems": "01000000",
    "enName": "Jinba",
    "kjName": "陣場",
@@ -4146,7 +4146,7 @@
    "type": "C"
   },
   "32096": {
-   "alt": 280,
+   "alt": 265,
    "elems": "01000000",
    "enName": "Fujiwara",
    "kjName": "藤原",
@@ -4162,7 +4162,7 @@
    "type": "C"
   },
   "32111": {
-   "alt": 6,
+   "alt": 5,
    "elems": "11112110",
    "enName": "Noshiro",
    "kjName": "能代",
@@ -4194,7 +4194,7 @@
    "type": "C"
   },
   "32136": {
-   "alt": 49,
+   "alt": 48,
    "elems": "11112010",
    "enName": "Odate",
    "kjName": "大館",
@@ -4242,7 +4242,7 @@
    "type": "C"
   },
   "32206": {
-   "alt": 214,
+   "alt": 219,
    "elems": "11112010",
    "enName": "Yuze",
    "kjName": "湯瀬",
@@ -4290,7 +4290,7 @@
    "type": "C"
   },
   "32286": {
-   "alt": 20,
+   "alt": 18,
    "elems": "11112010",
    "enName": "Oga",
    "kjName": "男鹿",
@@ -4322,7 +4322,7 @@
    "type": "C"
   },
   "32296": {
-   "alt": 6,
+   "alt": 9,
    "elems": "11112110",
    "enName": "Gojome",
    "kjName": "五城目",
@@ -4338,7 +4338,7 @@
    "type": "C"
   },
   "32311": {
-   "alt": 120,
+   "alt": 119,
    "elems": "11112110",
    "enName": "Aniai",
    "kjName": "阿仁合",
@@ -4354,14 +4354,14 @@
    "type": "C"
   },
   "32312": {
-   "alt": 210,
+   "alt": 211,
    "elems": "01000000",
    "enName": "Hitachinai",
    "kjName": "比立内",
    "knName": "ヒタチナイ",
    "lat": [
     39,
-    54.2
+    54.3
    ],
    "lon": [
     140,
@@ -4370,7 +4370,7 @@
    "type": "C"
   },
   "32376": {
-   "alt": 255,
+   "alt": 254,
    "elems": "01000000",
    "enName": "Hinokinai",
    "kjName": "桧木内",
@@ -4402,14 +4402,14 @@
    "type": "A"
   },
   "32407": {
-   "alt": 41,
+   "alt": 42,
    "elems": "11112010",
    "enName": "Iwami-Sannai",
    "kjName": "岩見三内",
    "knName": "イワミサンナイ",
    "lat": [
     39,
-    42.4
+    42.3
    ],
    "lon": [
     140,
@@ -4418,7 +4418,7 @@
    "type": "C"
   },
   "32408": {
-   "alt": 179,
+   "alt": 158,
    "elems": "01000000",
    "enName": "Nibetsu",
    "kjName": "仁別",
@@ -4434,7 +4434,7 @@
    "type": "C"
   },
   "32426": {
-   "alt": 281,
+   "alt": 274,
    "elems": "01000000",
    "enName": "Yoroibata",
    "kjName": "鎧畑",
@@ -4450,7 +4450,7 @@
    "type": "C"
   },
   "32431": {
-   "alt": 652,
+   "alt": 653,
    "elems": "01000000",
    "enName": "Tazawako Highlands",
    "kjName": "田沢湖高原",
@@ -4482,7 +4482,7 @@
    "type": "C"
   },
   "32466": {
-   "alt": 56,
+   "alt": 60,
    "elems": "11112110",
    "enName": "Kakunodate",
    "kjName": "角館",
@@ -4498,7 +4498,7 @@
    "type": "C"
   },
   "32476": {
-   "alt": 230,
+   "alt": 232,
    "elems": "11112010",
    "enName": "Lake Tazawa",
    "kjName": "田沢湖",
@@ -4514,7 +4514,7 @@
    "type": "C"
   },
   "32496": {
-   "alt": 20,
+   "alt": 24,
    "elems": "11112110",
    "enName": "Daisho-ji",
    "kjName": "大正寺",
@@ -4530,7 +4530,7 @@
    "type": "C"
   },
   "32551": {
-   "alt": 30,
+   "alt": 29,
    "elems": "11112010",
    "enName": "Omagari",
    "kjName": "大曲",
@@ -4546,7 +4546,7 @@
    "type": "C"
   },
   "32571": {
-   "alt": 11,
+   "alt": 9,
    "elems": "11112110",
    "enName": "Honjo",
    "kjName": "本荘",
@@ -4562,7 +4562,7 @@
    "type": "C"
   },
   "32581": {
-   "alt": 117,
+   "alt": 111,
    "elems": "11112010",
    "enName": "Higashiyuri",
    "kjName": "東由利",
@@ -4594,7 +4594,7 @@
    "type": "C"
   },
   "32616": {
-   "alt": 7,
+   "alt": 5,
    "elems": "11112010",
    "enName": "Nikaho",
    "kjName": "にかほ",
@@ -4610,7 +4610,7 @@
    "type": "C"
   },
   "32626": {
-   "alt": 46,
+   "alt": 48,
    "elems": "11112110",
    "enName": "Yashima",
    "kjName": "矢島",
@@ -4626,7 +4626,7 @@
    "type": "C"
   },
   "32681": {
-   "alt": 223,
+   "alt": 225,
    "elems": "01000000",
    "enName": "Jinego",
    "kjName": "笹子",
@@ -4642,7 +4642,7 @@
    "type": "C"
   },
   "32691": {
-   "alt": 74,
+   "alt": 73,
    "elems": "11112110",
    "enName": "Yuzawa",
    "kjName": "湯沢",
@@ -4658,7 +4658,7 @@
    "type": "C"
   },
   "32701": {
-   "alt": 191,
+   "alt": 193,
    "elems": "01000000",
    "enName": "Higashinaruse",
    "kjName": "東成瀬",
@@ -4674,7 +4674,7 @@
    "type": "C"
   },
   "32771": {
-   "alt": 335,
+   "alt": 334,
    "elems": "11112110",
    "enName": "Yunotai",
    "kjName": "湯の岱",
@@ -4690,7 +4690,7 @@
    "type": "C"
   },
   "33006": {
-   "alt": 70,
+   "alt": 66,
    "elems": "11112010",
    "enName": "Taneichi",
    "kjName": "種市",
@@ -4706,7 +4706,7 @@
    "type": "C"
   },
   "33026": {
-   "alt": 148,
+   "alt": 150,
    "elems": "11112010",
    "enName": "Karumai",
    "kjName": "軽米",
@@ -4722,7 +4722,7 @@
    "type": "C"
   },
   "33071": {
-   "alt": 87,
+   "alt": 91,
    "elems": "11112110",
    "enName": "Ninohe",
    "kjName": "二戸",
@@ -4738,7 +4738,7 @@
    "type": "C"
   },
   "33086": {
-   "alt": 200,
+   "alt": 190,
    "elems": "01000000",
    "enName": "Ohno",
    "kjName": "大野",
@@ -4754,7 +4754,7 @@
    "type": "C"
   },
   "33136": {
-   "alt": 290,
+   "alt": 280,
    "elems": "11112010",
    "enName": "Yamagata",
    "kjName": "山形",
@@ -4786,7 +4786,7 @@
    "type": "C"
   },
   "33166": {
-   "alt": 290,
+   "alt": 292,
    "elems": "11112010",
    "enName": "Araya",
    "kjName": "荒屋",
@@ -4802,7 +4802,7 @@
    "type": "C"
   },
   "33176": {
-   "alt": 430,
+   "alt": 431,
    "elems": "11112110",
    "enName": "Mt. Okunaka",
    "kjName": "奥中山",
@@ -4834,7 +4834,7 @@
    "type": "C"
   },
   "33201": {
-   "alt": 232,
+   "alt": 231,
    "elems": "01000000",
    "enName": "Shimotokusari",
    "kjName": "下戸鎖",
@@ -4866,7 +4866,7 @@
    "type": "C"
   },
   "33226": {
-   "alt": 275,
+   "alt": 272,
    "elems": "11112110",
    "enName": "Iwate-Matsuo",
    "kjName": "岩手松尾",
@@ -4898,7 +4898,7 @@
    "type": "C"
   },
   "33296": {
-   "alt": 205,
+   "alt": 204,
    "elems": "11112010",
    "enName": "Koma",
    "kjName": "好摩",
@@ -4914,7 +4914,7 @@
    "type": "C"
   },
   "33326": {
-   "alt": 105,
+   "alt": 101,
    "elems": "11112110",
    "enName": "Iwaizumi",
    "kjName": "岩泉",
@@ -4946,7 +4946,7 @@
    "type": "C"
   },
   "33351": {
-   "alt": 350,
+   "alt": 340,
    "elems": "01000000",
    "enName": "Kakkonda",
    "kjName": "葛根田",
@@ -4962,7 +4962,7 @@
    "type": "C"
   },
   "33361": {
-   "alt": 210,
+   "alt": 207,
    "elems": "01000000",
    "enName": "Takizawa",
    "kjName": "滝沢",
@@ -4978,7 +4978,7 @@
    "type": "C"
   },
   "33371": {
-   "alt": 680,
+   "alt": 694,
    "elems": "11112010",
    "enName": "Yabukawa",
    "kjName": "薮川",
@@ -4994,7 +4994,7 @@
    "type": "C"
   },
   "33421": {
-   "alt": 195,
+   "alt": 196,
    "elems": "11112110",
    "enName": "Shizukuishi",
    "kjName": "雫石",
@@ -5058,7 +5058,7 @@
    "type": "B"
   },
   "33486": {
-   "alt": 407,
+   "alt": 406,
    "elems": "11112010",
    "enName": "Sawauchi",
    "kjName": "沢内",
@@ -5074,7 +5074,7 @@
    "type": "C"
   },
   "33501": {
-   "alt": 125,
+   "alt": 124,
    "elems": "11112010",
    "enName": "Shiwa",
    "kjName": "紫波",
@@ -5090,7 +5090,7 @@
    "type": "C"
   },
   "33526": {
-   "alt": 192,
+   "alt": 182,
    "elems": "11112010",
    "enName": "Kawai",
    "kjName": "川井",
@@ -5106,7 +5106,7 @@
    "type": "C"
   },
   "33566": {
-   "alt": 300,
+   "alt": 302,
    "elems": "01000000",
    "enName": "Toyosawa",
    "kjName": "豊沢",
@@ -5138,7 +5138,7 @@
    "type": "C"
   },
   "33581": {
-   "alt": 150,
+   "alt": 149,
    "elems": "11112010",
    "enName": "Ohasama",
    "kjName": "大迫",
@@ -5154,7 +5154,7 @@
    "type": "C"
   },
   "33596": {
-   "alt": 440,
+   "alt": 442,
    "elems": "01000000",
    "enName": "Tsukimoshi",
    "kjName": "附馬牛",
@@ -5170,7 +5170,7 @@
    "type": "C"
   },
   "33611": {
-   "alt": 120,
+   "alt": 113,
    "elems": "01000000",
    "enName": "Otsuchi",
    "kjName": "大槌",
@@ -5186,7 +5186,7 @@
    "type": "C"
   },
   "33616": {
-   "alt": 24,
+   "alt": 21,
    "elems": "11112010",
    "enName": "Yamada",
    "kjName": "山田",
@@ -5218,7 +5218,7 @@
    "type": "C"
   },
   "33671": {
-   "alt": 275,
+   "alt": 277,
    "elems": "11112110",
    "enName": "Tono",
    "kjName": "遠野",
@@ -5234,7 +5234,7 @@
    "type": "C"
   },
   "33711": {
-   "alt": 170,
+   "alt": 168,
    "elems": "01000000",
    "enName": "Kanegasaki",
    "kjName": "金ケ崎",
@@ -5250,14 +5250,14 @@
    "type": "C"
   },
   "33716": {
-   "alt": 61,
+   "alt": 63,
    "elems": "11112110",
    "enName": "Kitakami",
    "kjName": "北上",
    "knName": "キタカミ",
    "lat": [
     39,
-    17.3
+    17.2
    ],
    "lon": [
     141,
@@ -5266,7 +5266,7 @@
    "type": "C"
   },
   "33726": {
-   "alt": 170,
+   "alt": 176,
    "elems": "01000000",
    "enName": "Yonesato",
    "kjName": "米里",
@@ -5282,7 +5282,7 @@
    "type": "C"
   },
   "33751": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Kamaishi",
    "kjName": "釜石",
@@ -5298,7 +5298,7 @@
    "type": "C"
   },
   "33776": {
-   "alt": 97,
+   "alt": 96,
    "elems": "11112010",
    "enName": "Wakayanagi",
    "kjName": "若柳",
@@ -5314,7 +5314,7 @@
    "type": "C"
   },
   "33781": {
-   "alt": 42,
+   "alt": 40,
    "elems": "11112010",
    "enName": "Esashi",
    "kjName": "江刺",
@@ -5330,7 +5330,7 @@
    "type": "C"
   },
   "33801": {
-   "alt": 80,
+   "alt": 79,
    "elems": "11112010",
    "enName": "Sumita",
    "kjName": "住田",
@@ -5346,7 +5346,7 @@
    "type": "C"
   },
   "33831": {
-   "alt": 350,
+   "alt": 367,
    "elems": "01000100",
    "enName": "Matsurube",
    "kjName": "祭畤",
@@ -5378,7 +5378,7 @@
    "type": "C"
   },
   "33856": {
-   "alt": 140,
+   "alt": 139,
    "elems": "01000000",
    "enName": "Daito",
    "kjName": "大東",
@@ -5410,7 +5410,7 @@
    "type": "B"
   },
   "33911": {
-   "alt": 32,
+   "alt": 31,
    "elems": "11112110",
    "enName": "Ichinoseki",
    "kjName": "一関",
@@ -5426,7 +5426,7 @@
    "type": "C"
   },
   "33921": {
-   "alt": 120,
+   "alt": 116,
    "elems": "11112010",
    "enName": "Senmaya",
    "kjName": "千厩",
@@ -5458,7 +5458,7 @@
    "type": "C"
   },
   "34026": {
-   "alt": 62,
+   "alt": 63,
    "elems": "11112010",
    "enName": "Kesennuma",
    "kjName": "気仙沼",
@@ -5481,7 +5481,7 @@
    "knName": "ウグイスザワ",
    "lat": [
     38,
-    48.3
+    48.4
    ],
    "lon": [
     140,
@@ -5490,7 +5490,7 @@
    "type": "C"
   },
   "34096": {
-   "alt": 170,
+   "alt": 173,
    "elems": "11112110",
    "enName": "Kawatabi",
    "kjName": "川渡",
@@ -5506,18 +5506,18 @@
    "type": "C"
   },
   "34111": {
-   "alt": 25,
+   "alt": 24,
    "elems": "11112010",
    "enName": "Tsukidate",
    "kjName": "築館",
    "knName": "ツキダテ",
    "lat": [
     38,
-    44.1
+    44.2
    ],
    "lon": [
     141,
-    0.3
+    0.4
    ],
    "type": "C"
   },
@@ -5538,7 +5538,7 @@
    "type": "C"
   },
   "34186": {
-   "alt": 39,
+   "alt": 40,
    "elems": "11112010",
    "enName": "Shizugawa",
    "kjName": "志津川",
@@ -5554,7 +5554,7 @@
    "type": "C"
   },
   "34206": {
-   "alt": 195,
+   "alt": 183,
    "elems": "01000000",
    "enName": "Kami",
    "kjName": "加美",
@@ -5618,7 +5618,7 @@
    "type": "C"
   },
   "34266": {
-   "alt": 57,
+   "alt": 44,
    "elems": "11112010",
    "enName": "Ohira",
    "kjName": "大衡",
@@ -5634,7 +5634,7 @@
    "type": "C"
   },
   "34276": {
-   "alt": 3,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Kashimadai",
    "kjName": "鹿島台",
@@ -5666,7 +5666,7 @@
    "type": "B"
   },
   "34296": {
-   "alt": 38,
+   "alt": 52,
    "elems": "11112010",
    "enName": "Onagawa",
    "kjName": "女川",
@@ -5682,7 +5682,7 @@
    "type": "C"
   },
   "34311": {
-   "alt": 265,
+   "alt": 256,
    "elems": "11112110",
    "enName": "Nikkawa",
    "kjName": "新川",
@@ -5698,7 +5698,7 @@
    "type": "C"
   },
   "34331": {
-   "alt": 105,
+   "alt": 104,
    "elems": "11112010",
    "enName": "Shiogama",
    "kjName": "塩釜",
@@ -5746,7 +5746,7 @@
    "type": "C"
   },
   "34461": {
-   "alt": 86,
+   "alt": 87,
    "elems": "11112110",
    "enName": "Shiroishi",
    "kjName": "白石",
@@ -5794,7 +5794,7 @@
    "type": "C"
   },
   "34506": {
-   "alt": 18,
+   "alt": 16,
    "elems": "11112010",
    "enName": "Marumori",
    "kjName": "丸森",
@@ -5858,7 +5858,7 @@
    "type": "B"
   },
   "35056": {
-   "alt": 65,
+   "alt": 66,
    "elems": "01000000",
    "enName": "Sakata-Osawa",
    "kjName": "酒田大沢",
@@ -5874,7 +5874,7 @@
    "type": "C"
   },
   "35071": {
-   "alt": 88,
+   "alt": 102,
    "elems": "11112010",
    "enName": "Sasunabe",
    "kjName": "差首鍋",
@@ -5906,7 +5906,7 @@
    "type": "C"
   },
   "35116": {
-   "alt": 170,
+   "alt": 171,
    "elems": "11112110",
    "enName": "Kaneyama",
    "kjName": "金山",
@@ -5922,7 +5922,7 @@
    "type": "C"
   },
   "35141": {
-   "alt": 16,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Tsuruoka",
    "kjName": "鶴岡",
@@ -5970,7 +5970,7 @@
    "type": "B"
   },
   "35171": {
-   "alt": 150,
+   "alt": 140,
    "elems": "01000000",
    "enName": "Semi",
    "kjName": "瀬見",
@@ -5986,7 +5986,7 @@
    "type": "C"
   },
   "35176": {
-   "alt": 212,
+   "alt": 211,
    "elems": "11112110",
    "enName": "Mukaimachi",
    "kjName": "向町",
@@ -6002,7 +6002,7 @@
    "type": "C"
   },
   "35201": {
-   "alt": 33,
+   "alt": 38,
    "elems": "01000100",
    "enName": "Kushibiki",
    "kjName": "櫛引",
@@ -6018,14 +6018,14 @@
    "type": "C"
   },
   "35216": {
-   "alt": 330,
+   "alt": 326,
    "elems": "11112110",
    "enName": "Hijiori",
    "kjName": "肘折",
    "knName": "ヒジオリ",
    "lat": [
     38,
-    36.4
+    36.5
    ],
    "lon": [
     140,
@@ -6050,7 +6050,7 @@
    "type": "C"
   },
   "35246": {
-   "alt": 18,
+   "alt": 16,
    "elems": "11112010",
    "enName": "Nezugaseki",
    "kjName": "鼠ケ関",
@@ -6082,7 +6082,7 @@
    "type": "C"
   },
   "35332": {
-   "alt": 80,
+   "alt": 82,
    "elems": "11112010",
    "enName": "Murayama",
    "kjName": "村山",
@@ -6114,7 +6114,7 @@
    "type": "C"
   },
   "35361": {
-   "alt": 440,
+   "alt": 442,
    "elems": "11112110",
    "enName": "Oisawa",
    "kjName": "大井沢",
@@ -6141,7 +6141,7 @@
    ],
    "lon": [
     140,
-    11.5
+    11.6
    ],
    "type": "C"
   },
@@ -6173,12 +6173,12 @@
    ],
    "lon": [
     140,
-    0.9
+    0.8
    ],
    "type": "C"
   },
   "35466": {
-   "alt": 270,
+   "alt": 261,
    "elems": "01000000",
    "enName": "Kaminoyama-Nakayama",
    "kjName": "上山中山",
@@ -6194,14 +6194,14 @@
    "type": "C"
   },
   "35486": {
-   "alt": 140,
+   "alt": 141,
    "elems": "11112110",
    "enName": "Oguni",
    "kjName": "小国",
    "knName": "オグニ",
    "lat": [
     38,
-    4.7
+    4.8
    ],
    "lon": [
     139,
@@ -6210,7 +6210,7 @@
    "type": "C"
   },
   "35511": {
-   "alt": 220,
+   "alt": 229,
    "elems": "11112010",
    "enName": "Takahata",
    "kjName": "高畠",
@@ -6226,7 +6226,7 @@
    "type": "C"
   },
   "35537": {
-   "alt": 390,
+   "alt": 401,
    "elems": "01000000",
    "enName": "Nakatsugawa",
    "kjName": "中津川",
@@ -6258,7 +6258,7 @@
    "type": "C"
   },
   "35552": {
-   "alt": 245,
+   "alt": 247,
    "elems": "11112110",
    "enName": "Yonezawa",
    "kjName": "米沢",
@@ -6274,7 +6274,7 @@
    "type": "C"
   },
   "36056": {
-   "alt": 200,
+   "alt": 194,
    "elems": "11112110",
    "enName": "Moniwa",
    "kjName": "茂庭",
@@ -6290,7 +6290,7 @@
    "type": "C"
   },
   "36066": {
-   "alt": 43,
+   "alt": 42,
    "elems": "11112010",
    "enName": "Yanagawa",
    "kjName": "梁川",
@@ -6338,7 +6338,7 @@
    "type": "A"
   },
   "36151": {
-   "alt": 9,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Soma",
    "kjName": "相馬",
@@ -6354,7 +6354,7 @@
    "type": "C"
   },
   "36176": {
-   "alt": 212,
+   "alt": 217,
    "elems": "11112010",
    "enName": "Kitakata",
    "kjName": "喜多方",
@@ -6370,7 +6370,7 @@
    "type": "C"
   },
   "36196": {
-   "alt": 1220,
+   "alt": 1212,
    "elems": "11112010",
    "enName": "Washikura",
    "kjName": "鷲倉",
@@ -6386,7 +6386,7 @@
    "type": "C"
   },
   "36221": {
-   "alt": 463,
+   "alt": 462,
    "elems": "11112010",
    "enName": "Iitate",
    "kjName": "飯舘",
@@ -6418,7 +6418,7 @@
    "type": "C"
   },
   "36251": {
-   "alt": 165,
+   "alt": 164,
    "elems": "11112110",
    "enName": "Nishiaizu",
    "kjName": "西会津",
@@ -6466,7 +6466,7 @@
    "type": "C"
   },
   "36307": {
-   "alt": 400,
+   "alt": 422,
    "elems": "01000000",
    "enName": "Tsushima",
    "kjName": "津島",
@@ -6514,14 +6514,14 @@
    "type": "B"
   },
   "36391": {
-   "alt": 421,
+   "alt": 420,
    "elems": "11112010",
    "enName": "Funehiki",
    "kjName": "船引",
    "knName": "フネヒキ",
    "lat": [
     37,
-    26.1
+    26.2
    ],
    "lon": [
     140,
@@ -6562,7 +6562,7 @@
    "type": "C"
   },
   "36461": {
-   "alt": 536,
+   "alt": 532,
    "elems": "01000000",
    "enName": "Konan",
    "kjName": "湖南",
@@ -6585,7 +6585,7 @@
    "knName": "コオリヤマ",
    "lat": [
     37,
-    22.1
+    22.2
    ],
    "lon": [
     140,
@@ -6594,7 +6594,7 @@
    "type": "C"
   },
   "36501": {
-   "alt": 410,
+   "alt": 414,
    "elems": "11112010",
    "enName": "Kawauchi",
    "kjName": "川内",
@@ -6610,7 +6610,7 @@
    "type": "C"
   },
   "36511": {
-   "alt": 50,
+   "alt": 51,
    "elems": "01000000",
    "enName": "Tomioka",
    "kjName": "富岡",
@@ -6626,7 +6626,7 @@
    "type": "C"
   },
   "36536": {
-   "alt": 494,
+   "alt": 493,
    "elems": "11112110",
    "enName": "Nango",
    "kjName": "南郷",
@@ -6690,7 +6690,7 @@
    "type": "C"
   },
   "36591": {
-   "alt": 433,
+   "alt": 432,
    "elems": "11112010",
    "enName": "Ono-Niimachi",
    "kjName": "小野新町",
@@ -6706,7 +6706,7 @@
    "type": "C"
   },
   "36597": {
-   "alt": 492,
+   "alt": 496,
    "elems": "01000000",
    "enName": "Kawamae",
    "kjName": "川前",
@@ -6738,7 +6738,7 @@
    "type": "C"
   },
   "36641": {
-   "alt": 544,
+   "alt": 537,
    "elems": "11112110",
    "enName": "Tajima",
    "kjName": "田島",
@@ -6770,7 +6770,7 @@
    "type": "B"
   },
   "36676": {
-   "alt": 290,
+   "alt": 288,
    "elems": "11112010",
    "enName": "Ishikawa",
    "kjName": "石川",
@@ -6781,12 +6781,12 @@
    ],
    "lon": [
     140,
-    27.6
+    27.5
    ],
    "type": "C"
   },
   "36716": {
-   "alt": 973,
+   "alt": 975,
    "elems": "11112110",
    "enName": "Hinoemata",
    "kjName": "桧枝岐",
@@ -6802,7 +6802,7 @@
    "type": "C"
   },
   "36726": {
-   "alt": 690,
+   "alt": 687,
    "elems": "01000000",
    "enName": "Tateiwa",
    "kjName": "舘岩",
@@ -6818,7 +6818,7 @@
    "type": "C"
   },
   "36781": {
-   "alt": 12,
+   "alt": 13,
    "elems": "01000000",
    "enName": "Taira",
    "kjName": "平",
@@ -6845,12 +6845,12 @@
    ],
    "lon": [
     140,
-    24.5
+    24.6
    ],
    "type": "C"
   },
   "36836": {
-   "alt": 25,
+   "alt": 19,
    "elems": "11112010",
    "enName": "Yamada",
    "kjName": "山田",
@@ -6882,7 +6882,7 @@
    "type": "B"
   },
   "40041": {
-   "alt": 370,
+   "alt": 379,
    "elems": "01000000",
    "enName": "Hanazono",
    "kjName": "花園",
@@ -6914,7 +6914,7 @@
    "type": "C"
   },
   "40061": {
-   "alt": 120,
+   "alt": 122,
    "elems": "11112010",
    "enName": "Daigo",
    "kjName": "大子",
@@ -6930,7 +6930,7 @@
    "type": "C"
   },
   "40066": {
-   "alt": 270,
+   "alt": 280,
    "elems": "01000000",
    "enName": "Tokuda",
    "kjName": "徳田",
@@ -6946,7 +6946,7 @@
    "type": "C"
   },
   "40076": {
-   "alt": 395,
+   "alt": 394,
    "elems": "01000000",
    "enName": "Ono",
    "kjName": "大能",
@@ -6962,14 +6962,14 @@
    "type": "C"
   },
   "40091": {
-   "alt": 95,
+   "alt": 98,
    "elems": "11112010",
    "enName": "Hitachi-omiya",
    "kjName": "常陸大宮",
    "knName": "ヒタチオオミヤ",
    "lat": [
     36,
-    36.4
+    36.5
    ],
    "lon": [
     140,
@@ -6978,7 +6978,7 @@
    "type": "C"
   },
   "40126": {
-   "alt": 17,
+   "alt": 20,
    "elems": "01000000",
    "enName": "Nakano",
    "kjName": "中野",
@@ -6994,7 +6994,7 @@
    "type": "C"
   },
   "40136": {
-   "alt": 34,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Hitachi",
    "kjName": "日立",
@@ -7010,7 +7010,7 @@
    "type": "C"
   },
   "40181": {
-   "alt": 40,
+   "alt": 41,
    "elems": "01000000",
    "enName": "Kadoi",
    "kjName": "門井",
@@ -7058,7 +7058,7 @@
    "type": "A"
   },
   "40221": {
-   "alt": 20,
+   "alt": 19,
    "elems": "11112010",
    "enName": "Koga",
    "kjName": "古河",
@@ -7074,7 +7074,7 @@
    "type": "C"
   },
   "40231": {
-   "alt": 24,
+   "alt": 27,
    "elems": "11112010",
    "enName": "Shimodate",
    "kjName": "下館",
@@ -7090,7 +7090,7 @@
    "type": "C"
   },
   "40241": {
-   "alt": 27,
+   "alt": 28,
    "elems": "01000000",
    "enName": "Kakioka",
    "kjName": "柿岡",
@@ -7106,7 +7106,7 @@
    "type": "C"
   },
   "40251": {
-   "alt": 25,
+   "alt": 28,
    "elems": "01000000",
    "enName": "Minori",
    "kjName": "美野里",
@@ -7154,7 +7154,7 @@
    "type": "C"
   },
   "40326": {
-   "alt": 16,
+   "alt": 15,
    "elems": "01000000",
    "enName": "Bando",
    "kjName": "坂東",
@@ -7186,7 +7186,7 @@
    "type": "C"
   },
   "40341": {
-   "alt": 26,
+   "alt": 28,
    "elems": "11112010",
    "enName": "Tsuchiura",
    "kjName": "土浦",
@@ -7218,7 +7218,7 @@
    "type": "C"
   },
   "40406": {
-   "alt": 37,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Kashima",
    "kjName": "鹿嶋",
@@ -7250,7 +7250,7 @@
    "type": "C"
   },
   "41011": {
-   "alt": 749,
+   "alt": 751,
    "elems": "11112110",
    "enName": "Nasu Highlands",
    "kjName": "那須高原",
@@ -7266,7 +7266,7 @@
    "type": "C"
   },
   "41076": {
-   "alt": 620,
+   "alt": 622,
    "elems": "11112010",
    "enName": "Ikari",
    "kjName": "五十里",
@@ -7282,7 +7282,7 @@
    "type": "C"
   },
   "41091": {
-   "alt": 343,
+   "alt": 340,
    "elems": "11112010",
    "enName": "Kuroiso",
    "kjName": "黒磯",
@@ -7298,7 +7298,7 @@
    "type": "C"
   },
   "41116": {
-   "alt": 925,
+   "alt": 924,
    "elems": "11112110",
    "enName": "Dorobu",
    "kjName": "土呂部",
@@ -7346,7 +7346,7 @@
    "type": "B"
   },
   "41172": {
-   "alt": 561,
+   "alt": 560,
    "elems": "11112010",
    "enName": "Nikkohigashimachi",
    "kjName": "日光東町",
@@ -7378,7 +7378,7 @@
    "type": "C"
   },
   "41211": {
-   "alt": 650,
+   "alt": 654,
    "elems": "01000000",
    "enName": "Ashio",
    "kjName": "足尾",
@@ -7426,7 +7426,7 @@
    "type": "C"
   },
   "41271": {
-   "alt": 165,
+   "alt": 166,
    "elems": "11112010",
    "enName": "Kanuma",
    "kjName": "鹿沼",
@@ -7458,7 +7458,7 @@
    "type": "A"
   },
   "41311": {
-   "alt": 120,
+   "alt": 124,
    "elems": "01000000",
    "enName": "Kuzuu",
    "kjName": "葛生",
@@ -7490,7 +7490,7 @@
    "type": "C"
   },
   "41356": {
-   "alt": 35,
+   "alt": 33,
    "elems": "01000000",
    "enName": "Ashikaga",
    "kjName": "足利",
@@ -7506,7 +7506,7 @@
    "type": "C"
   },
   "41361": {
-   "alt": 68,
+   "alt": 62,
    "elems": "11112010",
    "enName": "Sano",
    "kjName": "佐野",
@@ -7522,7 +7522,7 @@
    "type": "C"
   },
   "41371": {
-   "alt": 65,
+   "alt": 58,
    "elems": "01000000",
    "enName": "Tochigi",
    "kjName": "栃木",
@@ -7602,7 +7602,7 @@
    "type": "C"
   },
   "42121": {
-   "alt": 1223,
+   "alt": 1224,
    "elems": "11112110",
    "enName": "Kusatsu",
    "kjName": "草津",
@@ -7618,7 +7618,7 @@
    "type": "C"
   },
   "42146": {
-   "alt": 390,
+   "alt": 386,
    "elems": "11112010",
    "enName": "Numata",
    "kjName": "沼田",
@@ -7650,7 +7650,7 @@
    "type": "C"
   },
   "42221": {
-   "alt": 1230,
+   "alt": 1229,
    "elems": "11112010",
    "enName": "Tashiro",
    "kjName": "田代",
@@ -7698,7 +7698,7 @@
    "type": "A"
   },
   "42261": {
-   "alt": 285,
+   "alt": 283,
    "elems": "01000000",
    "enName": "kurohone",
    "kjName": "黒保根",
@@ -7714,7 +7714,7 @@
    "type": "C"
   },
   "42266": {
-   "alt": 117,
+   "alt": 115,
    "elems": "11112010",
    "enName": "Kiryu",
    "kjName": "桐生",
@@ -7730,14 +7730,14 @@
    "type": "C"
   },
   "42286": {
-   "alt": 183,
+   "alt": 185,
    "elems": "11112010",
    "enName": "Kami-Satomi",
    "kjName": "上里見",
    "knName": "カミサトミ",
    "lat": [
     36,
-    22.6
+    22.7
    ],
    "lon": [
     138,
@@ -7762,7 +7762,7 @@
    "type": "C"
   },
   "42326": {
-   "alt": 375,
+   "alt": 374,
    "elems": "11112010",
    "enName": "Nishinomaki",
    "kjName": "西野牧",
@@ -7778,7 +7778,7 @@
    "type": "C"
   },
   "42341": {
-   "alt": 95,
+   "alt": 94,
    "elems": "01000000",
    "enName": "Fujioka",
    "kjName": "藤岡",
@@ -7810,7 +7810,7 @@
    "type": "C"
   },
   "42396": {
-   "alt": 357,
+   "alt": 367,
    "elems": "11112010",
    "enName": "Kanna",
    "kjName": "神流",
@@ -7826,7 +7826,7 @@
    "type": "C"
   },
   "43051": {
-   "alt": 128,
+   "alt": 127,
    "elems": "11112010",
    "enName": "Yorii",
    "kjName": "寄居",
@@ -7858,7 +7858,7 @@
    "type": "A"
   },
   "43091": {
-   "alt": 275,
+   "alt": 271,
    "elems": "01000000",
    "enName": "Kamiyoshida",
    "kjName": "上吉田",
@@ -7874,7 +7874,7 @@
    "type": "C"
   },
   "43121": {
-   "alt": 15,
+   "alt": 14,
    "elems": "01000000",
    "enName": "Konosu",
    "kjName": "鴻巣",
@@ -7906,7 +7906,7 @@
    "type": "C"
   },
   "43151": {
-   "alt": 975,
+   "alt": 974,
    "elems": "01000000",
    "enName": "Mitsumine",
    "kjName": "三峰",
@@ -7938,7 +7938,7 @@
    "type": "B"
   },
   "43157": {
-   "alt": 400,
+   "alt": 409,
    "elems": "01000000",
    "enName": "Urayama",
    "kjName": "浦山",
@@ -7954,7 +7954,7 @@
    "type": "C"
   },
   "43162": {
-   "alt": 295,
+   "alt": 284,
    "elems": "01000000",
    "enName": "Tokigawa",
    "kjName": "ときがわ",
@@ -7970,7 +7970,7 @@
    "type": "C"
   },
   "43171": {
-   "alt": 44,
+   "alt": 43,
    "elems": "11112010",
    "enName": "Hatoyama",
    "kjName": "鳩山",
@@ -7986,7 +7986,7 @@
    "type": "C"
   },
   "43231": {
-   "alt": 84,
+   "alt": 86,
    "elems": "01000000",
    "enName": "Hanno",
    "kjName": "飯能",
@@ -8002,7 +8002,7 @@
    "type": "C"
   },
   "43241": {
-   "alt": 8,
+   "alt": 7,
    "elems": "11112110",
    "enName": "Saitama",
    "kjName": "さいたま",
@@ -8018,7 +8018,7 @@
    "type": "C"
   },
   "43256": {
-   "alt": 3,
+   "alt": 5,
    "elems": "11112010",
    "enName": "Koshigaya",
    "kjName": "越谷",
@@ -8034,7 +8034,7 @@
    "type": "C"
   },
   "43266": {
-   "alt": 119,
+   "alt": 120,
    "elems": "11112010",
    "enName": "Tokorozawa",
    "kjName": "所沢",
@@ -8050,7 +8050,7 @@
    "type": "C"
   },
   "44046": {
-   "alt": 530,
+   "alt": 531,
    "elems": "11112010",
    "enName": "Ogochi",
    "kjName": "小河内",
@@ -8066,7 +8066,7 @@
    "type": "C"
   },
   "44051": {
-   "alt": 420,
+   "alt": 346,
    "elems": "01000000",
    "enName": "Ozawa",
    "kjName": "小沢",
@@ -8082,7 +8082,7 @@
    "type": "C"
   },
   "44056": {
-   "alt": 155,
+   "alt": 160,
    "elems": "11112010",
    "enName": "Ome",
    "kjName": "青梅",
@@ -8098,7 +8098,7 @@
    "type": "C"
   },
   "44071": {
-   "alt": 51,
+   "alt": 50,
    "elems": "11112010",
    "enName": "Nerima",
    "kjName": "練馬",
@@ -8146,7 +8146,7 @@
    "type": "C"
   },
   "44126": {
-   "alt": 35,
+   "alt": 39,
    "elems": "01000000",
    "enName": "Setagaya",
    "kjName": "世田谷",
@@ -8178,7 +8178,7 @@
    "type": "A"
   },
   "44136": {
-   "alt": 5,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Edogawa Seaside",
    "kjName": "江戸川臨海",
@@ -8239,10 +8239,46 @@
     139,
     21.6
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     0,
+     0
+    ],
+    "7": [
+     0,
+     -8
+    ],
+    "8": [
+     0,
+     -8
+    ],
+    "9": [
+     0,
+     -14
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     0,
+     -22
+    ],
+    "7": [
+     0,
+     -14
+    ],
+    "8": [
+     0,
+     -28
+    ],
+    "9": [
+     0,
+     -36
+    ]
+   }
   },
   "44191": {
-   "alt": 100,
+   "alt": 103,
    "elems": "01000000",
    "enName": "Toshima Island",
    "kjName": "利島",
@@ -8319,7 +8355,43 @@
     139,
     33.6
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     0,
+     0
+    ],
+    "7": [
+     5,
+     5
+    ],
+    "8": [
+     5,
+     5
+    ],
+    "9": [
+     6,
+     6
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     0,
+     0
+    ],
+    "7": [
+     8,
+     8
+    ],
+    "8": [
+     12,
+     6
+    ],
+    "9": [
+     14,
+     7
+    ]
+   }
   },
   "44262": {
    "alt": 92,
@@ -8335,7 +8407,43 @@
     139,
     47.1
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     22,
+     22
+    ],
+    "7": [
+     10,
+     10
+    ],
+    "8": [
+     12,
+     12
+    ],
+    "9": [
+     24,
+     24
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     28,
+     8
+    ],
+    "7": [
+     14,
+     14
+    ],
+    "8": [
+     16,
+     16
+    ],
+    "9": [
+     32,
+     12
+    ]
+   }
   },
   "44263": {
    "alt": 151,
@@ -8354,7 +8462,7 @@
    "type": "B"
   },
   "44281": {
-   "alt": 272,
+   "alt": 273,
    "elems": "01000000",
    "enName": "Aogashima Island",
    "kjName": "青ヶ島",
@@ -8386,7 +8494,7 @@
    "type": "D"
   },
   "44316": {
-   "alt": 32,
+   "alt": 29,
    "elems": "01000000",
    "enName": "Hahajima Island",
    "kjName": "母島",
@@ -8450,7 +8558,7 @@
    "type": "C"
   },
   "45086": {
-   "alt": 52,
+   "alt": 51,
    "elems": "01000000",
    "enName": "Tonosho",
    "kjName": "東庄",
@@ -8466,7 +8574,7 @@
    "type": "C"
   },
   "45106": {
-   "alt": 28,
+   "alt": 29,
    "elems": "11112010",
    "enName": "Funabashi",
    "kjName": "船橋",
@@ -8482,7 +8590,7 @@
    "type": "C"
   },
   "45116": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Sakura",
    "kjName": "佐倉",
@@ -8530,7 +8638,7 @@
    "type": "A"
   },
   "45181": {
-   "alt": 5,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Yokoshibahikari",
    "kjName": "横芝光",
@@ -8578,7 +8686,7 @@
    "type": "C"
   },
   "45282": {
-   "alt": 60,
+   "alt": 59,
    "elems": "11112010",
    "enName": "Kisarazu",
    "kjName": "木更津",
@@ -8594,7 +8702,7 @@
    "type": "C"
   },
   "45291": {
-   "alt": 30,
+   "alt": 28,
    "elems": "11112010",
    "enName": "Ushiku",
    "kjName": "牛久",
@@ -8610,7 +8718,7 @@
    "type": "C"
   },
   "45326": {
-   "alt": 120,
+   "alt": 124,
    "elems": "11112010",
    "enName": "Sakahata",
    "kjName": "坂畑",
@@ -8626,7 +8734,7 @@
    "type": "C"
   },
   "45331": {
-   "alt": 70,
+   "alt": 83,
    "elems": "01000000",
    "enName": "Otaki",
    "kjName": "大多喜",
@@ -8642,7 +8750,7 @@
    "type": "C"
   },
   "45346": {
-   "alt": 10,
+   "alt": 12,
    "elems": "01000000",
    "enName": "Kyonan",
    "kjName": "鋸南",
@@ -8658,7 +8766,7 @@
    "type": "C"
   },
   "45361": {
-   "alt": 5,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Kamogawa",
    "kjName": "鴨川",
@@ -8706,7 +8814,7 @@
    "type": "B"
   },
   "46001": {
-   "alt": 188,
+   "alt": 190,
    "elems": "01000000",
    "enName": "Lake Sagami",
    "kjName": "相模湖",
@@ -8722,7 +8830,7 @@
    "type": "C"
   },
   "46046": {
-   "alt": 149,
+   "alt": 127,
    "elems": "01000000",
    "enName": "Sagamihara-Chuo",
    "kjName": "相模原中央",
@@ -8738,7 +8846,7 @@
    "type": "C"
   },
   "46061": {
-   "alt": 57,
+   "alt": 37,
    "elems": "01000000",
    "enName": "Hiyoshi",
    "kjName": "日吉",
@@ -8754,7 +8862,7 @@
    "type": "C"
   },
   "46076": {
-   "alt": 330,
+   "alt": 334,
    "elems": "01000000",
    "enName": "Lake Tanzawa",
    "kjName": "丹沢湖",
@@ -8770,7 +8878,7 @@
    "type": "C"
   },
   "46091": {
-   "alt": 18,
+   "alt": 17,
    "elems": "11112010",
    "enName": "Ebina",
    "kjName": "海老名",
@@ -8802,7 +8910,7 @@
    "type": "A"
   },
   "46136": {
-   "alt": 20,
+   "alt": 11,
    "elems": "01000000",
    "enName": "Hiratsuka",
    "kjName": "平塚",
@@ -8834,7 +8942,7 @@
    "type": "C"
   },
   "46161": {
-   "alt": 855,
+   "alt": 854,
    "elems": "01000000",
    "enName": "Hakone",
    "kjName": "箱根",
@@ -8850,7 +8958,7 @@
    "type": "C"
   },
   "46166": {
-   "alt": 14,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Odawara",
    "kjName": "小田原",
@@ -8914,7 +9022,7 @@
    "type": "C"
   },
   "48066": {
-   "alt": 313,
+   "alt": 311,
    "elems": "11112110",
    "enName": "Iiyama",
    "kjName": "飯山",
@@ -8930,7 +9038,7 @@
    "type": "C"
   },
   "48097": {
-   "alt": 550,
+   "alt": 553,
    "elems": "01000100",
    "enName": "Otari",
    "kjName": "小谷",
@@ -8946,7 +9054,7 @@
    "type": "C"
   },
   "48141": {
-   "alt": 703,
+   "alt": 701,
    "elems": "11112110",
    "enName": "Hakuba",
    "kjName": "白馬",
@@ -8962,14 +9070,14 @@
    "type": "C"
   },
   "48146": {
-   "alt": 778,
+   "alt": 774,
    "elems": "01000000",
    "enName": "Kinasa",
    "kjName": "鬼無里",
    "knName": "キナサ",
    "lat": [
     36,
-    41.3
+    41.4
    ],
    "lon": [
     137,
@@ -8994,7 +9102,7 @@
    "type": "A"
   },
   "48172": {
-   "alt": 1473,
+   "alt": 1477,
    "elems": "01000000",
    "enName": "Kasadake",
    "kjName": "笠岳",
@@ -9010,7 +9118,7 @@
    "type": "C"
   },
   "48191": {
-   "alt": 784,
+   "alt": 783,
    "elems": "11112110",
    "enName": "Omachi",
    "kjName": "大町",
@@ -9021,7 +9129,7 @@
    ],
    "lon": [
     137,
-    49.9
+    50.0
    ],
    "type": "C"
   },
@@ -9042,7 +9150,7 @@
    "type": "C"
   },
   "48216": {
-   "alt": 1253,
+   "alt": 1252,
    "elems": "11112110",
    "enName": "Sugadaira",
    "kjName": "菅平",
@@ -9058,7 +9166,7 @@
    "type": "C"
   },
   "48247": {
-   "alt": 985,
+   "alt": 987,
    "elems": "01000000",
    "enName": "Hijiri Highlands",
    "kjName": "聖高原",
@@ -9074,7 +9182,7 @@
    "type": "C"
   },
   "48256": {
-   "alt": 502,
+   "alt": 504,
    "elems": "11112010",
    "enName": "Ueda",
    "kjName": "上田",
@@ -9090,7 +9198,7 @@
    "type": "C"
   },
   "48296": {
-   "alt": 540,
+   "alt": 539,
    "elems": "11112010",
    "enName": "Hotaka",
    "kjName": "穂高",
@@ -9106,7 +9214,7 @@
    "type": "C"
   },
   "48321": {
-   "alt": 958,
+   "alt": 957,
    "elems": "11112010",
    "enName": "Tomi",
    "kjName": "東御",
@@ -9138,18 +9246,18 @@
    "type": "B"
   },
   "48346": {
-   "alt": 1510,
+   "alt": 1508,
    "elems": "01000000",
    "enName": "Kamikochi",
    "kjName": "上高地",
    "knName": "カミコウチ",
    "lat": [
     36,
-    14.9
+    14.8
    ],
    "lon": [
     137,
-    38.0
+    37.9
    ],
    "type": "C"
   },
@@ -9186,7 +9294,7 @@
    "type": "C"
   },
   "48371": {
-   "alt": 721,
+   "alt": 723,
    "elems": "01000000",
    "enName": "Kakeyu",
    "kjName": "鹿教湯",
@@ -9202,7 +9310,7 @@
    "type": "C"
   },
   "48381": {
-   "alt": 715,
+   "alt": 713,
    "elems": "11112010",
    "enName": "Tateshina",
    "kjName": "立科",
@@ -9218,7 +9326,7 @@
    "type": "C"
   },
   "48386": {
-   "alt": 683,
+   "alt": 684,
    "elems": "11112010",
    "enName": "Saku",
    "kjName": "佐久",
@@ -9234,7 +9342,7 @@
    "type": "C"
   },
   "48436": {
-   "alt": 1440,
+   "alt": 1447,
    "elems": "01000000",
    "enName": "Lake Shirakaba",
    "kjName": "白樺湖",
@@ -9250,14 +9358,14 @@
    "type": "C"
   },
   "48466": {
-   "alt": 1068,
+   "alt": 1067,
    "elems": "11112010",
    "enName": "Nagawa",
    "kjName": "奈川",
    "knName": "ナガワ",
    "lat": [
     36,
-    5.3
+    5.4
    ],
    "lon": [
     137,
@@ -9282,7 +9390,7 @@
    "type": "B"
   },
   "48516": {
-   "alt": 1185,
+   "alt": 1187,
    "elems": "01000000",
    "enName": "Kitaaiki",
    "kjName": "北相木",
@@ -9298,7 +9406,7 @@
    "type": "C"
   },
   "48531": {
-   "alt": 1130,
+   "alt": 1138,
    "elems": "11112110",
    "enName": "Kaida Highlands",
    "kjName": "開田高原",
@@ -9330,7 +9438,7 @@
    "type": "C"
   },
   "48546": {
-   "alt": 732,
+   "alt": 731,
    "elems": "11112010",
    "enName": "Tatsuno",
    "kjName": "辰野",
@@ -9346,7 +9454,7 @@
    "type": "C"
   },
   "48556": {
-   "alt": 1075,
+   "alt": 1082,
    "elems": "01000000",
    "enName": "Takato",
    "kjName": "高遠",
@@ -9362,7 +9470,7 @@
    "type": "C"
   },
   "48561": {
-   "alt": 1017,
+   "alt": 1019,
    "elems": "11112010",
    "enName": "Haramura",
    "kjName": "原村",
@@ -9378,7 +9486,7 @@
    "type": "C"
   },
   "48571": {
-   "alt": 1350,
+   "alt": 1351,
    "elems": "11112010",
    "enName": "Nobeyama",
    "kjName": "野辺山",
@@ -9410,7 +9518,7 @@
    "type": "C"
   },
   "48606": {
-   "alt": 750,
+   "alt": 746,
    "elems": "11112010",
    "enName": "Kiso-Fukushima",
    "kjName": "木曽福島",
@@ -9442,7 +9550,7 @@
    "type": "C"
   },
   "48681": {
-   "alt": 1660,
+   "alt": 1664,
    "elems": "01000000",
    "enName": "Miyata Highlands",
    "kjName": "宮田高原",
@@ -9458,7 +9566,7 @@
    "type": "C"
   },
   "48691": {
-   "alt": 905,
+   "alt": 902,
    "elems": "01000000",
    "enName": "Sugishima",
    "kjName": "杉島",
@@ -9474,7 +9582,7 @@
    "type": "C"
   },
   "48716": {
-   "alt": 535,
+   "alt": 536,
    "elems": "01000000",
    "enName": "Suhara",
    "kjName": "須原",
@@ -9490,7 +9598,7 @@
    "type": "C"
   },
   "48717": {
-   "alt": 560,
+   "alt": 552,
    "elems": "11112010",
    "enName": "Nagiso",
    "kjName": "南木曽",
@@ -9506,7 +9614,7 @@
    "type": "C"
   },
   "48731": {
-   "alt": 728,
+   "alt": 732,
    "elems": "11112010",
    "enName": "Iijima",
    "kjName": "飯島",
@@ -9522,7 +9630,7 @@
    "type": "C"
   },
   "48737": {
-   "alt": 718,
+   "alt": 719,
    "elems": "01000000",
    "enName": "Oshika",
    "kjName": "大鹿",
@@ -9554,7 +9662,7 @@
    "type": "B"
   },
   "48826": {
-   "alt": 940,
+   "alt": 942,
    "elems": "11112010",
    "enName": "Namiai",
    "kjName": "浪合",
@@ -9565,12 +9673,12 @@
    ],
    "lon": [
     137,
-    41.5
+    41.6
    ],
    "type": "C"
   },
   "48836": {
-   "alt": 610,
+   "alt": 615,
    "elems": "01000000",
    "enName": "Anan",
    "kjName": "阿南",
@@ -9602,7 +9710,7 @@
    "type": "C"
   },
   "49036": {
-   "alt": 867,
+   "alt": 866,
    "elems": "11112010",
    "enName": "Oizumi",
    "kjName": "大泉",
@@ -9618,7 +9726,7 @@
    "type": "C"
   },
   "49052": {
-   "alt": 1465,
+   "alt": 1468,
    "elems": "01000000",
    "enName": "Lake Otome",
    "kjName": "乙女湖",
@@ -9634,7 +9742,7 @@
    "type": "C"
   },
   "49086": {
-   "alt": 341,
+   "alt": 342,
    "elems": "11112010",
    "enName": "Nirasaki",
    "kjName": "韮崎",
@@ -9666,7 +9774,7 @@
    "type": "A"
   },
   "49151": {
-   "alt": 394,
+   "alt": 393,
    "elems": "11112010",
    "enName": "Katsunuma",
    "kjName": "勝沼",
@@ -9714,7 +9822,7 @@
    "type": "C"
   },
   "49187": {
-   "alt": 295,
+   "alt": 296,
    "elems": "01000000",
    "enName": "Fujikawa",
    "kjName": "富士川",
@@ -9730,7 +9838,7 @@
    "type": "C"
   },
   "49196": {
-   "alt": 552,
+   "alt": 549,
    "elems": "11112010",
    "enName": "Furuseki",
    "kjName": "古関",
@@ -9746,7 +9854,7 @@
    "type": "C"
   },
   "49236": {
-   "alt": 226,
+   "alt": 224,
    "elems": "11112010",
    "enName": "Kiriishi",
    "kjName": "切石",
@@ -9778,7 +9886,7 @@
    "type": "B"
   },
   "49256": {
-   "alt": 992,
+   "alt": 993,
    "elems": "11112010",
    "enName": "Yamanaka",
    "kjName": "山中",
@@ -9794,7 +9902,7 @@
    "type": "C"
   },
   "49316": {
-   "alt": 141,
+   "alt": 143,
    "elems": "11112010",
    "enName": "Nanbu",
    "kjName": "南部",
@@ -9810,7 +9918,7 @@
    "type": "C"
   },
   "50056": {
-   "alt": 530,
+   "alt": 526,
    "elems": "01000000",
    "enName": "Shiraito",
    "kjName": "白糸",
@@ -9842,7 +9950,7 @@
    "type": "F"
   },
   "50106": {
-   "alt": 755,
+   "alt": 754,
    "elems": "11112010",
    "enName": "Ikawa",
    "kjName": "井川",
@@ -9858,7 +9966,7 @@
    "type": "C"
   },
   "50112": {
-   "alt": 585,
+   "alt": 575,
    "elems": "01000000",
    "enName": "Utogi",
    "kjName": "有東木",
@@ -9874,7 +9982,7 @@
    "type": "C"
   },
   "50136": {
-   "alt": 472,
+   "alt": 471,
    "elems": "11112010",
    "enName": "Gotenba",
    "kjName": "御殿場",
@@ -9922,7 +10030,7 @@
    "type": "B"
   },
   "50226": {
-   "alt": 150,
+   "alt": 151,
    "elems": "11112010",
    "enName": "Sakuma",
    "kjName": "佐久間",
@@ -9954,7 +10062,7 @@
    "type": "C"
   },
   "50241": {
-   "alt": 290,
+   "alt": 293,
    "elems": "11112010",
    "enName": "Kawane-Honcho",
    "kjName": "川根本町",
@@ -9970,7 +10078,7 @@
    "type": "C"
   },
   "50247": {
-   "alt": 160,
+   "alt": 163,
    "elems": "01000000",
    "enName": "Kagiana",
    "kjName": "鍵穴",
@@ -9986,7 +10094,7 @@
    "type": "C"
   },
   "50261": {
-   "alt": 3,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Shimizu",
    "kjName": "清水",
@@ -10018,7 +10126,7 @@
    "type": "B"
   },
   "50296": {
-   "alt": 375,
+   "alt": 365,
    "elems": "01000000",
    "enName": "Kuma",
    "kjName": "熊",
@@ -10034,7 +10142,7 @@
    "type": "C"
   },
   "50317": {
-   "alt": 415,
+   "alt": 416,
    "elems": "01000000",
    "enName": "Mt. Takane",
    "kjName": "高根山",
@@ -10077,7 +10185,7 @@
    ],
    "lon": [
     137,
-    33.3
+    33.4
    ],
    "type": "C"
   },
@@ -10114,7 +10222,7 @@
    "type": "C"
   },
   "50416": {
-   "alt": 92,
+   "alt": 89,
    "elems": "01000000",
    "enName": "Toi",
    "kjName": "土肥",
@@ -10130,7 +10238,7 @@
    "type": "C"
   },
   "50426": {
-   "alt": 165,
+   "alt": 167,
    "elems": "01000000",
    "enName": "Yugashima",
    "kjName": "湯ケ島",
@@ -10146,7 +10254,7 @@
    "type": "C"
   },
   "50427": {
-   "alt": 1066,
+   "alt": 1047,
    "elems": "01000000",
    "enName": "Mt. Amagi",
    "kjName": "天城山",
@@ -10178,7 +10286,7 @@
    "type": "B"
   },
   "50466": {
-   "alt": 32,
+   "alt": 26,
    "elems": "01000000",
    "enName": "Kakegawa",
    "kjName": "掛川",
@@ -10194,7 +10302,7 @@
    "type": "C"
   },
   "50476": {
-   "alt": 191,
+   "alt": 189,
    "elems": "11112010",
    "enName": "Kikugawa-Makinohara",
    "kjName": "菊川牧之原",
@@ -10226,7 +10334,7 @@
    "type": "C"
   },
   "50491": {
-   "alt": 4,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Matsuzaki",
    "kjName": "松崎",
@@ -10242,7 +10350,7 @@
    "type": "C"
   },
   "50506": {
-   "alt": 130,
+   "alt": 137,
    "elems": "11112010",
    "enName": "Inatori",
    "kjName": "稲取",
@@ -10258,7 +10366,7 @@
    "type": "C"
   },
   "50536": {
-   "alt": 1,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Iwata",
    "kjName": "磐田",
@@ -10322,7 +10430,7 @@
    "type": "C"
   },
   "51031": {
-   "alt": 5,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Aisai",
    "kjName": "愛西",
@@ -10338,7 +10446,7 @@
    "type": "C"
   },
   "51056": {
-   "alt": 290,
+   "alt": 281,
    "elems": "01000000",
    "enName": "Obara",
    "kjName": "小原",
@@ -10354,7 +10462,7 @@
    "type": "C"
   },
   "51071": {
-   "alt": 505,
+   "alt": 507,
    "elems": "11112010",
    "enName": "Inabu",
    "kjName": "稲武",
@@ -10370,7 +10478,7 @@
    "type": "C"
   },
   "51077": {
-   "alt": 1216,
+   "alt": 1217,
    "elems": "01000000",
    "enName": "Mt. Chyausu",
    "kjName": "茶臼山",
@@ -10386,7 +10494,7 @@
    "type": "C"
   },
   "51096": {
-   "alt": 2,
+   "alt": -1,
    "elems": "01000000",
    "enName": "Kanie",
    "kjName": "蟹江",
@@ -10418,7 +10526,7 @@
    "type": "A"
   },
   "51116": {
-   "alt": 75,
+   "alt": 73,
    "elems": "11112010",
    "enName": "Toyota",
    "kjName": "豊田",
@@ -10434,7 +10542,7 @@
    "type": "C"
   },
   "51192": {
-   "alt": 613,
+   "alt": 615,
    "elems": "01000000",
    "enName": "Azo",
    "kjName": "阿蔵",
@@ -10450,7 +10558,7 @@
    "type": "C"
   },
   "51216": {
-   "alt": 32,
+   "alt": 33,
    "elems": "11112010",
    "enName": "Obu",
    "kjName": "大府",
@@ -10466,7 +10574,7 @@
    "type": "C"
   },
   "51226": {
-   "alt": 47,
+   "alt": 48,
    "elems": "11112010",
    "enName": "Okazaki",
    "kjName": "岡崎",
@@ -10482,7 +10590,7 @@
    "type": "C"
   },
   "51241": {
-   "alt": 532,
+   "alt": 533,
    "elems": "01000000",
    "enName": "Tsukude",
    "kjName": "作手",
@@ -10530,7 +10638,7 @@
    "type": "C"
   },
   "51271": {
-   "alt": 12,
+   "alt": 2,
    "elems": "01000000",
    "enName": "Isshiki",
    "kjName": "一色",
@@ -10546,7 +10654,7 @@
    "type": "C"
   },
   "51281": {
-   "alt": 55,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Gamagori",
    "kjName": "蒲郡",
@@ -10562,7 +10670,7 @@
    "type": "C"
   },
   "51311": {
-   "alt": 16,
+   "alt": 18,
    "elems": "11112010",
    "enName": "Minamichita",
    "kjName": "南知多",
@@ -10578,7 +10686,7 @@
    "type": "C"
   },
   "51331": {
-   "alt": 3,
+   "alt": 1,
    "elems": "11112010",
    "enName": "Toyohashi",
    "kjName": "豊橋",
@@ -10626,7 +10734,7 @@
    "type": "C"
   },
   "52041": {
-   "alt": 471,
+   "alt": 460,
    "elems": "11112110",
    "enName": "Kawai",
    "kjName": "河合",
@@ -10642,7 +10750,7 @@
    "type": "C"
   },
   "52051": {
-   "alt": 455,
+   "alt": 452,
    "elems": "11112110",
    "enName": "Kamioka",
    "kjName": "神岡",
@@ -10658,7 +10766,7 @@
    "type": "C"
   },
   "52081": {
-   "alt": 478,
+   "alt": 480,
    "elems": "11112110",
    "enName": "Shirakawa",
    "kjName": "白川",
@@ -10674,7 +10782,7 @@
    "type": "C"
   },
   "52111": {
-   "alt": 765,
+   "alt": 771,
    "elems": "11112010",
    "enName": "Tochio",
    "kjName": "栃尾",
@@ -10690,7 +10798,7 @@
    "type": "C"
   },
   "52131": {
-   "alt": 640,
+   "alt": 660,
    "elems": "01000000",
    "enName": "Miboro",
    "kjName": "御母衣",
@@ -10738,7 +10846,7 @@
    "type": "B"
   },
   "52152": {
-   "alt": 910,
+   "alt": 905,
    "elems": "01000000",
    "enName": "Nyukawa",
    "kjName": "丹生川",
@@ -10754,7 +10862,7 @@
    "type": "C"
   },
   "52173": {
-   "alt": 885,
+   "alt": 891,
    "elems": "01000000",
    "enName": "Hirugano",
    "kjName": "ひるがの",
@@ -10770,7 +10878,7 @@
    "type": "C"
   },
   "52181": {
-   "alt": 1015,
+   "alt": 1017,
    "elems": "11112010",
    "enName": "Mumaya",
    "kjName": "六厩",
@@ -10786,7 +10894,7 @@
    "type": "C"
   },
   "52192": {
-   "alt": 880,
+   "alt": 887,
    "elems": "01000000",
    "enName": "Mt. Funayama",
    "kjName": "船山",
@@ -10802,7 +10910,7 @@
    "type": "C"
   },
   "52196": {
-   "alt": 930,
+   "alt": 929,
    "elems": "11112010",
    "enName": "Miyanomae",
    "kjName": "宮之前",
@@ -10818,7 +10926,7 @@
    "type": "C"
   },
   "52221": {
-   "alt": 430,
+   "alt": 435,
    "elems": "11112110",
    "enName": "Nagataki",
    "kjName": "長滝",
@@ -10834,7 +10942,7 @@
    "type": "C"
   },
   "52286": {
-   "alt": 425,
+   "alt": 430,
    "elems": "11112010",
    "enName": "Hagiwara",
    "kjName": "萩原",
@@ -10850,7 +10958,7 @@
    "type": "C"
   },
   "52321": {
-   "alt": 351,
+   "alt": 350,
    "elems": "01000000",
    "enName": "Itadori, Seki City",
    "kjName": "関市板取",
@@ -10882,14 +10990,14 @@
    "type": "C"
   },
   "52346": {
-   "alt": 450,
+   "alt": 444,
    "elems": "11112010",
    "enName": "Miyaji",
    "kjName": "宮地",
    "knName": "ミヤジ",
    "lat": [
     35,
-    45.8
+    45.9
    ],
    "lon": [
     137,
@@ -10898,7 +11006,7 @@
    "type": "C"
   },
   "52381": {
-   "alt": 190,
+   "alt": 184,
    "elems": "11112110",
    "enName": "Tarumi",
    "kjName": "樽見",
@@ -10914,14 +11022,14 @@
    "type": "C"
   },
   "52406": {
-   "alt": 233,
+   "alt": 229,
    "elems": "11112010",
    "enName": "Kanayama",
    "kjName": "金山",
    "knName": "カナヤマ",
    "lat": [
     35,
-    39.7
+    39.8
    ],
    "lon": [
     137,
@@ -10930,7 +11038,7 @@
    "type": "C"
   },
   "52421": {
-   "alt": 461,
+   "alt": 454,
    "elems": "01000000",
    "enName": "Tsukechi",
    "kjName": "付知",
@@ -10946,7 +11054,7 @@
    "type": "C"
   },
   "52461": {
-   "alt": 68,
+   "alt": 69,
    "elems": "11112010",
    "enName": "Mino",
    "kjName": "美濃",
@@ -10962,7 +11070,7 @@
    "type": "C"
   },
   "52476": {
-   "alt": 650,
+   "alt": 665,
    "elems": "01000000",
    "enName": "Garan",
    "kjName": "伽藍",
@@ -10978,7 +11086,7 @@
    "type": "C"
   },
   "52482": {
-   "alt": 517,
+   "alt": 512,
    "elems": "11112010",
    "enName": "Kurokawa",
    "kjName": "黒川",
@@ -10994,7 +11102,7 @@
    "type": "C"
   },
   "52511": {
-   "alt": 45,
+   "alt": 41,
    "elems": "11112010",
    "enName": "Ibigawa",
    "kjName": "揖斐川",
@@ -11010,7 +11118,7 @@
    "type": "C"
   },
   "52536": {
-   "alt": 74,
+   "alt": 75,
    "elems": "11112010",
    "enName": "Minokamo",
    "kjName": "美濃加茂",
@@ -11026,7 +11134,7 @@
    "type": "C"
   },
   "52556": {
-   "alt": 315,
+   "alt": 319,
    "elems": "11112010",
    "enName": "Ena",
    "kjName": "恵那",
@@ -11042,7 +11150,7 @@
    "type": "C"
   },
   "52557": {
-   "alt": 378,
+   "alt": 381,
    "elems": "11112010",
    "enName": "Nakatsugawa",
    "kjName": "中津川",
@@ -11074,7 +11182,7 @@
    "type": "C"
   },
   "52581": {
-   "alt": 6,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Ogaki",
    "kjName": "大垣",
@@ -11106,7 +11214,7 @@
    "type": "A"
   },
   "52606": {
-   "alt": 120,
+   "alt": 105,
    "elems": "11112010",
    "enName": "Tajimi",
    "kjName": "多治見",
@@ -11138,7 +11246,7 @@
    "type": "C"
   },
   "53016": {
-   "alt": 125,
+   "alt": 124,
    "elems": "01000000",
    "enName": "Hokusei",
    "kjName": "北勢",
@@ -11154,7 +11262,7 @@
    "type": "C"
   },
   "53041": {
-   "alt": 3,
+   "alt": 1,
    "elems": "11112010",
    "enName": "Kuwana",
    "kjName": "桑名",
@@ -11186,7 +11294,7 @@
    "type": "B"
   },
   "53091": {
-   "alt": 70,
+   "alt": 78,
    "elems": "11112010",
    "enName": "Kameyama",
    "kjName": "亀山",
@@ -11266,7 +11374,7 @@
    "type": "C"
   },
   "53151": {
-   "alt": 60,
+   "alt": 64,
    "elems": "01000000",
    "enName": "Hakusan",
    "kjName": "白山",
@@ -11282,7 +11390,7 @@
    "type": "C"
   },
   "53196": {
-   "alt": 10,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Obata",
    "kjName": "小俣",
@@ -11298,7 +11406,7 @@
    "type": "C"
   },
   "53231": {
-   "alt": 120,
+   "alt": 117,
    "elems": "11112010",
    "enName": "Kayumi",
    "kjName": "粥見",
@@ -11330,7 +11438,7 @@
    "type": "C"
   },
   "53287": {
-   "alt": 560,
+   "alt": 564,
    "elems": "01000000",
    "enName": "Fujisaka Pass",
    "kjName": "藤坂峠",
@@ -11346,7 +11454,7 @@
    "type": "C"
   },
   "53296": {
-   "alt": 6,
+   "alt": 10,
    "elems": "11112010",
    "enName": "Minami-Ise",
    "kjName": "南伊勢",
@@ -11378,7 +11486,7 @@
    "type": "C"
   },
   "53321": {
-   "alt": 205,
+   "alt": 206,
    "elems": "01000000",
    "enName": "Miyagawa",
    "kjName": "宮川",
@@ -11426,7 +11534,7 @@
    "type": "B"
   },
   "53401": {
-   "alt": 23,
+   "alt": 24,
    "elems": "11112010",
    "enName": "Kumano-Atashika",
    "kjName": "熊野新鹿",
@@ -11442,7 +11550,7 @@
    "type": "C"
   },
   "53416": {
-   "alt": 130,
+   "alt": 129,
    "elems": "01000000",
    "enName": "Mihama",
    "kjName": "御浜",
@@ -11458,7 +11566,7 @@
    "type": "C"
   },
   "54012": {
-   "alt": 4,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Awashima Island",
    "kjName": "粟島",
@@ -11474,7 +11582,7 @@
    "type": "C"
   },
   "54041": {
-   "alt": 58,
+   "alt": 57,
    "elems": "11112010",
    "enName": "Hajikizaki",
    "kjName": "弾崎",
@@ -11490,7 +11598,7 @@
    "type": "C"
   },
   "54056": {
-   "alt": 85,
+   "alt": 86,
    "elems": "01000000",
    "enName": "Takane",
    "kjName": "高根",
@@ -11522,7 +11630,7 @@
    "type": "C"
   },
   "54097": {
-   "alt": 45,
+   "alt": 46,
    "elems": "01000000",
    "enName": "Miomote",
    "kjName": "三面",
@@ -11554,7 +11662,7 @@
    "type": "B"
   },
   "54166": {
-   "alt": 2,
+   "alt": 1,
    "elems": "11112010",
    "enName": "Ryotsu",
    "kjName": "両津",
@@ -11666,7 +11774,7 @@
    "type": "C"
   },
   "54301": {
-   "alt": 9,
+   "alt": 8,
    "elems": "01000000",
    "enName": "Hyoko",
    "kjName": "瓢湖",
@@ -11682,7 +11790,7 @@
    "type": "C"
   },
   "54311": {
-   "alt": 135,
+   "alt": 137,
    "elems": "01000000",
    "enName": "Akadani",
    "kjName": "赤谷",
@@ -11693,12 +11801,12 @@
    ],
    "lon": [
     139,
-    24.9
+    25.0
    ],
    "type": "C"
   },
   "54341": {
-   "alt": 2,
+   "alt": 0,
    "elems": "11112010",
    "enName": "Maki",
    "kjName": "巻",
@@ -11714,7 +11822,7 @@
    "type": "C"
   },
   "54387": {
-   "alt": 44,
+   "alt": 43,
    "elems": "11112010",
    "enName": "Teradomari",
    "kjName": "寺泊",
@@ -11746,7 +11854,7 @@
    "type": "C"
   },
   "54406": {
-   "alt": 25,
+   "alt": 30,
    "elems": "01000000",
    "enName": "Muramatsu",
    "kjName": "村松",
@@ -11762,7 +11870,7 @@
    "type": "C"
   },
   "54421": {
-   "alt": 100,
+   "alt": 105,
    "elems": "11112110",
    "enName": "Tsugawa",
    "kjName": "津川",
@@ -11778,7 +11886,7 @@
    "type": "C"
   },
   "54462": {
-   "alt": 125,
+   "alt": 135,
    "elems": "01000000",
    "enName": "Miyayorikami",
    "kjName": "宮寄上",
@@ -11794,7 +11902,7 @@
    "type": "C"
   },
   "54472": {
-   "alt": 200,
+   "alt": 204,
    "elems": "01000000",
    "enName": "Muroya",
    "kjName": "室谷",
@@ -11810,7 +11918,7 @@
    "type": "C"
   },
   "54501": {
-   "alt": 23,
+   "alt": 22,
    "elems": "11112110",
    "enName": "Nagaoka",
    "kjName": "長岡",
@@ -11826,7 +11934,7 @@
    "type": "C"
   },
   "54506": {
-   "alt": 61,
+   "alt": 60,
    "elems": "01000000",
    "enName": "Tochio",
    "kjName": "栃尾",
@@ -11842,7 +11950,7 @@
    "type": "C"
   },
   "54541": {
-   "alt": 7,
+   "alt": 2,
    "elems": "11112110",
    "enName": "Kashiwazaki",
    "kjName": "柏崎",
@@ -11874,7 +11982,7 @@
    "type": "C"
   },
   "54586": {
-   "alt": 13,
+   "alt": 12,
    "elems": "11112010",
    "enName": "Ogata",
    "kjName": "大潟",
@@ -11890,7 +11998,7 @@
    "type": "C"
   },
   "54606": {
-   "alt": 83,
+   "alt": 77,
    "elems": "01000000",
    "enName": "Oguni",
    "kjName": "小国",
@@ -11922,7 +12030,7 @@
    "type": "C"
   },
   "54621": {
-   "alt": 240,
+   "alt": 227,
    "elems": "01000000",
    "enName": "Oyu",
    "kjName": "大湯",
@@ -11954,7 +12062,7 @@
    "type": "B"
   },
   "54661": {
-   "alt": 126,
+   "alt": 127,
    "elems": "11112110",
    "enName": "Yasuzuka",
    "kjName": "安塚",
@@ -11970,7 +12078,7 @@
    "type": "C"
   },
   "54666": {
-   "alt": 206,
+   "alt": 225,
    "elems": "01000000",
    "enName": "Kawadani",
    "kjName": "川谷",
@@ -12002,7 +12110,7 @@
    "type": "C"
   },
   "54676": {
-   "alt": 170,
+   "alt": 185,
    "elems": "11112110",
    "enName": "Tokamachi",
    "kjName": "十日町",
@@ -12034,7 +12142,7 @@
    "type": "C"
   },
   "54721": {
-   "alt": 55,
+   "alt": 59,
    "elems": "11112110",
    "enName": "Nou",
    "kjName": "能生",
@@ -12050,7 +12158,7 @@
    "type": "C"
   },
   "54737": {
-   "alt": 255,
+   "alt": 251,
    "elems": "01000000",
    "enName": "Dogata",
    "kjName": "筒方",
@@ -12066,7 +12174,7 @@
    "type": "C"
   },
   "54761": {
-   "alt": 195,
+   "alt": 186,
    "elems": "01000000",
    "enName": "Shiozawa",
    "kjName": "塩沢",
@@ -12082,7 +12190,7 @@
    "type": "C"
   },
   "54816": {
-   "alt": 350,
+   "alt": 349,
    "elems": "11112110",
    "enName": "Sekiyama",
    "kjName": "関山",
@@ -12098,7 +12206,7 @@
    "type": "C"
   },
   "54836": {
-   "alt": 452,
+   "alt": 453,
    "elems": "11112110",
    "enName": "Tsunan",
    "kjName": "津南",
@@ -12114,7 +12222,7 @@
    "type": "C"
   },
   "54841": {
-   "alt": 340,
+   "alt": 332,
    "elems": "11112110",
    "enName": "Yuzawa",
    "kjName": "湯沢",
@@ -12146,7 +12254,7 @@
    "type": "C"
   },
   "54892": {
-   "alt": 633,
+   "alt": 637,
    "elems": "01000000",
    "enName": "Tarumoto",
    "kjName": "樽本",
@@ -12162,7 +12270,7 @@
    "type": "C"
   },
   "55022": {
-   "alt": 43,
+   "alt": 42,
    "elems": "11112110",
    "enName": "Asahi",
    "kjName": "朝日",
@@ -12194,7 +12302,7 @@
    "type": "C"
   },
   "55056": {
-   "alt": 48,
+   "alt": 51,
    "elems": "11112110",
    "enName": "Uozu",
    "kjName": "魚津",
@@ -12210,7 +12318,7 @@
    "type": "C"
   },
   "55063": {
-   "alt": 160,
+   "alt": 161,
    "elems": "01000000",
    "enName": "Unazuki",
    "kjName": "宇奈月",
@@ -12290,7 +12398,7 @@
    "type": "C"
   },
   "55156": {
-   "alt": 128,
+   "alt": 127,
    "elems": "01000000",
    "enName": "Oyama",
    "kjName": "大山",
@@ -12306,7 +12414,7 @@
    "type": "C"
   },
   "55166": {
-   "alt": 296,
+   "alt": 298,
    "elems": "11112010",
    "enName": "Kamiichi",
    "kjName": "上市",
@@ -12322,7 +12430,7 @@
    "type": "C"
   },
   "55191": {
-   "alt": 91,
+   "alt": 93,
    "elems": "11112010",
    "enName": "Nanto-Takamiya",
    "kjName": "南砺高宮",
@@ -12338,7 +12446,7 @@
    "type": "C"
   },
   "55206": {
-   "alt": 124,
+   "alt": 120,
    "elems": "11112010",
    "enName": "Yatsuo",
    "kjName": "八尾",
@@ -12354,7 +12462,7 @@
    "type": "C"
   },
   "55217": {
-   "alt": 379,
+   "alt": 382,
    "elems": "01000000",
    "enName": "Tateyama-Ashikura",
    "kjName": "立山芦峅",
@@ -12386,7 +12494,7 @@
    "type": "C"
   },
   "55267": {
-   "alt": 215,
+   "alt": 214,
    "elems": "01000100",
    "enName": "Inotani",
    "kjName": "猪谷",
@@ -12434,7 +12542,7 @@
    "type": "B"
   },
   "56081": {
-   "alt": 11,
+   "alt": 14,
    "elems": "01000000",
    "enName": "Monzen",
    "kjName": "門前",
@@ -12482,7 +12590,7 @@
    "type": "C"
   },
   "56146": {
-   "alt": 58,
+   "alt": 49,
    "elems": "11112110",
    "enName": "Nanao",
    "kjName": "七尾",
@@ -12514,7 +12622,7 @@
    "type": "C"
   },
   "56186": {
-   "alt": 42,
+   "alt": 44,
    "elems": "11112010",
    "enName": "Kahoku",
    "kjName": "かほく",
@@ -12530,7 +12638,7 @@
    "type": "C"
   },
   "56192": {
-   "alt": 90,
+   "alt": 86,
    "elems": "01000000",
    "enName": "Hodatsu-Shimizu",
    "kjName": "宝達志水",
@@ -12562,7 +12670,7 @@
    "type": "A"
   },
   "56232": {
-   "alt": 420,
+   "alt": 417,
    "elems": "01000000",
    "enName": "Mt. Io",
    "kjName": "医王山",
@@ -12626,7 +12734,7 @@
    "type": "C"
   },
   "56346": {
-   "alt": 470,
+   "alt": 476,
    "elems": "01000000",
    "enName": "Hakusan-Shiramine",
    "kjName": "白山白峰",
@@ -12658,7 +12766,7 @@
    "type": "C"
   },
   "57001": {
-   "alt": 34,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Mikuni",
    "kjName": "三国",
@@ -12690,7 +12798,7 @@
    "type": "C"
   },
   "57051": {
-   "alt": 30,
+   "alt": 39,
    "elems": "11112010",
    "enName": "Koshino",
    "kjName": "越廼",
@@ -12722,7 +12830,7 @@
    "type": "A"
   },
   "57071": {
-   "alt": 70,
+   "alt": 77,
    "elems": "01000000",
    "enName": "Miyama",
    "kjName": "美山",
@@ -12738,7 +12846,7 @@
    "type": "C"
   },
   "57082": {
-   "alt": 196,
+   "alt": 197,
    "elems": "11112010",
    "enName": "Katsuyama",
    "kjName": "勝山",
@@ -12786,7 +12894,7 @@
    "type": "C"
   },
   "57176": {
-   "alt": 436,
+   "alt": 437,
    "elems": "01000100",
    "enName": "Kuzuryu",
    "kjName": "九頭竜",
@@ -12802,7 +12910,7 @@
    "type": "C"
   },
   "57206": {
-   "alt": 128,
+   "alt": 132,
    "elems": "11112110",
    "enName": "Imajo",
    "kjName": "今庄",
@@ -12834,7 +12942,7 @@
    "type": "B"
   },
   "57286": {
-   "alt": 10,
+   "alt": 13,
    "elems": "11112010",
    "enName": "Mihama",
    "kjName": "美浜",
@@ -12850,7 +12958,7 @@
    "type": "C"
   },
   "57311": {
-   "alt": 3,
+   "alt": 2,
    "elems": "01000000",
    "enName": "Oi",
    "kjName": "大飯",
@@ -12866,7 +12974,7 @@
    "type": "C"
   },
   "57317": {
-   "alt": 10,
+   "alt": 12,
    "elems": "11112110",
    "enName": "Obama",
    "kjName": "小浜",
@@ -12882,7 +12990,7 @@
    "type": "C"
   },
   "60026": {
-   "alt": 220,
+   "alt": 202,
    "elems": "01000100",
    "enName": "Yanagase",
    "kjName": "柳ケ瀬",
@@ -12898,7 +13006,7 @@
    "type": "C"
   },
   "60051": {
-   "alt": 88,
+   "alt": 97,
    "elems": "11112110",
    "enName": "Imazu",
    "kjName": "今津",
@@ -12914,7 +13022,7 @@
    "type": "C"
   },
   "60061": {
-   "alt": 95,
+   "alt": 96,
    "elems": "11112010",
    "enName": "Nagahama",
    "kjName": "長浜",
@@ -12930,7 +13038,7 @@
    "type": "C"
   },
   "60081": {
-   "alt": 380,
+   "alt": 371,
    "elems": "01000000",
    "enName": "Kutsuki-Hera",
    "kjName": "朽木平良",
@@ -12962,7 +13070,7 @@
    "type": "C"
   },
   "60116": {
-   "alt": 90,
+   "alt": 89,
    "elems": "11112010",
    "enName": "Minami-Komatsu",
    "kjName": "南小松",
@@ -13042,7 +13150,7 @@
    "type": "C"
   },
   "60226": {
-   "alt": 265,
+   "alt": 266,
    "elems": "11112010",
    "enName": "Shigaraki",
    "kjName": "信楽",
@@ -13058,7 +13166,7 @@
    "type": "C"
   },
   "60236": {
-   "alt": 248,
+   "alt": 249,
    "elems": "11112010",
    "enName": "Tsuchiyama",
    "kjName": "土山",
@@ -13090,23 +13198,23 @@
    "type": "C"
   },
   "61031": {
-   "alt": 23,
+   "alt": 26,
    "elems": "01000100",
    "enName": "Mineyama",
    "kjName": "峰山",
    "knName": "ミネヤマ",
    "lat": [
     35,
-    37.1
+    37.2
    ],
    "lon": [
     135,
-    4.3
+    4.4
    ],
    "type": "C"
   },
   "61076": {
-   "alt": 2,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Miyazu",
    "kjName": "宮津",
@@ -13154,7 +13262,7 @@
    "type": "B"
   },
   "61151": {
-   "alt": 175,
+   "alt": 170,
    "elems": "01000000",
    "enName": "Mutsuyori",
    "kjName": "睦寄",
@@ -13165,12 +13273,12 @@
    ],
    "lon": [
     135,
-    27.2
+    27.1
    ],
    "type": "C"
   },
   "61187": {
-   "alt": 17,
+   "alt": 16,
    "elems": "11112010",
    "enName": "Fukuchiyama",
    "kjName": "福知山",
@@ -13186,7 +13294,7 @@
    "type": "C"
   },
   "61192": {
-   "alt": 105,
+   "alt": 108,
    "elems": "01000000",
    "enName": "Miwa",
    "kjName": "三和",
@@ -13218,7 +13326,7 @@
    "type": "C"
   },
   "61201": {
-   "alt": 95,
+   "alt": 101,
    "elems": "01000000",
    "enName": "Honjo",
    "kjName": "本庄",
@@ -13234,7 +13342,7 @@
    "type": "C"
   },
   "61206": {
-   "alt": 200,
+   "alt": 190,
    "elems": "11112110",
    "enName": "Miyama",
    "kjName": "美山",
@@ -13245,12 +13353,12 @@
    ],
    "lon": [
     135,
-    33.0
+    33.1
    ],
    "type": "C"
   },
   "61241": {
-   "alt": 150,
+   "alt": 152,
    "elems": "01000000",
    "enName": "Shuchi",
    "kjName": "須知",
@@ -13282,7 +13390,7 @@
    "type": "C"
   },
   "61251": {
-   "alt": 260,
+   "alt": 259,
    "elems": "01000000",
    "enName": "Keihoku",
    "kjName": "京北",
@@ -13314,7 +13422,7 @@
    "type": "A"
   },
   "61306": {
-   "alt": 71,
+   "alt": 69,
    "elems": "01000000",
    "enName": "Nagaokakyo",
    "kjName": "長岡京",
@@ -13346,7 +13454,7 @@
    "type": "C"
   },
   "62016": {
-   "alt": 235,
+   "alt": 237,
    "elems": "11112010",
    "enName": "Nose",
    "kjName": "能勢",
@@ -13362,7 +13470,7 @@
    "type": "C"
   },
   "62037": {
-   "alt": 78,
+   "alt": 87,
    "elems": "01000000",
    "enName": "Ibaraki",
    "kjName": "茨木",
@@ -13426,7 +13534,7 @@
    "type": "A"
   },
   "62081": {
-   "alt": 626,
+   "alt": 625,
    "elems": "11112010",
    "enName": "Mt. Ikoma",
    "kjName": "生駒山",
@@ -13490,7 +13598,7 @@
    "type": "C"
   },
   "62111": {
-   "alt": 160,
+   "alt": 173,
    "elems": "01000000",
    "enName": "Kawachi-Nagano",
    "kjName": "河内長野",
@@ -13522,7 +13630,7 @@
    "type": "C"
   },
   "63016": {
-   "alt": 5,
+   "alt": 7,
    "elems": "11112110",
    "enName": "Kasumi",
    "kjName": "香住",
@@ -13570,7 +13678,7 @@
    "type": "B"
   },
   "63071": {
-   "alt": 540,
+   "alt": 543,
    "elems": "11112110",
    "enName": "Uwano Highlands",
    "kjName": "兎和野高原",
@@ -13586,7 +13694,7 @@
    "type": "C"
   },
   "63111": {
-   "alt": 150,
+   "alt": 149,
    "elems": "01000000",
    "enName": "Oya",
    "kjName": "大屋",
@@ -13602,7 +13710,7 @@
    "type": "C"
   },
   "63116": {
-   "alt": 183,
+   "alt": 185,
    "elems": "01000000",
    "enName": "Yoka",
    "kjName": "八鹿",
@@ -13618,7 +13726,7 @@
    "type": "C"
   },
   "63121": {
-   "alt": 80,
+   "alt": 82,
    "elems": "11112110",
    "enName": "Wadayama",
    "kjName": "和田山",
@@ -13634,7 +13742,7 @@
    "type": "C"
   },
   "63201": {
-   "alt": 320,
+   "alt": 308,
    "elems": "11112010",
    "enName": "Ikuno",
    "kjName": "生野",
@@ -13666,7 +13774,7 @@
    "type": "C"
   },
   "63241": {
-   "alt": 120,
+   "alt": 111,
    "elems": "01000000",
    "enName": "Sayo",
    "kjName": "佐用",
@@ -13682,7 +13790,7 @@
    "type": "C"
   },
   "63251": {
-   "alt": 195,
+   "alt": 185,
    "elems": "11112010",
    "enName": "Ichinomiya",
    "kjName": "一宮",
@@ -13698,7 +13806,7 @@
    "type": "C"
   },
   "63321": {
-   "alt": 72,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Fukusaki",
    "kjName": "福崎",
@@ -13730,7 +13838,7 @@
    "type": "C"
   },
   "63346": {
-   "alt": 330,
+   "alt": 328,
    "elems": "01000000",
    "enName": "Shitsukawa",
    "kjName": "後川",
@@ -13746,7 +13854,7 @@
    "type": "C"
   },
   "63366": {
-   "alt": 20,
+   "alt": 24,
    "elems": "11112010",
    "enName": "Kamigori",
    "kjName": "上郡",
@@ -13778,7 +13886,7 @@
    "type": "B"
   },
   "63411": {
-   "alt": 150,
+   "alt": 151,
    "elems": "11112010",
    "enName": "Sanda",
    "kjName": "三田",
@@ -13794,7 +13902,7 @@
    "type": "C"
   },
   "63461": {
-   "alt": 145,
+   "alt": 139,
    "elems": "11112010",
    "enName": "Miki",
    "kjName": "三木",
@@ -13810,7 +13918,7 @@
    "type": "C"
   },
   "63477": {
-   "alt": 38,
+   "alt": 44,
    "elems": "01000000",
    "enName": "Nishinomiya",
    "kjName": "西宮",
@@ -13826,7 +13934,7 @@
    "type": "C"
   },
   "63491": {
-   "alt": 88,
+   "alt": 87,
    "elems": "11112010",
    "enName": "Ieshima",
    "kjName": "家島",
@@ -13890,7 +13998,7 @@
    "type": "A"
   },
   "63551": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Gunge",
    "kjName": "郡家",
@@ -13922,7 +14030,7 @@
    "type": "B"
   },
   "63588": {
-   "alt": 5,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Nandan",
    "kjName": "南淡",
@@ -13954,7 +14062,7 @@
    "type": "A"
   },
   "64041": {
-   "alt": 468,
+   "alt": 470,
    "elems": "11112010",
    "enName": "Hari",
    "kjName": "針",
@@ -13970,7 +14078,7 @@
    "type": "C"
   },
   "64056": {
-   "alt": 50,
+   "alt": 48,
    "elems": "01000000",
    "enName": "Tawaramoto",
    "kjName": "田原本",
@@ -13986,7 +14094,7 @@
    "type": "C"
   },
   "64076": {
-   "alt": 610,
+   "alt": 616,
    "elems": "01000000",
    "enName": "Soni",
    "kjName": "曽爾",
@@ -14002,7 +14110,7 @@
    "type": "C"
   },
   "64091": {
-   "alt": 141,
+   "alt": 144,
    "elems": "01000000",
    "enName": "Katsuragi",
    "kjName": "葛城",
@@ -14018,7 +14126,7 @@
    "type": "C"
   },
   "64101": {
-   "alt": 349,
+   "alt": 348,
    "elems": "11112010",
    "enName": "Ouda",
    "kjName": "大宇陀",
@@ -14034,7 +14142,7 @@
    "type": "C"
   },
   "64127": {
-   "alt": 190,
+   "alt": 197,
    "elems": "11112010",
    "enName": "Gojo",
    "kjName": "五條",
@@ -14050,7 +14158,7 @@
    "type": "C"
   },
   "64136": {
-   "alt": 188,
+   "alt": 194,
    "elems": "01000000",
    "enName": "Yoshino",
    "kjName": "吉野",
@@ -14066,7 +14174,7 @@
    "type": "C"
   },
   "64161": {
-   "alt": 840,
+   "alt": 841,
    "elems": "01000000",
    "enName": "Tenkawa",
    "kjName": "天川",
@@ -14082,7 +14190,7 @@
    "type": "C"
   },
   "64206": {
-   "alt": 334,
+   "alt": 333,
    "elems": "11112010",
    "enName": "Kamikitayama",
    "kjName": "上北山",
@@ -14098,7 +14206,7 @@
    "type": "C"
   },
   "64227": {
-   "alt": 301,
+   "alt": 302,
    "elems": "11112010",
    "enName": "Kazeya",
    "kjName": "風屋",
@@ -14114,7 +14222,7 @@
    "type": "C"
   },
   "64236": {
-   "alt": 249,
+   "alt": 252,
    "elems": "01000000",
    "enName": "Shimokitayama",
    "kjName": "下北山",
@@ -14146,7 +14254,7 @@
    "type": "C"
   },
   "65021": {
-   "alt": 840,
+   "alt": 843,
    "elems": "01000000",
    "enName": "Mt. Katsuragi",
    "kjName": "葛城山",
@@ -14169,7 +14277,7 @@
    "knName": "カツラギ",
    "lat": [
     34,
-    18.6
+    18.7
    ],
    "lon": [
     135,
@@ -14226,7 +14334,7 @@
    "type": "C"
   },
   "65106": {
-   "alt": 8,
+   "alt": 7,
    "elems": "01000000",
    "enName": "Yuasa",
    "kjName": "湯浅",
@@ -14242,7 +14350,7 @@
    "type": "C"
   },
   "65121": {
-   "alt": 240,
+   "alt": 234,
    "elems": "11112010",
    "enName": "Shimizu",
    "kjName": "清水",
@@ -14258,7 +14366,7 @@
    "type": "C"
   },
   "65127": {
-   "alt": 1130,
+   "alt": 1129,
    "elems": "01000000",
    "enName": "Mt. Goma-Danzan",
    "kjName": "護摩壇山",
@@ -14274,7 +14382,7 @@
    "type": "C"
   },
   "65162": {
-   "alt": 410,
+   "alt": 408,
    "elems": "11112010",
    "enName": "Ryujin",
    "kjName": "龍神",
@@ -14290,7 +14398,7 @@
    "type": "C"
   },
   "65201": {
-   "alt": 84,
+   "alt": 86,
    "elems": "11112010",
    "enName": "Kawabe",
    "kjName": "川辺",
@@ -14306,7 +14414,7 @@
    "type": "C"
   },
   "65226": {
-   "alt": 60,
+   "alt": 59,
    "elems": "01000000",
    "enName": "Hongu",
    "kjName": "本宮",
@@ -14322,7 +14430,7 @@
    "type": "C"
   },
   "65256": {
-   "alt": 160,
+   "alt": 165,
    "elems": "11112010",
    "enName": "Kurisugawa",
    "kjName": "栗栖川",
@@ -14370,23 +14478,23 @@
    "type": "C"
   },
   "65306": {
-   "alt": 150,
+   "alt": 158,
    "elems": "11112010",
    "enName": "Nishikawa",
    "kjName": "西川",
    "knName": "ニシカワ",
    "lat": [
     33,
-    38.3
+    38.2
    ],
    "lon": [
     135,
-    42.6
+    42.5
    ],
    "type": "C"
   },
   "65311": {
-   "alt": 275,
+   "alt": 276,
    "elems": "01000000",
    "enName": "Irokawa",
    "kjName": "色川",
@@ -14402,7 +14510,7 @@
    "type": "C"
   },
   "65321": {
-   "alt": 17,
+   "alt": 15,
    "elems": "01000000",
    "enName": "Hikigawa",
    "kjName": "日置川",
@@ -14434,7 +14542,7 @@
    "type": "B"
   },
   "66046": {
-   "alt": 430,
+   "alt": 434,
    "elems": "11112110",
    "enName": "Kaminagata",
    "kjName": "上長田",
@@ -14450,7 +14558,7 @@
    "type": "C"
   },
   "66056": {
-   "alt": 734,
+   "alt": 731,
    "elems": "01000000",
    "enName": "Onbara",
    "kjName": "恩原",
@@ -14466,7 +14574,7 @@
    "type": "C"
   },
   "66091": {
-   "alt": 525,
+   "alt": 511,
    "elems": "11112110",
    "enName": "Chiya",
    "kjName": "千屋",
@@ -14482,7 +14590,7 @@
    "type": "C"
   },
   "66112": {
-   "alt": 480,
+   "alt": 478,
    "elems": "01000000",
    "enName": "Tomi",
    "kjName": "富",
@@ -14498,7 +14606,7 @@
    "type": "C"
   },
   "66127": {
-   "alt": 212,
+   "alt": 210,
    "elems": "11112010",
    "enName": "Nagi",
    "kjName": "奈義",
@@ -14514,7 +14622,7 @@
    "type": "C"
   },
   "66136": {
-   "alt": 207,
+   "alt": 210,
    "elems": "11112110",
    "enName": "Imaoka",
    "kjName": "今岡",
@@ -14562,7 +14670,7 @@
    "type": "B"
   },
   "66221": {
-   "alt": 393,
+   "alt": 397,
    "elems": "11112010",
    "enName": "Niimi",
    "kjName": "新見",
@@ -14578,7 +14686,7 @@
    "type": "C"
   },
   "66226": {
-   "alt": 180,
+   "alt": 171,
    "elems": "01000000",
    "enName": "Shimoazae",
    "kjName": "下呰部",
@@ -14610,7 +14718,7 @@
    "type": "C"
   },
   "66251": {
-   "alt": 56,
+   "alt": 55,
    "elems": "01000000",
    "enName": "Akaiwa",
    "kjName": "赤磐",
@@ -14626,7 +14734,7 @@
    "type": "C"
   },
   "66276": {
-   "alt": 529,
+   "alt": 519,
    "elems": "01000000",
    "enName": "Mt. Jinyama",
    "kjName": "陣山",
@@ -14642,7 +14750,7 @@
    "type": "C"
   },
   "66287": {
-   "alt": 340,
+   "alt": 359,
    "elems": "01000000",
    "enName": "Kibi-Chuo",
    "kjName": "吉備中央",
@@ -14658,7 +14766,7 @@
    "type": "C"
   },
   "66296": {
-   "alt": 63,
+   "alt": 59,
    "elems": "11112010",
    "enName": "Fukuwatari",
    "kjName": "福渡",
@@ -14674,7 +14782,7 @@
    "type": "C"
   },
   "66306": {
-   "alt": 35,
+   "alt": 38,
    "elems": "11112010",
    "enName": "Wake",
    "kjName": "和気",
@@ -14690,7 +14798,7 @@
    "type": "C"
   },
   "66336": {
-   "alt": 60,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Takahashi",
    "kjName": "高梁",
@@ -14722,7 +14830,7 @@
    "type": "C"
   },
   "66381": {
-   "alt": 390,
+   "alt": 404,
    "elems": "01000000",
    "enName": "Saya",
    "kjName": "佐屋",
@@ -14738,7 +14846,7 @@
    "type": "C"
   },
   "66391": {
-   "alt": 18,
+   "alt": 23,
    "elems": "01000000",
    "enName": "Yakage",
    "kjName": "矢掛",
@@ -14770,7 +14878,7 @@
    "type": "A"
   },
   "66421": {
-   "alt": 10,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Mushiage",
    "kjName": "虫明",
@@ -14786,7 +14894,7 @@
    "type": "C"
   },
   "66446": {
-   "alt": 3,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Kurashiki",
    "kjName": "倉敷",
@@ -14802,7 +14910,7 @@
    "type": "C"
   },
   "66481": {
-   "alt": 0,
+   "alt": -2,
    "elems": "11112010",
    "enName": "Kasaoka",
    "kjName": "笠岡",
@@ -14818,7 +14926,7 @@
    "type": "C"
   },
   "66501": {
-   "alt": 2,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Tamano",
    "kjName": "玉野",
@@ -14834,7 +14942,7 @@
    "type": "C"
   },
   "67016": {
-   "alt": 570,
+   "alt": 556,
    "elems": "11112110",
    "enName": "Takano",
    "kjName": "高野",
@@ -14850,7 +14958,7 @@
    "type": "C"
   },
   "67026": {
-   "alt": 729,
+   "alt": 717,
    "elems": "01000000",
    "enName": "Mt. Dogo",
    "kjName": "道後山",
@@ -14866,7 +14974,7 @@
    "type": "C"
   },
   "67052": {
-   "alt": 304,
+   "alt": 288,
    "elems": "01000000",
    "enName": "Kimita",
    "kjName": "君田",
@@ -14898,7 +15006,7 @@
    "type": "C"
   },
   "67116": {
-   "alt": 300,
+   "alt": 283,
    "elems": "11112010",
    "enName": "Shobara",
    "kjName": "庄原",
@@ -14914,7 +15022,7 @@
    "type": "C"
   },
   "67126": {
-   "alt": 310,
+   "alt": 307,
    "elems": "01000000",
    "enName": "Tojo",
    "kjName": "東城",
@@ -14930,7 +15038,7 @@
    "type": "C"
   },
   "67136": {
-   "alt": 774,
+   "alt": 773,
    "elems": "01000100",
    "enName": "Yawata",
    "kjName": "八幡",
@@ -14946,7 +15054,7 @@
    "type": "C"
   },
   "67151": {
-   "alt": 399,
+   "alt": 397,
    "elems": "11112110",
    "enName": "Oasa",
    "kjName": "大朝",
@@ -14962,7 +15070,7 @@
    "type": "C"
   },
   "67161": {
-   "alt": 318,
+   "alt": 298,
    "elems": "01000000",
    "enName": "Midori",
    "kjName": "美土里",
@@ -14978,7 +15086,7 @@
    "type": "C"
   },
   "67191": {
-   "alt": 510,
+   "alt": 507,
    "elems": "11112010",
    "enName": "Yuki",
    "kjName": "油木",
@@ -14994,7 +15102,7 @@
    "type": "C"
   },
   "67211": {
-   "alt": 525,
+   "alt": 524,
    "elems": "01000000",
    "enName": "Odomari",
    "kjName": "王泊",
@@ -15026,7 +15134,7 @@
    "type": "C"
   },
   "67217": {
-   "alt": 400,
+   "alt": 403,
    "elems": "01000000",
    "enName": "Tsushimi",
    "kjName": "都志見",
@@ -15042,7 +15150,7 @@
    "type": "C"
   },
   "67231": {
-   "alt": 185,
+   "alt": 190,
    "elems": "01000000",
    "enName": "Koda",
    "kjName": "甲田",
@@ -15106,7 +15214,7 @@
    "type": "C"
   },
   "67306": {
-   "alt": 363,
+   "alt": 361,
    "elems": "01000000",
    "enName": "Asuka",
    "kjName": "安宿",
@@ -15122,7 +15230,7 @@
    "type": "C"
   },
   "67316": {
-   "alt": 350,
+   "alt": 337,
    "elems": "11112010",
    "enName": "Sera",
    "kjName": "世羅",
@@ -15138,7 +15246,7 @@
    "type": "C"
   },
   "67326": {
-   "alt": 70,
+   "alt": 76,
    "elems": "11112010",
    "enName": "Fuchu",
    "kjName": "府中",
@@ -15154,7 +15262,7 @@
    "type": "C"
   },
   "67351": {
-   "alt": 206,
+   "alt": 190,
    "elems": "01000000",
    "enName": "Saeki-Yuki",
    "kjName": "佐伯湯来",
@@ -15170,7 +15278,7 @@
    "type": "C"
   },
   "67371": {
-   "alt": 215,
+   "alt": 214,
    "elems": "01000000",
    "enName": "Shiwa",
    "kjName": "志和",
@@ -15186,7 +15294,7 @@
    "type": "C"
   },
   "67376": {
-   "alt": 224,
+   "alt": 221,
    "elems": "11112010",
    "enName": "Higashi-Hiroshima",
    "kjName": "東広島",
@@ -15234,7 +15342,7 @@
    "type": "B"
   },
   "67421": {
-   "alt": 317,
+   "alt": 315,
    "elems": "11112010",
    "enName": "Hatsukaichi-Tsuta",
    "kjName": "廿日市津田",
@@ -15266,7 +15374,7 @@
    "type": "A"
   },
   "67461": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Takehara",
    "kjName": "竹原",
@@ -15305,7 +15413,7 @@
    "knName": "オオタケ",
    "lat": [
     34,
-    13.3
+    13.4
    ],
    "lon": [
     132,
@@ -15330,7 +15438,7 @@
    "type": "B"
   },
   "67566": {
-   "alt": 3,
+   "alt": 4,
    "elems": "01000000",
    "enName": "Kurahashi",
    "kjName": "倉橋",
@@ -15346,7 +15454,7 @@
    "type": "C"
   },
   "67576": {
-   "alt": 48,
+   "alt": 40,
    "elems": "11112010",
    "enName": "Kamagari, Kure City",
    "kjName": "呉市蒲刈",
@@ -15391,7 +15499,43 @@
     133,
     19.4
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     -2,
+     6
+    ],
+    "7": [
+     -3,
+     9
+    ],
+    "8": [
+     -3,
+     9
+    ],
+    "9": [
+     -5,
+     15
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     -20,
+     2
+    ],
+    "7": [
+     -2,
+     12
+    ],
+    "8": [
+     -14,
+     12
+    ],
+    "9": [
+     -20,
+     4
+    ]
+   }
   },
   "68056": {
    "alt": 3,
@@ -15458,7 +15602,7 @@
    "type": "A"
   },
   "68156": {
-   "alt": 20,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Izumo",
    "kjName": "出雲",
@@ -15506,7 +15650,7 @@
    "type": "C"
   },
   "68206": {
-   "alt": 100,
+   "alt": 106,
    "elems": "01000000",
    "enName": "Sada",
    "kjName": "佐田",
@@ -15522,7 +15666,7 @@
    "type": "C"
   },
   "68246": {
-   "alt": 30,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Oda",
    "kjName": "大田",
@@ -15538,7 +15682,7 @@
    "type": "C"
   },
   "68261": {
-   "alt": 215,
+   "alt": 217,
    "elems": "11112010",
    "enName": "Kakeya",
    "kjName": "掛合",
@@ -15554,7 +15698,7 @@
    "type": "C"
   },
   "68276": {
-   "alt": 369,
+   "alt": 370,
    "elems": "11112110",
    "enName": "Yokota",
    "kjName": "横田",
@@ -15570,7 +15714,7 @@
    "type": "C"
   },
   "68286": {
-   "alt": 8,
+   "alt": 7,
    "elems": "01000000",
    "enName": "Fukumitsu",
    "kjName": "福光",
@@ -15618,7 +15762,7 @@
    "type": "C"
   },
   "68351": {
-   "alt": 132,
+   "alt": 134,
    "elems": "11112010",
    "enName": "Kawamoto",
    "kjName": "川本",
@@ -15650,7 +15794,7 @@
    "type": "B"
   },
   "68401": {
-   "alt": 327,
+   "alt": 328,
    "elems": "11112110",
    "enName": "Mizuho",
    "kjName": "瑞穂",
@@ -15666,7 +15810,7 @@
    "type": "C"
   },
   "68421": {
-   "alt": 9,
+   "alt": 10,
    "elems": "01000000",
    "enName": "Misumi",
    "kjName": "三隅",
@@ -15682,7 +15826,7 @@
    "type": "C"
   },
   "68431": {
-   "alt": 380,
+   "alt": 382,
    "elems": "11112110",
    "enName": "Yasaka",
    "kjName": "弥栄",
@@ -15698,7 +15842,7 @@
    "type": "C"
   },
   "68436": {
-   "alt": 370,
+   "alt": 362,
    "elems": "01000000",
    "enName": "Haza",
    "kjName": "波佐",
@@ -15730,7 +15874,7 @@
    "type": "C"
   },
   "68462": {
-   "alt": 22,
+   "alt": 21,
    "elems": "11112010",
    "enName": "Masuda",
    "kjName": "益田",
@@ -15746,7 +15890,7 @@
    "type": "C"
   },
   "68501": {
-   "alt": 259,
+   "alt": 261,
    "elems": "01000000",
    "enName": "Hikimi",
    "kjName": "匹見",
@@ -15762,7 +15906,7 @@
    "type": "C"
   },
   "68516": {
-   "alt": 165,
+   "alt": 162,
    "elems": "11112010",
    "enName": "Tsuwano",
    "kjName": "津和野",
@@ -15778,7 +15922,7 @@
    "type": "C"
   },
   "68541": {
-   "alt": 250,
+   "alt": 257,
    "elems": "11112010",
    "enName": "Yoshika",
    "kjName": "吉賀",
@@ -15810,7 +15954,7 @@
    "type": "B"
   },
   "69021": {
-   "alt": 15,
+   "alt": 19,
    "elems": "11112010",
    "enName": "Shiotsu",
    "kjName": "塩津",
@@ -15906,7 +16050,7 @@
    "type": "C"
   },
   "69111": {
-   "alt": 210,
+   "alt": 215,
    "elems": "01000000",
    "enName": "Shikano",
    "kjName": "鹿野",
@@ -15970,7 +16114,7 @@
    "type": "C"
   },
   "69181": {
-   "alt": 210,
+   "alt": 202,
    "elems": "01000000",
    "enName": "Saji",
    "kjName": "佐治",
@@ -15986,7 +16130,7 @@
    "type": "C"
   },
   "69196": {
-   "alt": 231,
+   "alt": 232,
    "elems": "01000000",
    "enName": "Wakasa",
    "kjName": "若桜",
@@ -16002,7 +16146,7 @@
    "type": "C"
   },
   "69222": {
-   "alt": 155,
+   "alt": 152,
    "elems": "01000000",
    "enName": "Ebi",
    "kjName": "江尾",
@@ -16018,7 +16162,7 @@
    "type": "C"
   },
   "69246": {
-   "alt": 182,
+   "alt": 183,
    "elems": "11112110",
    "enName": "Chizu",
    "kjName": "智頭",
@@ -16034,7 +16178,7 @@
    "type": "C"
   },
   "69271": {
-   "alt": 490,
+   "alt": 488,
    "elems": "11112010",
    "enName": "Chaya",
    "kjName": "茶屋",
@@ -16050,7 +16194,7 @@
    "type": "C"
   },
   "71066": {
-   "alt": 214,
+   "alt": 216,
    "elems": "11112010",
    "enName": "Ikeda",
    "kjName": "池田",
@@ -16066,7 +16210,7 @@
    "type": "C"
   },
   "71087": {
-   "alt": 160,
+   "alt": 159,
    "elems": "11112010",
    "enName": "Anabuki",
    "kjName": "穴吹",
@@ -16098,7 +16242,7 @@
    "type": "A"
   },
   "71136": {
-   "alt": 228,
+   "alt": 226,
    "elems": "01000000",
    "enName": "Handa",
    "kjName": "半田",
@@ -16130,7 +16274,7 @@
    "type": "C"
   },
   "71211": {
-   "alt": 290,
+   "alt": 284,
    "elems": "01000000",
    "enName": "Fukuhara-Asahi",
    "kjName": "福原旭",
@@ -16146,7 +16290,7 @@
    "type": "C"
   },
   "71231": {
-   "alt": 10,
+   "alt": 11,
    "elems": "11112010",
    "enName": "Kamoda",
    "kjName": "蒲生田",
@@ -16178,7 +16322,7 @@
    "type": "C"
   },
   "71266": {
-   "alt": 3,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Hiwasa",
    "kjName": "日和佐",
@@ -16210,7 +16354,7 @@
    "type": "C"
   },
   "72061": {
-   "alt": 20,
+   "alt": 21,
    "elems": "11112010",
    "enName": "Uchinomi",
    "kjName": "内海",
@@ -16258,7 +16402,7 @@
    "type": "B"
   },
   "72121": {
-   "alt": 60,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Takinomiya",
    "kjName": "滝宮",
@@ -16306,7 +16450,7 @@
    "type": "C"
   },
   "72161": {
-   "alt": 65,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Saita",
    "kjName": "財田",
@@ -16322,7 +16466,7 @@
    "type": "C"
   },
   "72176": {
-   "alt": 1040,
+   "alt": 1043,
    "elems": "01000000",
    "enName": "Mt. Ryuo",
    "kjName": "竜王山",
@@ -16338,7 +16482,7 @@
    "type": "C"
   },
   "73001": {
-   "alt": 9,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Omishima",
    "kjName": "大三島",
@@ -16354,7 +16498,7 @@
    "type": "C"
   },
   "73071": {
-   "alt": 67,
+   "alt": 66,
    "elems": "01000000",
    "enName": "Tamagawa",
    "kjName": "玉川",
@@ -16365,12 +16509,12 @@
    ],
    "lon": [
     132,
-    56.4
+    56.5
    ],
    "type": "C"
   },
   "73076": {
-   "alt": 27,
+   "alt": 26,
    "elems": "11112010",
    "enName": "Imabari",
    "kjName": "今治",
@@ -16386,7 +16530,7 @@
    "type": "C"
   },
   "73126": {
-   "alt": 4,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Saijo",
    "kjName": "西条",
@@ -16418,7 +16562,7 @@
    "type": "C"
   },
   "73151": {
-   "alt": 75,
+   "alt": 79,
    "elems": "11112010",
    "enName": "Shikoku-Chuo",
    "kjName": "四国中央",
@@ -16434,7 +16578,7 @@
    "type": "C"
   },
   "73152": {
-   "alt": 310,
+   "alt": 306,
    "elems": "01000000",
    "enName": "Tomisato",
    "kjName": "富郷",
@@ -16482,7 +16626,7 @@
    "type": "C"
   },
   "73231": {
-   "alt": 460,
+   "alt": 463,
    "elems": "01000000",
    "enName": "Kamihayashi",
    "kjName": "上林",
@@ -16498,7 +16642,7 @@
    "type": "C"
   },
   "73247": {
-   "alt": 1280,
+   "alt": 1278,
    "elems": "01000000",
    "enName": "Jojusha",
    "kjName": "成就社",
@@ -16509,12 +16653,12 @@
    ],
    "lon": [
     133,
-    7.9
+    8.0
    ],
    "type": "C"
   },
   "73256": {
-   "alt": 4,
+   "alt": 5,
    "elems": "11112010",
    "enName": "Nagahama",
    "kjName": "長浜",
@@ -16546,7 +16690,7 @@
    "type": "C"
   },
   "73276": {
-   "alt": 511,
+   "alt": 507,
    "elems": "11112010",
    "enName": "Kuma",
    "kjName": "久万",
@@ -16562,14 +16706,14 @@
    "type": "C"
   },
   "73306": {
-   "alt": 20,
+   "alt": 18,
    "elems": "11112010",
    "enName": "Ozu",
    "kjName": "大洲",
    "knName": "オオズ",
    "lat": [
     33,
-    30.5
+    30.6
    ],
    "lon": [
     132,
@@ -16578,7 +16722,7 @@
    "type": "C"
   },
   "73321": {
-   "alt": 1000,
+   "alt": 1003,
    "elems": "01000000",
    "enName": "Shishigoe Pass",
    "kjName": "獅子越峠",
@@ -16626,7 +16770,7 @@
    "type": "C"
   },
   "73406": {
-   "alt": 200,
+   "alt": 209,
    "elems": "11112010",
    "enName": "Uwa",
    "kjName": "宇和",
@@ -16658,7 +16802,7 @@
    "type": "B"
   },
   "73446": {
-   "alt": 129,
+   "alt": 128,
    "elems": "11112010",
    "enName": "Chikanaga",
    "kjName": "近永",
@@ -16674,7 +16818,7 @@
    "type": "C"
   },
   "73516": {
-   "alt": 12,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Misho",
    "kjName": "御荘",
@@ -16706,7 +16850,7 @@
    "type": "C"
   },
   "74071": {
-   "alt": 252,
+   "alt": 251,
    "elems": "11112010",
    "enName": "Motoyama",
    "kjName": "本山",
@@ -16770,7 +16914,7 @@
    "type": "C"
   },
   "74151": {
-   "alt": 450,
+   "alt": 447,
    "elems": "01000000",
    "enName": "Yanase",
    "kjName": "魚梁瀬",
@@ -16786,7 +16930,7 @@
    "type": "C"
   },
   "74166": {
-   "alt": 80,
+   "alt": 83,
    "elems": "01000000",
    "enName": "Sakawa",
    "kjName": "佐川",
@@ -16818,7 +16962,7 @@
    "type": "A"
   },
   "74187": {
-   "alt": 12,
+   "alt": 13,
    "elems": "11112010",
    "enName": "Gomen",
    "kjName": "後免",
@@ -16866,7 +17010,7 @@
    "type": "C"
   },
   "74238": {
-   "alt": 835,
+   "alt": 838,
    "elems": "01000000",
    "enName": "Mt. Torigata",
    "kjName": "鳥形山",
@@ -16882,7 +17026,7 @@
    "type": "C"
   },
   "74271": {
-   "alt": 6,
+   "alt": 8,
    "elems": "11112010",
    "enName": "Aki",
    "kjName": "安芸",
@@ -16898,7 +17042,7 @@
    "type": "C"
   },
   "74276": {
-   "alt": 17,
+   "alt": 4,
    "elems": "01000000",
    "enName": "Tano",
    "kjName": "田野",
@@ -16909,12 +17053,12 @@
    ],
    "lon": [
     134,
-    0.4
+    0.5
    ],
    "type": "C"
   },
   "74296": {
-   "alt": 415,
+   "alt": 413,
    "elems": "11112010",
    "enName": "Yusuhara",
    "kjName": "梼原",
@@ -16930,18 +17074,18 @@
    "type": "C"
   },
   "74311": {
-   "alt": 4,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Susaki",
    "kjName": "須崎",
    "knName": "スサキ",
    "lat": [
     33,
-    23.1
+    23.2
    ],
    "lon": [
     133,
-    16.6
+    16.7
    ],
    "type": "C"
   },
@@ -16962,7 +17106,7 @@
    "type": "C"
   },
   "74361": {
-   "alt": 205,
+   "alt": 208,
    "elems": "11112010",
    "enName": "Kubokawa",
    "kjName": "窪川",
@@ -17010,7 +17154,7 @@
    "type": "C"
   },
   "74391": {
-   "alt": 150,
+   "alt": 151,
    "elems": "01000000",
    "enName": "Taisho",
    "kjName": "大正",
@@ -17026,7 +17170,7 @@
    "type": "C"
   },
   "74436": {
-   "alt": 3,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Saga",
    "kjName": "佐賀",
@@ -17058,7 +17202,7 @@
    "type": "B"
   },
   "74456": {
-   "alt": 8,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Nakamura",
    "kjName": "中村",
@@ -17074,7 +17218,7 @@
    "type": "C"
   },
   "74506": {
-   "alt": 9,
+   "alt": 11,
    "elems": "01000000",
    "enName": "Misaki",
    "kjName": "三崎",
@@ -17106,7 +17250,7 @@
    "type": "B"
   },
   "81011": {
-   "alt": 50,
+   "alt": 52,
    "elems": "11112010",
    "enName": "Susa",
    "kjName": "須佐",
@@ -17138,7 +17282,7 @@
    "type": "B"
   },
   "81116": {
-   "alt": 20,
+   "alt": 22,
    "elems": "11112010",
    "enName": "Yuya",
    "kjName": "油谷",
@@ -17186,7 +17330,7 @@
    "type": "C"
   },
   "81167": {
-   "alt": 945,
+   "alt": 944,
    "elems": "01000000",
    "enName": "Mt. Rakanzan",
    "kjName": "羅漢山",
@@ -17202,7 +17346,7 @@
    "type": "C"
   },
   "81196": {
-   "alt": 240,
+   "alt": 238,
    "elems": "11112010",
    "enName": "Akiyoshidai",
    "kjName": "秋吉台",
@@ -17218,7 +17362,7 @@
    "type": "C"
   },
   "81228": {
-   "alt": 368,
+   "alt": 370,
    "elems": "01000000",
    "enName": "Kano",
    "kjName": "鹿野",
@@ -17234,7 +17378,7 @@
    "type": "C"
   },
   "81231": {
-   "alt": 97,
+   "alt": 98,
    "elems": "11112010",
    "enName": "Hirose",
    "kjName": "広瀬",
@@ -17250,7 +17394,7 @@
    "type": "C"
   },
   "81266": {
-   "alt": 40,
+   "alt": 41,
    "elems": "11112010",
    "enName": "Toyota",
    "kjName": "豊田",
@@ -17266,7 +17410,7 @@
    "type": "C"
   },
   "81271": {
-   "alt": 56,
+   "alt": 55,
    "elems": "01000000",
    "enName": "Higashiatsu",
    "kjName": "東厚保",
@@ -17277,7 +17421,7 @@
    ],
    "lon": [
     131,
-    10.9
+    11.0
    ],
    "type": "C"
   },
@@ -17330,7 +17474,7 @@
    "type": "C"
   },
   "81371": {
-   "alt": 4,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Hofu",
    "kjName": "防府",
@@ -17346,7 +17490,7 @@
    "type": "C"
   },
   "81386": {
-   "alt": 27,
+   "alt": 28,
    "elems": "11112010",
    "enName": "Kudamatsu",
    "kjName": "下松",
@@ -17362,7 +17506,7 @@
    "type": "C"
   },
   "81397": {
-   "alt": 68,
+   "alt": 64,
    "elems": "11112010",
    "enName": "Kuga",
    "kjName": "玖珂",
@@ -17426,7 +17570,7 @@
    "type": "C"
   },
   "81486": {
-   "alt": 5,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Agenosho",
    "kjName": "安下庄",
@@ -17442,7 +17586,7 @@
    "type": "C"
   },
   "82036": {
-   "alt": 49,
+   "alt": 42,
    "elems": "01000000",
    "enName": "Oronoshima",
    "kjName": "小呂島",
@@ -17554,7 +17698,7 @@
    "type": "B"
   },
   "82171": {
-   "alt": 5,
+   "alt": 2,
    "elems": "11112010",
    "enName": "Maebaru",
    "kjName": "前原",
@@ -17602,14 +17746,14 @@
    "type": "C"
   },
   "82191": {
-   "alt": 52,
+   "alt": 53,
    "elems": "11112010",
    "enName": "Dazaifu",
    "kjName": "太宰府",
    "knName": "ダザイフ",
    "lat": [
     33,
-    29.8
+    29.9
    ],
    "lon": [
     130,
@@ -17634,7 +17778,7 @@
    "type": "C"
   },
   "82241": {
-   "alt": 83,
+   "alt": 85,
    "elems": "01000000",
    "enName": "Sawara-Wakiyama",
    "kjName": "早良脇山",
@@ -17650,7 +17794,7 @@
    "type": "C"
   },
   "82261": {
-   "alt": 38,
+   "alt": 37,
    "elems": "11112010",
    "enName": "Asakura",
    "kjName": "朝倉",
@@ -17666,7 +17810,7 @@
    "type": "C"
   },
   "82272": {
-   "alt": 823,
+   "alt": 799,
    "elems": "01000000",
    "enName": "Mt. Hikosan",
    "kjName": "英彦山",
@@ -17682,7 +17826,7 @@
    "type": "C"
   },
   "82306": {
-   "alt": 7,
+   "alt": 6,
    "elems": "11112010",
    "enName": "Kurume",
    "kjName": "久留米",
@@ -17698,7 +17842,7 @@
    "type": "C"
   },
   "82316": {
-   "alt": 607,
+   "alt": 593,
    "elems": "01000000",
    "enName": "Mt. Mino",
    "kjName": "耳納山",
@@ -17714,7 +17858,7 @@
    "type": "C"
   },
   "82317": {
-   "alt": 144,
+   "alt": 145,
    "elems": "11112010",
    "enName": "Kurogi",
    "kjName": "黒木",
@@ -17730,7 +17874,7 @@
    "type": "C"
   },
   "82331": {
-   "alt": 7,
+   "alt": 4,
    "elems": "01000000",
    "enName": "Yanagawa",
    "kjName": "柳川",
@@ -17746,7 +17890,7 @@
    "type": "C"
   },
   "82361": {
-   "alt": 40,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Omuta",
    "kjName": "大牟田",
@@ -17762,7 +17906,7 @@
    "type": "C"
   },
   "83021": {
-   "alt": 53,
+   "alt": 54,
    "elems": "11112010",
    "enName": "Kunimi",
    "kjName": "国見",
@@ -17794,7 +17938,7 @@
    "type": "C"
   },
   "83061": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Bungo-Takada",
    "kjName": "豊後高田",
@@ -17810,7 +17954,7 @@
    "type": "C"
   },
   "83096": {
-   "alt": 100,
+   "alt": 120,
    "elems": "01000000",
    "enName": "Yabakei",
    "kjName": "耶馬渓",
@@ -17826,7 +17970,7 @@
    "type": "C"
   },
   "83106": {
-   "alt": 90,
+   "alt": 93,
    "elems": "11112010",
    "enName": "Innai",
    "kjName": "院内",
@@ -17842,7 +17986,7 @@
    "type": "C"
   },
   "83121": {
-   "alt": 5,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Kitsuki",
    "kjName": "杵築",
@@ -17890,7 +18034,7 @@
    "type": "B"
   },
   "83191": {
-   "alt": 331,
+   "alt": 338,
    "elems": "11112010",
    "enName": "Kusu",
    "kjName": "玖珠",
@@ -17906,7 +18050,7 @@
    "type": "C"
   },
   "83201": {
-   "alt": 435,
+   "alt": 450,
    "elems": "11112010",
    "enName": "Yufuin",
    "kjName": "湯布院",
@@ -17938,7 +18082,7 @@
    "type": "A"
   },
   "83226": {
-   "alt": 1,
+   "alt": 4,
    "elems": "01000000",
    "enName": "Saganoseki",
    "kjName": "佐賀関",
@@ -17954,7 +18098,7 @@
    "type": "C"
   },
   "83242": {
-   "alt": 843,
+   "alt": 842,
    "elems": "01000000",
    "enName": "Tsubakigahana",
    "kjName": "椿ヶ鼻",
@@ -18002,7 +18146,7 @@
    "type": "C"
   },
   "83371": {
-   "alt": 261,
+   "alt": 267,
    "elems": "11112010",
    "enName": "Taketa",
    "kjName": "竹田",
@@ -18034,7 +18178,7 @@
    "type": "C"
   },
   "83431": {
-   "alt": 200,
+   "alt": 197,
    "elems": "11112010",
    "enName": "Ume",
    "kjName": "宇目",
@@ -18066,7 +18210,7 @@
    "type": "C"
   },
   "84012": {
-   "alt": 63,
+   "alt": 60,
    "elems": "11112010",
    "enName": "Waniura",
    "kjName": "鰐浦",
@@ -18114,7 +18258,7 @@
    "type": "C"
   },
   "84121": {
-   "alt": 97,
+   "alt": 102,
    "elems": "11112010",
    "enName": "Ashibe",
    "kjName": "芦辺",
@@ -18162,7 +18306,7 @@
    "type": "B"
   },
   "84183": {
-   "alt": 14,
+   "alt": 15,
    "elems": "11112010",
    "enName": "Matsuura",
    "kjName": "松浦",
@@ -18210,7 +18354,7 @@
    "type": "C"
   },
   "84341": {
-   "alt": 11,
+   "alt": 13,
    "elems": "11112010",
    "enName": "Arikawa",
    "kjName": "有川",
@@ -18226,7 +18370,7 @@
    "type": "C"
   },
   "84361": {
-   "alt": 510,
+   "alt": 517,
    "elems": "01000000",
    "enName": "Mt. Nagaura",
    "kjName": "長浦岳",
@@ -18258,7 +18402,7 @@
    "type": "C"
   },
   "84441": {
-   "alt": 15,
+   "alt": 8,
    "elems": "01000000",
    "enName": "Isahaya",
    "kjName": "諫早",
@@ -18306,7 +18450,7 @@
    "type": "B"
   },
   "84523": {
-   "alt": 14,
+   "alt": 12,
    "elems": "11112010",
    "enName": "Shimabara",
    "kjName": "島原",
@@ -18354,7 +18498,7 @@
    "type": "C"
   },
   "84561": {
-   "alt": 13,
+   "alt": 14,
    "elems": "11112010",
    "enName": "Kuchinotsu",
    "kjName": "口之津",
@@ -18386,7 +18530,7 @@
    "type": "C"
   },
   "85033": {
-   "alt": 23,
+   "alt": 24,
    "elems": "11112010",
    "enName": "Karatsu",
    "kjName": "唐津",
@@ -18418,7 +18562,7 @@
    "type": "C"
   },
   "85106": {
-   "alt": 25,
+   "alt": 26,
    "elems": "01000000",
    "enName": "Tosu",
    "kjName": "鳥栖",
@@ -18434,7 +18578,7 @@
    "type": "C"
   },
   "85116": {
-   "alt": 25,
+   "alt": 23,
    "elems": "11112010",
    "enName": "Imari",
    "kjName": "伊万里",
@@ -18466,7 +18610,7 @@
    "type": "A"
   },
   "85161": {
-   "alt": 81,
+   "alt": 84,
    "elems": "11112010",
    "enName": "Ureshino",
    "kjName": "嬉野",
@@ -18482,7 +18626,7 @@
    "type": "C"
   },
   "85166": {
-   "alt": 2,
+   "alt": 1,
    "elems": "11112010",
    "enName": "Shiroishi",
    "kjName": "白石",
@@ -18530,7 +18674,7 @@
    "type": "C"
   },
   "86066": {
-   "alt": 448,
+   "alt": 449,
    "elems": "11112010",
    "enName": "Minami-Oguni",
    "kjName": "南小国",
@@ -18546,7 +18690,7 @@
    "type": "C"
   },
   "86086": {
-   "alt": 15,
+   "alt": 14,
    "elems": "11112010",
    "enName": "Taimei",
    "kjName": "岱明",
@@ -18642,7 +18786,7 @@
    "type": "C"
   },
   "86161": {
-   "alt": 555,
+   "alt": 554,
    "elems": "11112010",
    "enName": "Takamori",
    "kjName": "高森",
@@ -18658,7 +18802,7 @@
    "type": "C"
   },
   "86181": {
-   "alt": 6,
+   "alt": 5,
    "elems": "01000000",
    "enName": "Uto",
    "kjName": "宇土",
@@ -18674,7 +18818,7 @@
    "type": "C"
   },
   "86197": {
-   "alt": 574,
+   "alt": 567,
    "elems": "01000000",
    "enName": "Yamato",
    "kjName": "山都",
@@ -18690,7 +18834,7 @@
    "type": "C"
   },
   "86216": {
-   "alt": 60,
+   "alt": 56,
    "elems": "11112010",
    "enName": "Misumi",
    "kjName": "三角",
@@ -18738,7 +18882,7 @@
    "type": "C"
   },
   "86316": {
-   "alt": 30,
+   "alt": 32,
    "elems": "11112010",
    "enName": "Hondo",
    "kjName": "本渡",
@@ -18754,7 +18898,7 @@
    "type": "C"
   },
   "86336": {
-   "alt": 8,
+   "alt": 4,
    "elems": "11112010",
    "enName": "Yatsushiro",
    "kjName": "八代",
@@ -18786,14 +18930,14 @@
    "type": "C"
   },
   "86407": {
-   "alt": 218,
+   "alt": 209,
    "elems": "01000000",
    "enName": "Yamae",
    "kjName": "山江",
    "knName": "ヤマエ",
    "lat": [
     32,
-    18.1
+    18.2
    ],
    "lon": [
     130,
@@ -18802,7 +18946,7 @@
    "type": "C"
   },
   "86411": {
-   "alt": 310,
+   "alt": 306,
    "elems": "01000000",
    "enName": "Itsuki",
    "kjName": "五木",
@@ -18818,7 +18962,7 @@
    "type": "C"
   },
   "86451": {
-   "alt": 6,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Minamata",
    "kjName": "水俣",
@@ -18834,7 +18978,7 @@
    "type": "C"
   },
   "86461": {
-   "alt": 120,
+   "alt": 127,
    "elems": "01000000",
    "enName": "Isshochi",
    "kjName": "一勝地",
@@ -18866,7 +19010,7 @@
    "type": "B"
   },
   "86477": {
-   "alt": 166,
+   "alt": 168,
    "elems": "11112010",
    "enName": "Ue",
    "kjName": "上",
@@ -18882,7 +19026,7 @@
    "type": "C"
   },
   "86478": {
-   "alt": 210,
+   "alt": 202,
    "elems": "01000000",
    "enName": "Taragi",
    "kjName": "多良木",
@@ -18898,7 +19042,7 @@
    "type": "C"
   },
   "86481": {
-   "alt": 665,
+   "alt": 671,
    "elems": "01000000",
    "enName": "Yunomae-Yokotani",
    "kjName": "湯前横谷",
@@ -18909,7 +19053,7 @@
    ],
    "lon": [
     131,
-    2.6
+    2.7
    ],
    "type": "C"
   },
@@ -18930,7 +19074,7 @@
    "type": "B"
   },
   "87041": {
-   "alt": 350,
+   "alt": 349,
    "elems": "11112010",
    "enName": "Takachiho",
    "kjName": "高千穂",
@@ -18962,7 +19106,7 @@
    "type": "C"
   },
   "87071": {
-   "alt": 590,
+   "alt": 599,
    "elems": "11112010",
    "enName": "Kuraoka",
    "kjName": "鞍岡",
@@ -18978,7 +19122,7 @@
    "type": "C"
   },
   "87086": {
-   "alt": 262,
+   "alt": 258,
    "elems": "01000000",
    "enName": "Hinokage",
    "kjName": "日之影",
@@ -18994,7 +19138,7 @@
    "type": "C"
   },
   "87127": {
-   "alt": 150,
+   "alt": 155,
    "elems": "01000000",
    "enName": "Morotsuka",
    "kjName": "諸塚",
@@ -19010,7 +19154,7 @@
    "type": "C"
   },
   "87136": {
-   "alt": 30,
+   "alt": 27,
    "elems": "01000000",
    "enName": "Kitakata",
    "kjName": "北方",
@@ -19058,7 +19202,7 @@
    "type": "C"
   },
   "87181": {
-   "alt": 20,
+   "alt": 19,
    "elems": "11112010",
    "enName": "Hyuga",
    "kjName": "日向",
@@ -19074,7 +19218,7 @@
    "type": "C"
   },
   "87206": {
-   "alt": 250,
+   "alt": 261,
    "elems": "11112010",
    "enName": "Mikado",
    "kjName": "神門",
@@ -19106,7 +19250,7 @@
    "type": "C"
   },
   "87251": {
-   "alt": 61,
+   "alt": 60,
    "elems": "01000000",
    "enName": "Tsuno",
    "kjName": "都農",
@@ -19138,7 +19282,7 @@
    "type": "C"
   },
   "87301": {
-   "alt": 228,
+   "alt": 229,
    "elems": "11112010",
    "enName": "Kakuto",
    "kjName": "加久藤",
@@ -19154,7 +19298,7 @@
    "type": "C"
   },
   "87331": {
-   "alt": 8,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Saito",
    "kjName": "西都",
@@ -19170,7 +19314,7 @@
    "type": "C"
   },
   "87346": {
-   "alt": 1150,
+   "alt": 1174,
    "elems": "01000000",
    "enName": "Ebino-kogen",
    "kjName": "えびの高原",
@@ -19202,7 +19346,7 @@
    "type": "C"
   },
   "87361": {
-   "alt": 182,
+   "alt": 180,
    "elems": "01000000",
    "enName": "Nojiri",
    "kjName": "野尻",
@@ -19218,7 +19362,7 @@
    "type": "C"
   },
   "87371": {
-   "alt": 66,
+   "alt": 65,
    "elems": "01000000",
    "enName": "Kunitomi",
    "kjName": "国富",
@@ -19330,7 +19474,7 @@
    "type": "B"
   },
   "87501": {
-   "alt": 20,
+   "alt": 21,
    "elems": "11112010",
    "enName": "Kushima",
    "kjName": "串間",
@@ -19394,7 +19538,7 @@
    "type": "C"
   },
   "88101": {
-   "alt": 1060,
+   "alt": 1056,
    "elems": "01000000",
    "enName": "Mt. Shibisan",
    "kjName": "紫尾山",
@@ -19405,12 +19549,12 @@
    ],
    "lon": [
     130,
-    22.0
+    22.1
    ],
    "type": "C"
   },
   "88107": {
-   "alt": 59,
+   "alt": 60,
    "elems": "11112010",
    "enName": "Satsuma-Kashiwabaru",
    "kjName": "さつま柏原",
@@ -19426,7 +19570,7 @@
    "type": "C"
   },
   "88131": {
-   "alt": 10,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Nakakoshiki",
    "kjName": "中甑",
@@ -19442,7 +19586,7 @@
    "type": "C"
   },
   "88151": {
-   "alt": 5,
+   "alt": 7,
    "elems": "11112010",
    "enName": "Sendai",
    "kjName": "川内",
@@ -19474,7 +19618,7 @@
    "type": "C"
   },
   "88211": {
-   "alt": 533,
+   "alt": 528,
    "elems": "01000000",
    "enName": "Yaeyama",
    "kjName": "八重山",
@@ -19490,7 +19634,7 @@
    "type": "C"
   },
   "88261": {
-   "alt": 40,
+   "alt": 48,
    "elems": "11112010",
    "enName": "Higashi-Ichiki",
    "kjName": "東市来",
@@ -19506,7 +19650,7 @@
    "type": "C"
   },
   "88286": {
-   "alt": 387,
+   "alt": 388,
    "elems": "11112010",
    "enName": "Makinohara",
    "kjName": "牧之原",
@@ -19538,7 +19682,7 @@
    "type": "A"
   },
   "88331": {
-   "alt": 360,
+   "alt": 348,
    "elems": "11112010",
    "enName": "Kihoku",
    "kjName": "輝北",
@@ -19554,7 +19698,7 @@
    "type": "C"
   },
   "88341": {
-   "alt": 170,
+   "alt": 186,
    "elems": "01000000",
    "enName": "Osumi",
    "kjName": "大隅",
@@ -19570,7 +19714,7 @@
    "type": "C"
   },
   "88371": {
-   "alt": 9,
+   "alt": 10,
    "elems": "11112010",
    "enName": "Kaseda",
    "kjName": "加世田",
@@ -19602,7 +19746,7 @@
    "type": "C"
   },
   "88406": {
-   "alt": 70,
+   "alt": 57,
    "elems": "11112010",
    "enName": "Shibushi",
    "kjName": "志布志",
@@ -19618,7 +19762,7 @@
    "type": "C"
   },
   "88432": {
-   "alt": 4,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Kiire",
    "kjName": "喜入",
@@ -19682,7 +19826,7 @@
    "type": "B"
   },
   "88486": {
-   "alt": 5,
+   "alt": 3,
    "elems": "11112010",
    "enName": "Ibusuki",
    "kjName": "指宿",
@@ -19698,7 +19842,7 @@
    "type": "C"
   },
   "88506": {
-   "alt": 8,
+   "alt": 9,
    "elems": "11112010",
    "enName": "Uchinoura",
    "kjName": "内之浦",
@@ -19714,7 +19858,7 @@
    "type": "C"
   },
   "88536": {
-   "alt": 182,
+   "alt": 178,
    "elems": "11112010",
    "enName": "Tashiro",
    "kjName": "田代",
@@ -19730,7 +19874,7 @@
    "type": "C"
   },
   "88551": {
-   "alt": 27,
+   "alt": 14,
    "elems": "01000000",
    "enName": "Sata",
    "kjName": "佐多",
@@ -19778,7 +19922,7 @@
    "type": "C"
   },
   "88666": {
-   "alt": 150,
+   "alt": 159,
    "elems": "11112010",
    "enName": "Kaminaka",
    "kjName": "上中",
@@ -19810,7 +19954,7 @@
    "type": "B"
   },
   "88706": {
-   "alt": 60,
+   "alt": 55,
    "elems": "11112010",
    "enName": "Onoaida",
    "kjName": "尾之間",
@@ -19826,7 +19970,7 @@
    "type": "C"
   },
   "88736": {
-   "alt": 220,
+   "alt": 223,
    "elems": "11112010",
    "enName": "Nakanoshima Island",
    "kjName": "中之島",
@@ -19842,7 +19986,7 @@
    "type": "C"
   },
   "88746": {
-   "alt": 97,
+   "alt": 99,
    "elems": "01000000",
    "enName": "Tairajima Island",
    "kjName": "平島",
@@ -19858,7 +20002,7 @@
    "type": "C"
   },
   "88756": {
-   "alt": 111,
+   "alt": 112,
    "elems": "01000000",
    "enName": "Suwanosejima Island",
    "kjName": "諏訪之瀬島",
@@ -19874,7 +20018,7 @@
    "type": "C"
   },
   "88776": {
-   "alt": 10,
+   "alt": 3,
    "elems": "01000000",
    "enName": "Kodakarajima Island",
    "kjName": "小宝島",
@@ -19954,7 +20098,7 @@
    "type": "C"
   },
   "88901": {
-   "alt": 2,
+   "alt": 1,
    "elems": "11112010",
    "enName": "Koniya",
    "kjName": "古仁屋",
@@ -19986,7 +20130,7 @@
    "type": "C"
   },
   "88956": {
-   "alt": 44,
+   "alt": 41,
    "elems": "11112010",
    "enName": "Isen",
    "kjName": "伊仙",
@@ -20034,7 +20178,7 @@
    "type": "C"
   },
   "91011": {
-   "alt": 14,
+   "alt": 13,
    "elems": "11112010",
    "enName": "Izena",
    "kjName": "伊是名",
@@ -20050,7 +20194,7 @@
    "type": "C"
   },
   "91021": {
-   "alt": 232,
+   "alt": 231,
    "elems": "11112010",
    "enName": "Oku",
    "kjName": "奥",
@@ -20082,7 +20226,7 @@
    "type": "C"
   },
   "91066": {
-   "alt": 25,
+   "alt": 30,
    "elems": "01000000",
    "enName": "Motobu",
    "kjName": "本部",
@@ -20098,7 +20242,7 @@
    "type": "C"
   },
   "91081": {
-   "alt": 24,
+   "alt": 22,
    "elems": "01000000",
    "enName": "Higashi",
    "kjName": "東",
@@ -20146,7 +20290,7 @@
    "type": "B"
   },
   "91121": {
-   "alt": 90,
+   "alt": 91,
    "elems": "01000000",
    "enName": "Yomitan",
    "kjName": "読谷",
@@ -20194,7 +20338,7 @@
    "type": "B"
   },
   "91151": {
-   "alt": 7,
+   "alt": 8,
    "elems": "01000000",
    "enName": "Tonaki",
    "kjName": "渡名喜",
@@ -20210,7 +20354,7 @@
    "type": "C"
   },
   "91161": {
-   "alt": 105,
+   "alt": 108,
    "elems": "01000000",
    "enName": "Goya",
    "kjName": "胡屋",
@@ -20226,7 +20370,7 @@
    "type": "C"
   },
   "91166": {
-   "alt": 100,
+   "alt": 95,
    "elems": "11112010",
    "enName": "Miyagijima Island",
    "kjName": "宮城島",
@@ -20242,7 +20386,7 @@
    "type": "C"
   },
   "91181": {
-   "alt": 220,
+   "alt": 224,
    "elems": "11112010",
    "enName": "Tokashiki",
    "kjName": "渡嘉敷",
@@ -20287,10 +20431,46 @@
     127,
     38.3
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     0,
+     0
+    ],
+    "7": [
+     -6,
+     2
+    ],
+    "8": [
+     -12,
+     10
+    ],
+    "9": [
+     -16,
+     10
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     0,
+     0
+    ],
+    "7": [
+     -8,
+     10
+    ],
+    "8": [
+     -12,
+     12
+    ],
+    "9": [
+     -16,
+     10
+    ]
+   }
   },
   "91241": {
-   "alt": 186,
+   "alt": 188,
    "elems": "11112010",
    "enName": "Itokazu",
    "kjName": "糸数",
@@ -20351,7 +20531,43 @@
     131,
     15.8
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     10,
+     -1
+    ],
+    "7": [
+     8,
+     1
+    ],
+    "8": [
+     30,
+     -4
+    ],
+    "9": [
+     24,
+     -2
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     10,
+     -1
+    ],
+    "7": [
+     10,
+     1
+    ],
+    "8": [
+     28,
+     -3
+    ],
+    "9": [
+     24,
+     6
+    ]
+   }
   },
   "93012": {
    "alt": 8,
@@ -20399,17 +20615,53 @@
     125,
     17.7
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     10,
+     20
+    ],
+    "7": [
+     4,
+     9
+    ],
+    "8": [
+     5,
+     10
+    ],
+    "9": [
+     11,
+     22
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     14,
+     8
+    ],
+    "7": [
+     5,
+     10
+    ],
+    "8": [
+     18,
+     14
+    ],
+    "9": [
+     20,
+     10
+    ]
+   }
   },
   "93051": {
-   "alt": 55,
+   "alt": 47,
    "elems": "01000000",
    "enName": "Gusukube",
    "kjName": "城辺",
    "knName": "グスクベ",
    "lat": [
     24,
-    44.6
+    44.5
    ],
    "lon": [
     125,
@@ -20463,7 +20715,43 @@
     122,
     58.7
    ],
-   "type": "C"
+   "shift": {
+    "10": [
+     -14,
+     0
+    ],
+    "7": [
+     -8,
+     0
+    ],
+    "8": [
+     -32,
+     0
+    ],
+    "9": [
+     -28,
+     0
+    ]
+   },
+   "type": "C",
+   "windShift": {
+    "10": [
+     -14,
+     0
+    ],
+    "7": [
+     -14,
+     0
+    ],
+    "8": [
+     -18,
+     0
+    ],
+    "9": [
+     -24,
+     0
+    ]
+   }
   },
   "94017": {
    "alt": 30,
@@ -20482,7 +20770,7 @@
    "type": "B"
   },
   "94036": {
-   "alt": 7,
+   "alt": 3,
    "elems": "01000000",
    "enName": "Kabira",
    "kjName": "川平",
@@ -20546,7 +20834,7 @@
    "type": "C"
   },
   "94101": {
-   "alt": 33,
+   "alt": 37,
    "elems": "11112010",
    "enName": "Ohara",
    "kjName": "大原",
@@ -20562,7 +20850,7 @@
    "type": "C"
   },
   "94116": {
-   "alt": 38,
+   "alt": 36,
    "elems": "11112010",
    "enName": "Hateruma",
    "kjName": "波照間",
