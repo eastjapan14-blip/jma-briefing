@@ -226,6 +226,99 @@
    "value": 52.0,
    "years_since": 3
   },
+  "pre1h:88956:2026-12-19": {
+   "date": "2026-12-19",
+   "elevation": 41,
+   "enrich_pending": false,
+   "enriched_at": "2026-12-19T03:00:52+09:00",
+   "first_seen": "2026-12-19T03:00:40+09:00",
+   "flag": 12,
+   "id": "pre1h:88956:2026-12-19",
+   "last_seen": "2026-12-19T03:00:40+09:00",
+   "last_stricter_date": "2021-05-22",
+   "latitude": 27.6767,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 128.9733,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre1h",
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
+   "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     38.0,
+     "2015-12-02"
+    ],
+    [
+     2,
+     37.5,
+     "2023-12-30"
+    ],
+    [
+     3,
+     36.0,
+     "1999-12-01"
+    ]
+   ],
+   "monthly_years_since": null,
+   "muni": "大島郡伊仙町",
+   "name": "伊仙",
+   "notifiable": true,
+   "notified_at": "2026-12-19T03:00:40+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "鹿児島県",
+   "pref_full": "鹿児島県",
+   "prev": {
+    "date": "2015-07-25",
+    "value": 114.5
+   },
+   "prev_monthly": {
+    "date": "2015-12-02",
+    "value": 38.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=88&block_no=1139&year=&month=&day=&view=",
+   "sources": [
+    "csv",
+    "rank_update"
+   ],
+   "station": "88956",
+   "stats_period": "1977/22026/12",
+   "stats_start": 1977,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST"
+   ],
+   "time": "02:35",
+   "top3": [
+    [
+     1,
+     114.5,
+     "2015-07-25"
+    ],
+    [
+     2,
+     88.5,
+     "2014-06-16"
+    ],
+    [
+     3,
+     86.0,
+     "2015-06-29"
+    ]
+   ],
+   "unit": "mm",
+   "value": 41.0,
+   "years_since": 5
+  },
   "pre24h:44281:2026-12-14": {
    "date": "2026-12-14",
    "elevation": 272,
@@ -1099,42 +1192,42 @@
    "years_since": 4
   }
  },
- "last_run": "2026-12-19T02:50:25+09:00",
- "runs": 12976,
+ "last_run": "2026-12-19T03:00:40+09:00",
+ "runs": 12977,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 18 Dec 2026 16:46:12 GMT",
-   "last_success": "2026-12-19T02:00:49+09:00",
-   "source_time": "2026-12-19T01:00"
+   "last_modified": "Fri, 18 Dec 2026 17:46:09 GMT",
+   "last_success": "2026-12-19T03:00:42+09:00",
+   "source_time": "2026-12-19T02:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 18 Dec 2026 16:46:12 GMT",
-   "last_success": "2026-12-19T02:00:47+09:00",
-   "source_time": "2026-12-19T01:00"
+   "last_modified": "Fri, 18 Dec 2026 17:46:08 GMT",
+   "last_success": "2026-12-19T03:00:40+09:00",
+   "source_time": "2026-12-19T02:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 18 Dec 2026 17:40:52 GMT",
-   "last_success": "2026-12-19T02:50:26+09:00",
-   "source_time": "2026-12-19T02:20"
+   "last_modified": "Fri, 18 Dec 2026 17:50:47 GMT",
+   "last_success": "2026-12-19T03:00:43+09:00",
+   "source_time": "2026-12-19T02:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 18 Dec 2026 17:40:50 GMT",
-   "last_success": "2026-12-19T02:50:26+09:00",
-   "source_time": "2026-12-19T02:20"
+   "last_modified": "Fri, 18 Dec 2026 17:50:45 GMT",
+   "last_success": "2026-12-19T03:00:45+09:00",
+   "source_time": "2026-12-19T02:30"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 18 Dec 2026 17:40:50 GMT",
+   "last_modified": "Fri, 18 Dec 2026 17:50:45 GMT",
    "last_success": "2026-12-19T02:30:51+09:00",
    "source_time": "2026-12-19T02:00"
   },
