@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"大雪": {
-"関東甲信": "2026-12-18T20:50:27.969300+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261216070726_0_VPCJ50_040000.xml": "2026-12-16T07:10:24.759638+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261216072322_0_VPFJ50_050000.xml": "2026-12-16T07:30:32.668272+00:00",
