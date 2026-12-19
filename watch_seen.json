@@ -6,6 +6,9 @@
 "沖縄": "2026-12-19T20:00:43.221076+00:00",
 "沖縄本島": "2026-12-19T20:00:43.221076+00:00"
 },
+"大雪": {
+"関東甲信": "2026-12-19T20:40:25.410366+00:00"
+},
 "暴風・落雷": {
 "長崎": "2026-12-19T19:50:26.806819+00:00"
 },
@@ -14,7 +17,6 @@
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261216203532_0_VPFJ50_150000.xml": "2026-12-16T20:40:25.025947+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261216205705_0_VPFJ50_050000.xml": "2026-12-16T21:00:41.960867+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261216205707_0_VPFJ50_060000.xml": "2026-12-16T21:00:41.960867+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261217020144_0_VPCJ50_016000.xml": "2026-12-17T02:10:48.436981+00:00",
@@ -73,6 +75,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261219195031_0_VPCJ50_471000.xml": "2026-12-19T20:00:43.221076+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261219195533_0_VPFJ50_471000.xml": "2026-12-19T20:00:43.221076+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261219195553_0_VPCJ50_016000.xml": "2026-12-19T20:00:43.221076+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261219203535_0_VPCJ50_130000.xml": "2026-12-19T20:40:25.410366+00:00",
 "https://www.youtube.com/watch?v=CVI4kgMQtKQ": "2026-12-18T15:30:41.037826+00:00",
 "https://www.youtube.com/watch?v=rxrW0DXOYiY": "2026-12-18T13:30:36.430234+00:00"
 }
