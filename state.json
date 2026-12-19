@@ -234,7 +234,7 @@
    "first_seen": "2026-12-19T03:00:40+09:00",
    "flag": 12,
    "id": "pre1h:88956:2026-12-19",
-   "last_seen": "2026-12-19T17:50:26+09:00",
+   "last_seen": "2026-12-19T18:00:41+09:00",
    "last_stricter_date": "2021-05-22",
    "latitude": 27.6767,
    "local_rank": null,
@@ -1192,8 +1192,8 @@
    "years_since": 4
   }
  },
- "last_run": "2026-12-19T17:50:26+09:00",
- "runs": 13070,
+ "last_run": "2026-12-19T18:00:41+09:00",
+ "runs": 13071,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -1213,33 +1213,33 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 19 Dec 2026 08:40:49 GMT",
-   "last_success": "2026-12-19T17:50:27+09:00",
-   "source_time": "2026-12-19T17:20"
+   "last_modified": "Sat, 19 Dec 2026 08:50:47 GMT",
+   "last_success": "2026-12-19T18:00:42+09:00",
+   "source_time": "2026-12-19T17:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 19 Dec 2026 08:40:46 GMT",
-   "last_success": "2026-12-19T17:50:28+09:00",
-   "source_time": "2026-12-19T17:20"
+   "last_modified": "Sat, 19 Dec 2026 08:50:44 GMT",
+   "last_success": "2026-12-19T18:00:44+09:00",
+   "source_time": "2026-12-19T17:30"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 19 Dec 2026 08:40:47 GMT",
+   "last_modified": "Sat, 19 Dec 2026 08:50:45 GMT",
    "last_success": "2026-12-19T17:30:39+09:00",
    "source_time": "2026-12-19T17:00"
   },
   "snc00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 19 Dec 2026 07:52:17 GMT"
+   "last_modified": "Sat, 19 Dec 2026 08:52:05 GMT"
   },
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 19 Dec 2026 07:52:43 GMT"
+   "last_modified": "Sat, 19 Dec 2026 08:52:30 GMT"
   }
  }
 }
