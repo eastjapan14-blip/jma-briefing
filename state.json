@@ -234,7 +234,7 @@
    "first_seen": "2026-12-19T03:00:40+09:00",
    "flag": 12,
    "id": "pre1h:88956:2026-12-19",
-   "last_seen": "2026-12-19T14:10:28+09:00",
+   "last_seen": "2026-12-19T14:20:24+09:00",
    "last_stricter_date": "2021-05-22",
    "latitude": 27.6767,
    "local_rank": null,
@@ -1192,8 +1192,8 @@
    "years_since": 4
   }
  },
- "last_run": "2026-12-19T14:10:28+09:00",
- "runs": 13047,
+ "last_run": "2026-12-19T14:20:24+09:00",
+ "runs": 13048,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
