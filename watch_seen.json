@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"大雨・落雷・突風": {
-"沖縄本島": "2026-12-19T20:50:27.638273+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261217020144_0_VPCJ50_016000.xml": "2026-12-17T02:10:48.436981+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261217021938_0_VPFJ50_012000.xml": "2026-12-17T02:30:34.754537+00:00",
