@@ -1,0 +1,2412 @@
+{
+ "elements": {
+  "年平均気温の低い方から(℃)": {
+   "entries": [
+    {
+     "date": "1984",
+     "mark": "",
+     "rank": 1,
+     "value": 22.3
+    },
+    {
+     "date": "1982",
+     "mark": "",
+     "rank": 2,
+     "value": 22.5
+    },
+    {
+     "date": "1996",
+     "mark": "",
+     "rank": 3,
+     "value": 22.6
+    },
+    {
+     "date": "1981",
+     "mark": "",
+     "rank": 4,
+     "value": 22.6
+    },
+    {
+     "date": "1976",
+     "mark": "",
+     "rank": 5,
+     "value": 22.6
+    },
+    {
+     "date": "1975",
+     "mark": "",
+     "rank": 6,
+     "value": 22.6
+    },
+    {
+     "date": "1970",
+     "mark": "",
+     "rank": 7,
+     "value": 22.6
+    },
+    {
+     "date": "1986",
+     "mark": "",
+     "rank": 8,
+     "value": 22.7
+    },
+    {
+     "date": "1971",
+     "mark": "",
+     "rank": 9,
+     "value": 22.7
+    },
+    {
+     "date": "2012",
+     "mark": "",
+     "rank": 10,
+     "value": 22.8
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "年平均気温の高い方から(℃)": {
+   "entries": [
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 1,
+     "value": 24.3
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 2,
+     "value": 24.2
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 3,
+     "value": 24.2
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 4,
+     "value": 24.1
+    },
+    {
+     "date": "1998",
+     "mark": "",
+     "rank": 5,
+     "value": 24.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 6,
+     "value": 23.9
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 7,
+     "value": 23.9
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 8,
+     "value": 23.9
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 9,
+     "value": 23.9
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 10,
+     "value": 23.8
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "年間日照時間の多い方から(時間)": {
+   "entries": [
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 1,
+     "value": 2268.9
+    },
+    {
+     "date": "1971",
+     "mark": "",
+     "rank": 2,
+     "value": 2268.6
+    },
+    {
+     "date": "1972",
+     "mark": "",
+     "rank": 3,
+     "value": 2245.2
+    },
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 4,
+     "value": 2228.1
+    },
+    {
+     "date": "1991",
+     "mark": "",
+     "rank": 5,
+     "value": 2223.1
+    },
+    {
+     "date": "1974",
+     "mark": "",
+     "rank": 6,
+     "value": 2213.3
+    },
+    {
+     "date": "2015",
+     "mark": "",
+     "rank": 7,
+     "value": 2212.7
+    },
+    {
+     "date": "1983",
+     "mark": "",
+     "rank": 8,
+     "value": 2191.3
+    },
+    {
+     "date": "1985",
+     "mark": "",
+     "rank": 9,
+     "value": 2184.9
+    },
+    {
+     "date": "1975",
+     "mark": "",
+     "rank": 10,
+     "value": 2178.5
+    }
+   ],
+   "period": "1970年2026年"
+  },
+  "年間日照時間の少ない方から(時間)": {
+   "entries": [
+    {
+     "date": "1988",
+     "mark": "",
+     "rank": 1,
+     "value": 1804.7
+    },
+    {
+     "date": "2007",
+     "mark": "",
+     "rank": 2,
+     "value": 1831.1
+    },
+    {
+     "date": "1999",
+     "mark": "",
+     "rank": 3,
+     "value": 1874.7
+    },
+    {
+     "date": "1979",
+     "mark": "",
+     "rank": 4,
+     "value": 1885.8
+    },
+    {
+     "date": "2000",
+     "mark": "",
+     "rank": 5,
+     "value": 1932.6
+    },
+    {
+     "date": "2013",
+     "mark": "",
+     "rank": 6,
+     "value": 1952.5
+    },
+    {
+     "date": "2009",
+     "mark": "",
+     "rank": 7,
+     "value": 1959.6
+    },
+    {
+     "date": "2001",
+     "mark": "",
+     "rank": 8,
+     "value": 1963.0
+    },
+    {
+     "date": "2008",
+     "mark": "",
+     "rank": 9,
+     "value": 1966.5
+    },
+    {
+     "date": "2003",
+     "mark": "",
+     "rank": 10,
+     "value": 1974.3
+    }
+   ],
+   "period": "1970年2026年"
+  },
+  "年降水量の多い方から(mm)": {
+   "entries": [
+    {
+     "date": "1989",
+     "mark": "",
+     "rank": 1,
+     "value": 1875.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 2,
+     "value": 1841.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 3,
+     "value": 1816.0
+    },
+    {
+     "date": "1997",
+     "mark": "",
+     "rank": 4,
+     "value": 1799.5
+    },
+    {
+     "date": "2005",
+     "mark": "",
+     "rank": 5,
+     "value": 1751.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 6,
+     "value": 1698.5
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 7,
+     "value": 1657.5
+    },
+    {
+     "date": "1999",
+     "mark": "",
+     "rank": 8,
+     "value": 1600.0
+    },
+    {
+     "date": "2000",
+     "mark": "",
+     "rank": 9,
+     "value": 1592.0
+    },
+    {
+     "date": "1988",
+     "mark": "",
+     "rank": 10,
+     "value": 1541.5
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "年降水量の少ない方から(mm)": {
+   "entries": [
+    {
+     "date": "1971",
+     "mark": "",
+     "rank": 1,
+     "value": 753.5
+    },
+    {
+     "date": "1990",
+     "mark": "",
+     "rank": 2,
+     "value": 764.0
+    },
+    {
+     "date": "1993",
+     "mark": "",
+     "rank": 3,
+     "value": 887.5
+    },
+    {
+     "date": "1985",
+     "mark": "",
+     "rank": 4,
+     "value": 924.5
+    },
+    {
+     "date": "2004",
+     "mark": "",
+     "rank": 5,
+     "value": 934.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 6,
+     "value": 936.0
+    },
+    {
+     "date": "2011",
+     "mark": "",
+     "rank": 7,
+     "value": 942.0
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 8,
+     "value": 1021.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 9,
+     "value": 1034.0
+    },
+    {
+     "date": "1980",
+     "mark": "",
+     "rank": 10,
+     "value": 1037.5
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日平均気温0℃未満寒候年間日数(日)": {
+   "entries": [
+    {
+     "date": "2026",
+     "mark": "",
+     "rank": 1,
+     "value": 0.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 2,
+     "value": 0.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 3,
+     "value": 0.0
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 4,
+     "value": 0.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 5,
+     "value": 0.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 6,
+     "value": 0.0
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 7,
+     "value": 0.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 8,
+     "value": 0.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 9,
+     "value": 0.0
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 10,
+     "value": 0.0
+    }
+   ],
+   "period": "1969寒候年2026寒候年"
+  },
+  "日平均気温25℃以上年間日数(日)": {
+   "entries": [
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 1,
+     "value": 192.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 2,
+     "value": 185.0
+    },
+    {
+     "date": "1998",
+     "mark": "",
+     "rank": 3,
+     "value": 184.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 4,
+     "value": 182.0
+    },
+    {
+     "date": "2004",
+     "mark": "",
+     "rank": 5,
+     "value": 182.0
+    },
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 6,
+     "value": 180.0
+    },
+    {
+     "date": "2015",
+     "mark": "",
+     "rank": 7,
+     "value": 178.0
+    },
+    {
+     "date": "2000",
+     "mark": "",
+     "rank": 8,
+     "value": 176.0
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 9,
+     "value": 175.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 10,
+     "value": 170.0
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日最低気温0℃未満寒候年間日数(日)": {
+   "entries": [
+    {
+     "date": "2026",
+     "mark": "",
+     "rank": 1,
+     "value": 0.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 2,
+     "value": 0.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 3,
+     "value": 0.0
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 4,
+     "value": 0.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 5,
+     "value": 0.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 6,
+     "value": 0.0
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 7,
+     "value": 0.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 8,
+     "value": 0.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 9,
+     "value": 0.0
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 10,
+     "value": 0.0
+    }
+   ],
+   "period": "1969寒候年2026寒候年"
+  },
+  "日最低気温25℃以上年間日数(日)": {
+   "entries": [
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 1,
+     "value": 141.0
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 2,
+     "value": 135.0
+    },
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 3,
+     "value": 131.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 4,
+     "value": 131.0
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 5,
+     "value": 122.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 6,
+     "value": 120.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 7,
+     "value": 119.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 8,
+     "value": 117.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 9,
+     "value": 116.0
+    },
+    {
+     "date": "1991",
+     "mark": "",
+     "rank": 10,
+     "value": 114.0
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日最低気温の低い方から(℃)": {
+   "entries": [
+    {
+     "date": "1969-02-08",
+     "mark": "",
+     "rank": 1,
+     "value": 7.8
+    },
+    {
+     "date": "1980-02-11",
+     "mark": "",
+     "rank": 2,
+     "value": 8.9
+    },
+    {
+     "date": "1971-01-25",
+     "mark": "",
+     "rank": 3,
+     "value": 8.9
+    },
+    {
+     "date": "1969-02-07",
+     "mark": "",
+     "rank": 4,
+     "value": 9.0
+    },
+    {
+     "date": "1981-03-01",
+     "mark": "",
+     "rank": 5,
+     "value": 9.2
+    },
+    {
+     "date": "1970-02-13",
+     "mark": "",
+     "rank": 6,
+     "value": 9.3
+    },
+    {
+     "date": "1984-02-17",
+     "mark": "",
+     "rank": 7,
+     "value": 9.4
+    },
+    {
+     "date": "1996-02-04",
+     "mark": "",
+     "rank": 8,
+     "value": 9.6
+    },
+    {
+     "date": "1975-02-25",
+     "mark": "",
+     "rank": 9,
+     "value": 9.6
+    },
+    {
+     "date": "1971-01-08",
+     "mark": "",
+     "rank": 10,
+     "value": 9.6
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最低気温の高い方から(℃)": {
+   "entries": [
+    {
+     "date": "2026-08-03",
+     "mark": "",
+     "rank": 1,
+     "value": 28.9
+    },
+    {
+     "date": "2020-09-03",
+     "mark": "",
+     "rank": 2,
+     "value": 28.9
+    },
+    {
+     "date": "1995-09-16",
+     "mark": "",
+     "rank": 3,
+     "value": 28.8
+    },
+    {
+     "date": "2026-08-24",
+     "mark": "",
+     "rank": 4,
+     "value": 28.7
+    },
+    {
+     "date": "2024-07-31",
+     "mark": "",
+     "rank": 5,
+     "value": 28.7
+    },
+    {
+     "date": "1997-08-15",
+     "mark": "",
+     "rank": 6,
+     "value": 28.7
+    },
+    {
+     "date": "1997-08-13",
+     "mark": "",
+     "rank": 7,
+     "value": 28.7
+    },
+    {
+     "date": "1995-09-15",
+     "mark": "",
+     "rank": 8,
+     "value": 28.7
+    },
+    {
+     "date": "1995-08-24",
+     "mark": "",
+     "rank": 9,
+     "value": 28.7
+    },
+    {
+     "date": "2026-09-05",
+     "mark": "",
+     "rank": 10,
+     "value": 28.6
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最低海面気圧(hPa)": {
+   "entries": [
+    {
+     "date": "1983-11-07",
+     "mark": "",
+     "rank": 1,
+     "value": 932.5
+    },
+    {
+     "date": "1986-09-28",
+     "mark": "",
+     "rank": 2,
+     "value": 954.6
+    },
+    {
+     "date": "1976-07-01",
+     "mark": "",
+     "rank": 3,
+     "value": 958.5
+    },
+    {
+     "date": "2004-06-30",
+     "mark": "",
+     "rank": 4,
+     "value": 959.3
+    },
+    {
+     "date": "2004-07-01",
+     "mark": "",
+     "rank": 5,
+     "value": 959.4
+    },
+    {
+     "date": "2019-10-24",
+     "mark": "",
+     "rank": 6,
+     "value": 962.5
+    },
+    {
+     "date": "2006-09-23",
+     "mark": "",
+     "rank": 7,
+     "value": 962.9
+    },
+    {
+     "date": "1982-09-02",
+     "mark": "",
+     "rank": 8,
+     "value": 965.2
+    },
+    {
+     "date": "2017-09-01",
+     "mark": "",
+     "rank": 9,
+     "value": 965.6
+    },
+    {
+     "date": "1997-09-18",
+     "mark": "",
+     "rank": 10,
+     "value": 965.7
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最大10分間降水量(mm)": {
+   "entries": [
+    {
+     "date": "2021-11-08",
+     "mark": "",
+     "rank": 1,
+     "value": 25.5
+    },
+    {
+     "date": "1989-12-23",
+     "mark": "",
+     "rank": 2,
+     "value": 25.5
+    },
+    {
+     "date": "2019-12-14",
+     "mark": "",
+     "rank": 3,
+     "value": 23.5
+    },
+    {
+     "date": "2017-11-02",
+     "mark": "",
+     "rank": 4,
+     "value": 23.0
+    },
+    {
+     "date": "2021-06-15",
+     "mark": "",
+     "rank": 5,
+     "value": 21.0
+    },
+    {
+     "date": "2015-09-19",
+     "mark": "",
+     "rank": 6,
+     "value": 21.0
+    },
+    {
+     "date": "1992-05-24",
+     "mark": "",
+     "rank": 7,
+     "value": 21.0
+    },
+    {
+     "date": "2005-11-29",
+     "mark": "",
+     "rank": 8,
+     "value": 20.5
+    },
+    {
+     "date": "1997-12-09",
+     "mark": "",
+     "rank": 9,
+     "value": 20.0
+    },
+    {
+     "date": "1989-04-04",
+     "mark": "",
+     "rank": 10,
+     "value": 20.0
+    }
+   ],
+   "period": "1970/12026/12"
+  },
+  "日最大1時間降水量(mm)": {
+   "entries": [
+    {
+     "date": "2015-09-19",
+     "mark": "",
+     "rank": 1,
+     "value": 79.0
+    },
+    {
+     "date": "1970-09-25",
+     "mark": "",
+     "rank": 2,
+     "value": 78.0
+    },
+    {
+     "date": "1996-08-21",
+     "mark": "",
+     "rank": 3,
+     "value": 77.0
+    },
+    {
+     "date": "1989-12-23",
+     "mark": "",
+     "rank": 4,
+     "value": 72.0
+    },
+    {
+     "date": "1980-11-06",
+     "mark": "",
+     "rank": 5,
+     "value": 65.5
+    },
+    {
+     "date": "1989-09-30",
+     "mark": "",
+     "rank": 6,
+     "value": 63.5
+    },
+    {
+     "date": "1989-04-05",
+     "mark": "",
+     "rank": 7,
+     "value": 62.5
+    },
+    {
+     "date": "2000-07-19",
+     "mark": "",
+     "rank": 8,
+     "value": 61.0
+    },
+    {
+     "date": "1994-07-23",
+     "mark": "",
+     "rank": 9,
+     "value": 60.5
+    },
+    {
+     "date": "1989-04-04",
+     "mark": "",
+     "rank": 10,
+     "value": 53.5
+    }
+   ],
+   "period": "1970/12026/12"
+  },
+  "日最大瞬間風速・風向(m/s)": {
+   "entries": [
+    {
+     "date": "1986-09-28",
+     "mark": "",
+     "rank": 1,
+     "value": 59.7
+    },
+    {
+     "date": "2006-09-22",
+     "mark": "",
+     "rank": 2,
+     "value": 58.8
+    },
+    {
+     "date": "1983-11-07",
+     "mark": "",
+     "rank": 3,
+     "value": 58.6
+    },
+    {
+     "date": "2003-09-29",
+     "mark": "",
+     "rank": 4,
+     "value": 55.6
+    },
+    {
+     "date": "1997-06-13",
+     "mark": "",
+     "rank": 5,
+     "value": 55.1
+    },
+    {
+     "date": "2006-09-23",
+     "mark": "",
+     "rank": 6,
+     "value": 54.0
+    },
+    {
+     "date": "1997-10-22",
+     "mark": "",
+     "rank": 7,
+     "value": 53.9
+    },
+    {
+     "date": "2019-10-24",
+     "mark": "",
+     "rank": 8,
+     "value": 52.7
+    },
+    {
+     "date": "2022-08-29",
+     "mark": "",
+     "rank": 9,
+     "value": 48.4
+    },
+    {
+     "date": "2006-10-15",
+     "mark": "",
+     "rank": 10,
+     "value": 48.2
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最大風速・風向(m/s)": {
+   "entries": [
+    {
+     "date": "1997-10-22",
+     "mark": "",
+     "rank": 1,
+     "value": 31.8
+    },
+    {
+     "date": "2006-09-23",
+     "mark": "",
+     "rank": 2,
+     "value": 31.5
+    },
+    {
+     "date": "2022-08-29",
+     "mark": "",
+     "rank": 3,
+     "value": 31.1
+    },
+    {
+     "date": "2003-09-29",
+     "mark": "",
+     "rank": 4,
+     "value": 31.0
+    },
+    {
+     "date": "1997-06-13",
+     "mark": "",
+     "rank": 5,
+     "value": 30.2
+    },
+    {
+     "date": "2010-09-24",
+     "mark": "",
+     "rank": 6,
+     "value": 29.3
+    },
+    {
+     "date": "1984-10-30",
+     "mark": "",
+     "rank": 7,
+     "value": 28.9
+    },
+    {
+     "date": "1986-09-28",
+     "mark": "",
+     "rank": 8,
+     "value": 28.7
+    },
+    {
+     "date": "1972-09-23",
+     "mark": "",
+     "rank": 9,
+     "value": 28.7
+    },
+    {
+     "date": "1972-07-14",
+     "mark": "",
+     "rank": 10,
+     "value": 28.0
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最小相対湿度(%)": {
+   "entries": [
+    {
+     "date": "2019-04-04",
+     "mark": "",
+     "rank": 1,
+     "value": 29.0
+    },
+    {
+     "date": "1997-01-09",
+     "mark": "",
+     "rank": 2,
+     "value": 29.0
+    },
+    {
+     "date": "1998-03-18",
+     "mark": "",
+     "rank": 3,
+     "value": 30.0
+    },
+    {
+     "date": "1986-03-04",
+     "mark": "",
+     "rank": 4,
+     "value": 30.0
+    },
+    {
+     "date": "2015-03-26",
+     "mark": "",
+     "rank": 5,
+     "value": 31.0
+    },
+    {
+     "date": "1997-02-12",
+     "mark": "",
+     "rank": 6,
+     "value": 31.0
+    },
+    {
+     "date": "2019-01-04",
+     "mark": "",
+     "rank": 7,
+     "value": 32.0
+    },
+    {
+     "date": "2011-03-06",
+     "mark": "",
+     "rank": 8,
+     "value": 32.0
+    },
+    {
+     "date": "2014-04-13",
+     "mark": "",
+     "rank": 9,
+     "value": 33.0
+    },
+    {
+     "date": "2002-02-27",
+     "mark": "",
+     "rank": 10,
+     "value": 33.0
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最高気温0℃未満寒候年間日数(日)": {
+   "entries": [
+    {
+     "date": "2026",
+     "mark": "",
+     "rank": 1,
+     "value": 0.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 2,
+     "value": 0.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 3,
+     "value": 0.0
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 4,
+     "value": 0.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 5,
+     "value": 0.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 6,
+     "value": 0.0
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 7,
+     "value": 0.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 8,
+     "value": 0.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 9,
+     "value": 0.0
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 10,
+     "value": 0.0
+    }
+   ],
+   "period": "1969寒候年2026寒候年"
+  },
+  "日最高気温25℃以上年間日数(日)": {
+   "entries": [
+    {
+     "date": "2015",
+     "mark": "",
+     "rank": 1,
+     "value": 246.0
+    },
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 2,
+     "value": 237.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 3,
+     "value": 234.0
+    },
+    {
+     "date": "1998",
+     "mark": "",
+     "rank": 4,
+     "value": 232.0
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 5,
+     "value": 231.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 6,
+     "value": 229.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 7,
+     "value": 226.0
+    },
+    {
+     "date": "2004",
+     "mark": "",
+     "rank": 8,
+     "value": 218.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 9,
+     "value": 217.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 10,
+     "value": 216.0
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日最高気温30℃以上年間日数(日)": {
+   "entries": [
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 1,
+     "value": 123.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 2,
+     "value": 112.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 3,
+     "value": 107.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 4,
+     "value": 105.0
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 5,
+     "value": 102.0
+    },
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 6,
+     "value": 100.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 7,
+     "value": 100.0
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 8,
+     "value": 95.0
+    },
+    {
+     "date": "2010",
+     "mark": "",
+     "rank": 9,
+     "value": 84.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 10,
+     "value": 82.0
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日最高気温35℃以上年間日数(日)": {
+   "entries": [
+    {
+     "date": "2026",
+     "mark": "]",
+     "rank": 1,
+     "value": 0.0
+    },
+    {
+     "date": "2025",
+     "mark": "",
+     "rank": 2,
+     "value": 0.0
+    },
+    {
+     "date": "2024",
+     "mark": "",
+     "rank": 3,
+     "value": 0.0
+    },
+    {
+     "date": "2023",
+     "mark": "",
+     "rank": 4,
+     "value": 0.0
+    },
+    {
+     "date": "2022",
+     "mark": "",
+     "rank": 5,
+     "value": 0.0
+    },
+    {
+     "date": "2021",
+     "mark": "",
+     "rank": 6,
+     "value": 0.0
+    },
+    {
+     "date": "2020",
+     "mark": "",
+     "rank": 7,
+     "value": 0.0
+    },
+    {
+     "date": "2019",
+     "mark": "",
+     "rank": 8,
+     "value": 0.0
+    },
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 9,
+     "value": 0.0
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 10,
+     "value": 0.0
+    }
+   ],
+   "period": "1968年2026年"
+  },
+  "日最高気温の低い方から(℃)": {
+   "entries": [
+    {
+     "date": "1996-02-03",
+     "mark": "",
+     "rank": 1,
+     "value": 14.3
+    },
+    {
+     "date": "1997-02-23",
+     "mark": "",
+     "rank": 2,
+     "value": 14.7
+    },
+    {
+     "date": "1975-02-23",
+     "mark": "",
+     "rank": 3,
+     "value": 14.8
+    },
+    {
+     "date": "1984-02-08",
+     "mark": "",
+     "rank": 4,
+     "value": 15.0
+    },
+    {
+     "date": "1982-01-30",
+     "mark": "",
+     "rank": 5,
+     "value": 15.0
+    },
+    {
+     "date": "1977-02-06",
+     "mark": "",
+     "rank": 6,
+     "value": 15.1
+    },
+    {
+     "date": "1981-02-27",
+     "mark": "",
+     "rank": 7,
+     "value": 15.5
+    },
+    {
+     "date": "1971-02-06",
+     "mark": "",
+     "rank": 8,
+     "value": 15.5
+    },
+    {
+     "date": "1996-02-11",
+     "mark": "",
+     "rank": 9,
+     "value": 15.6
+    },
+    {
+     "date": "1995-12-27",
+     "mark": "",
+     "rank": 10,
+     "value": 15.6
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日最高気温の高い方から(℃)": {
+   "entries": [
+    {
+     "date": "2026-07-27",
+     "mark": "",
+     "rank": 1,
+     "value": 34.4
+    },
+    {
+     "date": "2026-08-01",
+     "mark": "",
+     "rank": 2,
+     "value": 34.2
+    },
+    {
+     "date": "2024-07-14",
+     "mark": "",
+     "rank": 3,
+     "value": 34.1
+    },
+    {
+     "date": "2006-07-30",
+     "mark": "",
+     "rank": 4,
+     "value": 34.1
+    },
+    {
+     "date": "2026-07-31",
+     "mark": "",
+     "rank": 5,
+     "value": 33.9
+    },
+    {
+     "date": "2024-07-21",
+     "mark": "",
+     "rank": 6,
+     "value": 33.8
+    },
+    {
+     "date": "2024-07-18",
+     "mark": "",
+     "rank": 7,
+     "value": 33.8
+    },
+    {
+     "date": "1991-07-29",
+     "mark": "",
+     "rank": 8,
+     "value": 33.8
+    },
+    {
+     "date": "2024-07-13",
+     "mark": "",
+     "rank": 9,
+     "value": 33.7
+    },
+    {
+     "date": "2015-08-02",
+     "mark": "",
+     "rank": 10,
+     "value": 33.7
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "日降水量(mm)": {
+   "entries": [
+    {
+     "date": "1997-11-07",
+     "mark": "",
+     "rank": 1,
+     "value": 348.0
+    },
+    {
+     "date": "2015-09-19",
+     "mark": "",
+     "rank": 2,
+     "value": 217.5
+    },
+    {
+     "date": "1989-09-30",
+     "mark": "",
+     "rank": 3,
+     "value": 206.0
+    },
+    {
+     "date": "1998-08-26",
+     "mark": "",
+     "rank": 4,
+     "value": 205.5
+    },
+    {
+     "date": "1997-04-22",
+     "mark": "",
+     "rank": 5,
+     "value": 200.0
+    },
+    {
+     "date": "1970-09-25",
+     "mark": "",
+     "rank": 6,
+     "value": 190.0
+    },
+    {
+     "date": "2005-06-05",
+     "mark": "",
+     "rank": 7,
+     "value": 183.5
+    },
+    {
+     "date": "1997-09-18",
+     "mark": "",
+     "rank": 8,
+     "value": 182.5
+    },
+    {
+     "date": "1980-11-06",
+     "mark": "",
+     "rank": 9,
+     "value": 158.5
+    },
+    {
+     "date": "1972-10-29",
+     "mark": "",
+     "rank": 10,
+     "value": 156.5
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "月平均気温の低い方から(℃)": {
+   "entries": [
+    {
+     "date": "1984-02",
+     "mark": "",
+     "rank": 1,
+     "value": 16.0
+    },
+    {
+     "date": "1986-02",
+     "mark": "",
+     "rank": 2,
+     "value": 16.1
+    },
+    {
+     "date": "1977-02",
+     "mark": "",
+     "rank": 3,
+     "value": 16.3
+    },
+    {
+     "date": "1974-01",
+     "mark": "",
+     "rank": 4,
+     "value": 16.4
+    },
+    {
+     "date": "1982-02",
+     "mark": "",
+     "rank": 5,
+     "value": 16.7
+    },
+    {
+     "date": "1971-02",
+     "mark": "",
+     "rank": 6,
+     "value": 16.7
+    },
+    {
+     "date": "1971-01",
+     "mark": "",
+     "rank": 7,
+     "value": 16.7
+    },
+    {
+     "date": "1996-02",
+     "mark": "",
+     "rank": 8,
+     "value": 16.8
+    },
+    {
+     "date": "1995-02",
+     "mark": "",
+     "rank": 9,
+     "value": 16.8
+    },
+    {
+     "date": "2015-02",
+     "mark": "",
+     "rank": 10,
+     "value": 16.9
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "月平均気温の高い方から(℃)": {
+   "entries": [
+    {
+     "date": "2024-07",
+     "mark": "",
+     "rank": 1,
+     "value": 29.2
+    },
+    {
+     "date": "2020-09",
+     "mark": "",
+     "rank": 2,
+     "value": 28.8
+    },
+    {
+     "date": "2020-08",
+     "mark": "",
+     "rank": 3,
+     "value": 28.8
+    },
+    {
+     "date": "2020-07",
+     "mark": "",
+     "rank": 4,
+     "value": 28.8
+    },
+    {
+     "date": "1991-07",
+     "mark": "",
+     "rank": 5,
+     "value": 28.8
+    },
+    {
+     "date": "2025-09",
+     "mark": "",
+     "rank": 6,
+     "value": 28.7
+    },
+    {
+     "date": "2017-08",
+     "mark": "",
+     "rank": 7,
+     "value": 28.7
+    },
+    {
+     "date": "1995-08",
+     "mark": "",
+     "rank": 8,
+     "value": 28.7
+    },
+    {
+     "date": "2026-09",
+     "mark": "",
+     "rank": 9,
+     "value": 28.6
+    },
+    {
+     "date": "2026-07",
+     "mark": "",
+     "rank": 10,
+     "value": 28.6
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "月最大24時間降水量(mm)": {
+   "entries": [
+    {
+     "date": "1997-11-07",
+     "mark": "",
+     "rank": 1,
+     "value": 348.0
+    },
+    {
+     "date": "1989-10-01",
+     "mark": "",
+     "rank": 2,
+     "value": 298.5
+    },
+    {
+     "date": "1989-09-30",
+     "mark": "",
+     "rank": 3,
+     "value": 298.5
+    },
+    {
+     "date": "2015-09-19",
+     "mark": "",
+     "rank": 4,
+     "value": 289.5
+    },
+    {
+     "date": "2017-09-01",
+     "mark": "",
+     "rank": 5,
+     "value": 262.0
+    },
+    {
+     "date": "2017-08-31",
+     "mark": "",
+     "rank": 6,
+     "value": 244.5
+    },
+    {
+     "date": "1998-08-26",
+     "mark": "",
+     "rank": 7,
+     "value": 206.5
+    },
+    {
+     "date": "1997-04-22",
+     "mark": "",
+     "rank": 8,
+     "value": 201.5
+    },
+    {
+     "date": "1970-09-25",
+     "mark": "",
+     "rank": 9,
+     "value": 201.0
+    },
+    {
+     "date": "1997-09-18",
+     "mark": "",
+     "rank": 10,
+     "value": 192.0
+    }
+   ],
+   "period": "1970/62026/12"
+  },
+  "月最深積雪の大きい方から(cm)": {
+   "entries": [
+    {
+     "date": "2019-03",
+     "mark": "",
+     "rank": 1,
+     "value": null
+    },
+    {
+     "date": "2019-02",
+     "mark": "",
+     "rank": 2,
+     "value": null
+    },
+    {
+     "date": "2019-01",
+     "mark": "",
+     "rank": 3,
+     "value": null
+    },
+    {
+     "date": "2018-12",
+     "mark": "",
+     "rank": 4,
+     "value": null
+    },
+    {
+     "date": "2018-11",
+     "mark": "",
+     "rank": 5,
+     "value": null
+    },
+    {
+     "date": "2018-10",
+     "mark": "",
+     "rank": 6,
+     "value": null
+    },
+    {
+     "date": "2018-09",
+     "mark": "",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "date": "2018-08",
+     "mark": "",
+     "rank": 8,
+     "value": null
+    },
+    {
+     "date": "2018-07",
+     "mark": "",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "date": "2018-06",
+     "mark": "",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "1970/12019/3"
+  },
+  "月最深積雪の小さい方から(cm)": {
+   "entries": [
+    {
+     "date": "2019-03",
+     "mark": "",
+     "rank": 1,
+     "value": null
+    },
+    {
+     "date": "2019-02",
+     "mark": "",
+     "rank": 2,
+     "value": null
+    },
+    {
+     "date": "2019-01",
+     "mark": "",
+     "rank": 3,
+     "value": null
+    },
+    {
+     "date": "2018-12",
+     "mark": "",
+     "rank": 4,
+     "value": null
+    },
+    {
+     "date": "2018-11",
+     "mark": "",
+     "rank": 5,
+     "value": null
+    },
+    {
+     "date": "2018-10",
+     "mark": "",
+     "rank": 6,
+     "value": null
+    },
+    {
+     "date": "2018-09",
+     "mark": "",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "date": "2018-08",
+     "mark": "",
+     "rank": 8,
+     "value": null
+    },
+    {
+     "date": "2018-07",
+     "mark": "",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "date": "2018-06",
+     "mark": "",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "1970/12019/3"
+  },
+  "月間日照時間の多い方から(時間)": {
+   "entries": [
+    {
+     "date": "1991-07",
+     "mark": "",
+     "rank": 1,
+     "value": 327.1
+    },
+    {
+     "date": "1974-07",
+     "mark": "",
+     "rank": 2,
+     "value": 301.0
+    },
+    {
+     "date": "1991-06",
+     "mark": "",
+     "rank": 3,
+     "value": 295.2
+    },
+    {
+     "date": "2006-07",
+     "mark": "",
+     "rank": 4,
+     "value": 294.4
+    },
+    {
+     "date": "1986-07",
+     "mark": "",
+     "rank": 5,
+     "value": 291.6
+    },
+    {
+     "date": "1975-07",
+     "mark": "",
+     "rank": 6,
+     "value": 291.2
+    },
+    {
+     "date": "1995-07",
+     "mark": "",
+     "rank": 7,
+     "value": 289.4
+    },
+    {
+     "date": "1983-07",
+     "mark": "",
+     "rank": 8,
+     "value": 285.8
+    },
+    {
+     "date": "1996-07",
+     "mark": "",
+     "rank": 9,
+     "value": 284.9
+    },
+    {
+     "date": "1980-07",
+     "mark": "",
+     "rank": 10,
+     "value": 284.8
+    }
+   ],
+   "period": "1970/82026/12"
+  },
+  "月間日照時間の少ない方から(時間)": {
+   "entries": [
+    {
+     "date": "1996-05",
+     "mark": "",
+     "rank": 1,
+     "value": 66.4
+    },
+    {
+     "date": "2021-01",
+     "mark": "",
+     "rank": 2,
+     "value": 71.0
+    },
+    {
+     "date": "2020-12",
+     "mark": "",
+     "rank": 3,
+     "value": 71.7
+    },
+    {
+     "date": "1982-12",
+     "mark": "",
+     "rank": 4,
+     "value": 77.0
+    },
+    {
+     "date": "1977-11",
+     "mark": "",
+     "rank": 5,
+     "value": 79.7
+    },
+    {
+     "date": "1999-12",
+     "mark": "",
+     "rank": 6,
+     "value": 79.8
+    },
+    {
+     "date": "1976-11",
+     "mark": "",
+     "rank": 7,
+     "value": 81.4
+    },
+    {
+     "date": "2008-12",
+     "mark": "",
+     "rank": 8,
+     "value": 82.7
+    },
+    {
+     "date": "1978-12",
+     "mark": "",
+     "rank": 9,
+     "value": 87.0
+    },
+    {
+     "date": "1971-12",
+     "mark": "",
+     "rank": 10,
+     "value": 87.7
+    }
+   ],
+   "period": "1970/82026/12"
+  },
+  "月降水量の多い方から(mm)": {
+   "entries": [
+    {
+     "date": "1997-11",
+     "mark": "",
+     "rank": 1,
+     "value": 603.5
+    },
+    {
+     "date": "1998-08",
+     "mark": "",
+     "rank": 2,
+     "value": 408.5
+    },
+    {
+     "date": "1975-05",
+     "mark": "",
+     "rank": 3,
+     "value": 406.0
+    },
+    {
+     "date": "2019-10",
+     "mark": "",
+     "rank": 4,
+     "value": 405.0
+    },
+    {
+     "date": "1979-05",
+     "mark": "",
+     "rank": 5,
+     "value": 395.5
+    },
+    {
+     "date": "1969-11",
+     "mark": "",
+     "rank": 6,
+     "value": 392.0
+    },
+    {
+     "date": "1989-10",
+     "mark": "",
+     "rank": 7,
+     "value": 388.0
+    },
+    {
+     "date": "1987-06",
+     "mark": "",
+     "rank": 8,
+     "value": 388.0
+    },
+    {
+     "date": "1982-12",
+     "mark": "",
+     "rank": 9,
+     "value": 373.0
+    },
+    {
+     "date": "2015-08",
+     "mark": "",
+     "rank": 10,
+     "value": 368.0
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "月降水量の少ない方から(mm)": {
+   "entries": [
+    {
+     "date": "1987-07",
+     "mark": "",
+     "rank": 1,
+     "value": 1.0
+    },
+    {
+     "date": "2002-02",
+     "mark": "",
+     "rank": 2,
+     "value": 2.0
+    },
+    {
+     "date": "2013-03",
+     "mark": "",
+     "rank": 3,
+     "value": 4.0
+    },
+    {
+     "date": "1990-07",
+     "mark": "",
+     "rank": 4,
+     "value": 4.0
+    },
+    {
+     "date": "1990-06",
+     "mark": "",
+     "rank": 5,
+     "value": 4.0
+    },
+    {
+     "date": "2011-06",
+     "mark": "",
+     "rank": 6,
+     "value": 6.0
+    },
+    {
+     "date": "2013-07",
+     "mark": "",
+     "rank": 7,
+     "value": 6.5
+    },
+    {
+     "date": "1991-07",
+     "mark": "",
+     "rank": 8,
+     "value": 6.5
+    },
+    {
+     "date": "1991-03",
+     "mark": "",
+     "rank": 9,
+     "value": 8.0
+    },
+    {
+     "date": "1975-04",
+     "mark": "",
+     "rank": 10,
+     "value": 8.5
+    }
+   ],
+   "period": "1968/82026/12"
+  },
+  "降雪の深さ寒候年合計(cm)": {
+   "entries": [
+    {
+     "date": "2018",
+     "mark": "",
+     "rank": 1,
+     "value": null
+    },
+    {
+     "date": "2017",
+     "mark": "",
+     "rank": 2,
+     "value": null
+    },
+    {
+     "date": "2016",
+     "mark": "",
+     "rank": 3,
+     "value": null
+    },
+    {
+     "date": "2015",
+     "mark": "",
+     "rank": 4,
+     "value": null
+    },
+    {
+     "date": "2014",
+     "mark": "",
+     "rank": 5,
+     "value": null
+    },
+    {
+     "date": "2013",
+     "mark": "",
+     "rank": 6,
+     "value": null
+    },
+    {
+     "date": "2012",
+     "mark": "",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "date": "2011",
+     "mark": "",
+     "rank": 8,
+     "value": null
+    },
+    {
+     "date": "2010",
+     "mark": "",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "date": "2009",
+     "mark": "",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "1970寒候年2019寒候年"
+  },
+  "降雪の深さ日合計(cm)": {
+   "entries": [
+    {
+     "date": "2019-03-31",
+     "mark": "",
+     "rank": 1,
+     "value": null
+    },
+    {
+     "date": "2019-03-30",
+     "mark": "",
+     "rank": 2,
+     "value": null
+    },
+    {
+     "date": "2019-03-29",
+     "mark": "",
+     "rank": 3,
+     "value": null
+    },
+    {
+     "date": "2019-03-28",
+     "mark": "",
+     "rank": 4,
+     "value": null
+    },
+    {
+     "date": "2019-03-27",
+     "mark": "",
+     "rank": 5,
+     "value": null
+    },
+    {
+     "date": "2019-03-26",
+     "mark": "",
+     "rank": 6,
+     "value": null
+    },
+    {
+     "date": "2019-03-25",
+     "mark": "",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "date": "2019-03-24",
+     "mark": "",
+     "rank": 8,
+     "value": null
+    },
+    {
+     "date": "2019-03-23",
+     "mark": "",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "date": "2019-03-22",
+     "mark": "",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "1970/12019/3"
+  },
+  "降雪の深さ月合計(cm)": {
+   "entries": [
+    {
+     "date": "2019-03",
+     "mark": "",
+     "rank": 1,
+     "value": null
+    },
+    {
+     "date": "2019-02",
+     "mark": "",
+     "rank": 2,
+     "value": null
+    },
+    {
+     "date": "2019-01",
+     "mark": "",
+     "rank": 3,
+     "value": null
+    },
+    {
+     "date": "2018-12",
+     "mark": "",
+     "rank": 4,
+     "value": null
+    },
+    {
+     "date": "2018-11",
+     "mark": "",
+     "rank": 5,
+     "value": null
+    },
+    {
+     "date": "2018-10",
+     "mark": "",
+     "rank": 6,
+     "value": null
+    },
+    {
+     "date": "2018-09",
+     "mark": "",
+     "rank": 7,
+     "value": null
+    },
+    {
+     "date": "2018-08",
+     "mark": "",
+     "rank": 8,
+     "value": null
+    },
+    {
+     "date": "2018-07",
+     "mark": "",
+     "rank": 9,
+     "value": null
+    },
+    {
+     "date": "2018-06",
+     "mark": "",
+     "rank": 10,
+     "value": null
+    }
+   ],
+   "period": "1970/12019/3"
+  }
+ },
+ "fetched_at": "2026-12-20T13:10:42+09:00",
+ "station": "父島（東京都）",
+ "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47971&year=&month=&day=&view="
+}
