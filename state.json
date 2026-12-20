@@ -686,7 +686,7 @@
    "first_seen": "2026-12-20T15:20:29+09:00",
    "flag": 12,
    "id": "snow24h:48331:2026-12-20",
-   "last_seen": "2026-12-21T07:20:27+09:00",
+   "last_seen": "2026-12-21T07:30:36+09:00",
    "last_stricter_date": null,
    "latitude": 36.3417,
    "local_rank": null,
@@ -740,7 +740,7 @@
    "first_seen": "2026-12-21T01:20:26+09:00",
    "flag": 12,
    "id": "snow24h:48331:2026-12-21",
-   "last_seen": "2026-12-21T07:20:27+09:00",
+   "last_seen": "2026-12-21T07:30:36+09:00",
    "last_stricter_date": null,
    "latitude": 36.3417,
    "local_rank": null,
@@ -780,7 +780,7 @@
    "tags": [
     "MONTHLY_1ST"
    ],
-   "time": "06:00",
+   "time": "07:00",
    "top3": [],
    "unit": "cm",
    "value": 34.0,
@@ -794,7 +794,7 @@
    "first_seen": "2026-12-20T12:00:50+09:00",
    "flag": 12,
    "id": "tmax:44301:2026-12-20",
-   "last_seen": "2026-12-21T07:20:27+09:00",
+   "last_seen": "2026-12-21T07:30:36+09:00",
    "last_stricter_date": "2026-08-01",
    "latitude": 27.0917,
    "local_rank": null,
@@ -880,8 +880,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-21T07:20:27+09:00",
- "runs": 13302,
+ "last_run": "2026-12-21T07:30:36+09:00",
+ "runs": 13303,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -901,23 +901,23 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 20 Dec 2026 22:00:55 GMT",
-   "last_success": "2026-12-21T07:10:37+09:00",
-   "source_time": "2026-12-21T06:40"
+   "last_modified": "Sun, 20 Dec 2026 22:20:48 GMT",
+   "last_success": "2026-12-21T07:30:37+09:00",
+   "source_time": "2026-12-21T07:00"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 20 Dec 2026 22:00:50 GMT",
-   "last_success": "2026-12-21T07:10:38+09:00",
-   "source_time": "2026-12-21T06:40"
+   "last_modified": "Sun, 20 Dec 2026 22:20:43 GMT",
+   "last_success": "2026-12-21T07:30:38+09:00",
+   "source_time": "2026-12-21T07:00"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sun, 20 Dec 2026 22:00:51 GMT",
-   "last_success": "2026-12-21T06:30:40+09:00",
-   "source_time": "2026-12-21T06:00"
+   "last_modified": "Sun, 20 Dec 2026 22:20:44 GMT",
+   "last_success": "2026-12-21T07:30:40+09:00",
+   "source_time": "2026-12-21T07:00"
   },
   "snc00": {
    "etag": "",
