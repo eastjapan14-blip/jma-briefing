@@ -1,10 +1,15 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"強い寒気": {
+"北陸": "2026-12-23T06:50:32.578566+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261220065613_0_VPFJ50_420000.xml": "2026-12-20T07:00:43.970718+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261220071230_0_VPCJ50_130000.xml": "2026-12-20T07:20:27.723808+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261222043330_0_VPZK50_010000.xml": "2026-12-22T04:40:30.206304+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261222043330_0_VPZK50_010000.xml": "2026-12-22T04:40:30.206304+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261223064021_0_VPCJ50_150000.xml": "2026-12-23T06:50:32.578566+00:00"
 }
 }
