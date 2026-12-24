@@ -10,12 +10,23 @@
 "topic": "大雪",
 "updated": "2026-12-24T07:05:49Z",
 "url": "https://www.data.jma.go.jp/developer/xml/data/20261224070550_0_VPCJ50_370000.xml"
+},
+"https://www.data.jma.go.jp/developer/xml/data/20261224072429_0_VPFJ50_410000.xml": {
+"author": "佐賀地方気象台",
+"content": "【佐賀県気象解説情報（大雪）】佐賀県では、２６日午後から２７日頃にかけて大雪に注意してください。特に２７日頃は山地を中心に警報級の大雪となる可能性があります。",
+"held": "2026-12-24T07:30:35.570726+00:00",
+"tier": "B",
+"title": "府県気象情報",
+"topic": "大雪",
+"updated": "2026-12-24T07:24:29Z",
+"url": "https://www.data.jma.go.jp/developer/xml/data/20261224072429_0_VPFJ50_410000.xml"
 }
 },
 "topics": {
 "大雪": {
 "中国": "2026-12-24T07:10:27.040710+00:00",
 "九州北部": "2026-12-24T07:00:56.183562+00:00",
+"佐賀": "2026-12-24T07:30:35.570726+00:00",
 "四国": "2026-12-24T07:10:27.040710+00:00",
 "近畿": "2026-12-24T06:50:26.984287+00:00"
 },
@@ -47,6 +58,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261224070032_0_VPCJ50_340000.xml": "2026-12-24T07:10:27.040710+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224070550_0_VPCJ50_370000.xml": "2026-12-24T07:10:27.040710+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224070740_0_VPCJ50_040000.xml": "2026-12-24T07:10:27.040710+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261224071810_0_VPCJ50_150000.xml": "2026-12-24T07:20:26.783172+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261224071810_0_VPCJ50_150000.xml": "2026-12-24T07:20:26.783172+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261224072429_0_VPFJ50_410000.xml": "2026-12-24T07:30:35.570726+00:00"
 }
 }
