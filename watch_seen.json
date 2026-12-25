@@ -1,11 +1,7 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {
-"大雪・高波": {
-"近畿": "2026-12-25T02:50:29.230381+00:00"
-}
-},
+"topics": {},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261223064021_0_VPCJ50_150000.xml": "2026-12-23T06:50:32.578566+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261223065719_0_VPCJ50_400000.xml": "2026-12-23T07:00:45.564231+00:00",
