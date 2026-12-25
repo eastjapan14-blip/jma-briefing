@@ -394,8 +394,8 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-26T05:30:39+09:00",
- "runs": 14032,
+ "last_run": "2026-12-26T05:40:28+09:00",
+ "runs": 14033,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -415,21 +415,21 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 25 Dec 2026 20:20:44 GMT",
-   "last_success": "2026-12-26T05:30:39+09:00",
-   "source_time": "2026-12-26T05:00"
+   "last_modified": "Fri, 25 Dec 2026 20:30:46 GMT",
+   "last_success": "2026-12-26T05:40:28+09:00",
+   "source_time": "2026-12-26T05:10"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 25 Dec 2026 20:20:42 GMT",
-   "last_success": "2026-12-26T05:30:40+09:00",
-   "source_time": "2026-12-26T05:00"
+   "last_modified": "Fri, 25 Dec 2026 20:30:44 GMT",
+   "last_success": "2026-12-26T05:40:29+09:00",
+   "source_time": "2026-12-26T05:10"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 25 Dec 2026 20:20:42 GMT",
+   "last_modified": "Fri, 25 Dec 2026 20:30:45 GMT",
    "last_success": "2026-12-26T05:30:42+09:00",
    "source_time": "2026-12-26T05:00"
   },
