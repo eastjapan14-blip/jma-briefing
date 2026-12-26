@@ -26,7 +26,6 @@
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261223072929_0_VPFJ50_430000.xml": "2026-12-23T07:30:38.506580+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261223073006_0_VPFJ50_420000.xml": "2026-12-23T07:40:28.047728+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261223073410_0_VPFJ50_410000.xml": "2026-12-23T07:40:28.047728+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261223073823_0_VPFJ50_350000.xml": "2026-12-23T07:40:28.047728+00:00",
@@ -110,6 +109,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261226071343_0_VPCJ50_400000.xml": "2026-12-26T07:20:28.929210+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226071412_0_VPFJ50_014100.xml": "2026-12-26T07:20:28.929210+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226072031_0_VPCJ50_230000.xml": "2026-12-26T07:30:37.391758+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261226073838_0_VPZJ50_010000.xml": "2026-12-26T07:40:27.422265+00:00",
 "https://www.youtube.com/watch?v=EBmgeYEiMPE": "2026-12-25T07:00:56.141611+00:00"
 }
 }
