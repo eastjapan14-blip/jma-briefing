@@ -2,6 +2,9 @@
 "bodies": {},
 "pending": {},
 "topics": {
+"大雪・高波・落雷": {
+"中国": "2026-12-26T02:10:44.298019+00:00"
+},
 "暴風雪・高波・大雪": {
 "釧路・根室": "2026-12-26T02:00:43.297608+00:00"
 }
@@ -83,6 +86,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261225212539_0_VPFJ50_013000.xml": "2026-12-25T21:30:54.211858+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261225212754_0_VPCJ50_150000.xml": "2026-12-25T21:30:54.211858+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226015212_0_VPFJ50_014100.xml": "2026-12-26T02:00:43.297608+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261226020041_0_VPCJ50_340000.xml": "2026-12-26T02:10:44.298019+00:00",
 "https://www.youtube.com/watch?v=EBmgeYEiMPE": "2026-12-25T07:00:56.141611+00:00"
 }
 }
