@@ -17,6 +17,7 @@
 "近畿": "2026-12-26T06:40:43.450628+00:00"
 },
 "暴風雪・高波・大雪": {
+"網走・北見・紋別": "2026-12-26T08:10:31.634277+00:00",
 "釧路・根室": "2026-12-26T07:20:28.929210+00:00"
 },
 "高波・大雪・落雷": {
@@ -27,8 +28,6 @@
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261223073943_0_VPFJ50_440000.xml": "2026-12-23T07:50:34.365277+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261223074154_0_VPFJ50_400000.xml": "2026-12-23T07:50:34.365277+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224051405_0_VPZK50_010000.xml": "2026-12-24T05:20:28.769591+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224064338_0_VPCJ50_270000.xml": "2026-12-24T06:50:26.984287+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224065336_0_VPCJ50_400000.xml": "2026-12-24T07:00:56.183562+00:00",
@@ -109,6 +108,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261226072031_0_VPCJ50_230000.xml": "2026-12-26T07:30:37.391758+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226073838_0_VPZJ50_010000.xml": "2026-12-26T07:40:27.422265+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226074107_0_VPCJ50_130000.xml": "2026-12-26T07:50:27.883481+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261226075129_0_VPFJ50_013000.xml": "2026-12-26T08:10:31.634277+00:00",
 "https://www.youtube.com/watch?v=EBmgeYEiMPE": "2026-12-25T07:00:56.141611+00:00"
 }
 }
