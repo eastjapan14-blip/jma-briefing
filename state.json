@@ -205,6 +205,60 @@
    "value": 41.0,
    "years_since": 5
   },
+  "preday:69021:2026-12-26": {
+   "date": "2026-12-26",
+   "elevation": 19,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-12-26T17:20:26+09:00",
+   "flag": 12,
+   "id": "preday:69021:2026-12-26",
+   "last_seen": "2026-12-26T17:20:26+09:00",
+   "last_stricter_date": null,
+   "latitude": 35.5233,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 133.5667,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "preday",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "西伯郡大山町",
+   "name": "塩津",
+   "notifiable": true,
+   "notified_at": "2026-12-26T17:20:26+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "鳥取県",
+   "pref_full": "鳥取県",
+   "prev": null,
+   "prev_monthly": {
+    "date": "2004-12-04",
+    "value": 63.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "69021",
+   "stats_period": null,
+   "stats_start": 1977,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST"
+   ],
+   "time": null,
+   "top3": [],
+   "unit": "mm",
+   "value": 69.5,
+   "years_since": null
+  },
   "snow24h:21031:2026-12-26": {
    "date": "2026-12-26",
    "elevation": 33,
@@ -213,7 +267,7 @@
    "first_seen": "2026-12-26T15:30:35+09:00",
    "flag": 13,
    "id": "snow24h:21031:2026-12-26",
-   "last_seen": "2026-12-26T17:10:35+09:00",
+   "last_seen": "2026-12-26T17:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 42.815,
    "local_rank": null,
@@ -257,7 +311,7 @@
     "ALL_TIME_1ST",
     "MONTHLY_1ST"
    ],
-   "time": "16:00",
+   "time": "17:00",
    "top3": [],
    "unit": "cm",
    "value": 46.0,
@@ -379,7 +433,7 @@
    "first_seen": "2026-12-26T14:20:27+09:00",
    "flag": 12,
    "id": "snow24h:68022:2026-12-26",
-   "last_seen": "2026-12-26T17:10:35+09:00",
+   "last_seen": "2026-12-26T17:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 36.2033,
    "local_rank": null,
@@ -419,10 +473,10 @@
    "tags": [
     "MONTHLY_1ST"
    ],
-   "time": "16:00",
+   "time": "17:00",
    "top3": [],
    "unit": "cm",
-   "value": 38.0,
+   "value": 39.0,
    "years_since": null
   },
   "snowdepth:18038:2026-12-26": {
@@ -433,7 +487,7 @@
    "first_seen": "2026-12-26T14:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18038:2026-12-26",
-   "last_seen": "2026-12-26T17:10:35+09:00",
+   "last_seen": "2026-12-26T17:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 44.0233,
    "local_rank": null,
@@ -488,7 +542,7 @@
    "first_seen": "2026-12-26T13:20:26+09:00",
    "flag": 12,
    "id": "snowdepth:18174:2026-12-26",
-   "last_seen": "2026-12-26T17:10:35+09:00",
+   "last_seen": "2026-12-26T17:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 43.5767,
    "local_rank": null,
@@ -543,7 +597,7 @@
    "first_seen": "2026-12-26T08:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18256:2026-12-26",
-   "last_seen": "2026-12-26T17:10:35+09:00",
+   "last_seen": "2026-12-26T17:20:26+09:00",
    "last_stricter_date": null,
    "latitude": 43.3817,
    "local_rank": null,
@@ -684,42 +738,42 @@
    "years_since": 0
   }
  },
- "last_run": "2026-12-26T17:10:35+09:00",
- "runs": 14104,
+ "last_run": "2026-12-26T17:20:26+09:00",
+ "runs": 14105,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 06:49:36 GMT",
-   "last_success": "2026-12-26T16:20:29+09:00",
-   "source_time": "2026-12-26T15:00"
+   "last_modified": "Sat, 26 Dec 2026 07:49:49 GMT",
+   "last_success": "2026-12-26T17:20:28+09:00",
+   "source_time": "2026-12-26T16:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 06:49:35 GMT",
-   "last_success": "2026-12-26T16:20:27+09:00",
-   "source_time": "2026-12-26T15:00"
+   "last_modified": "Sat, 26 Dec 2026 07:49:48 GMT",
+   "last_success": "2026-12-26T17:20:27+09:00",
+   "source_time": "2026-12-26T16:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 08:00:44 GMT",
-   "last_success": "2026-12-26T17:10:35+09:00",
-   "source_time": "2026-12-26T16:40"
+   "last_modified": "Sat, 26 Dec 2026 08:10:46 GMT",
+   "last_success": "2026-12-26T17:20:30+09:00",
+   "source_time": "2026-12-26T16:50"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 08:00:42 GMT",
-   "last_success": "2026-12-26T17:10:36+09:00",
-   "source_time": "2026-12-26T16:40"
+   "last_modified": "Sat, 26 Dec 2026 08:10:44 GMT",
+   "last_success": "2026-12-26T17:20:31+09:00",
+   "source_time": "2026-12-26T16:50"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 08:00:42 GMT",
+   "last_modified": "Sat, 26 Dec 2026 08:10:44 GMT",
    "last_success": "2026-12-26T16:30:49+09:00",
    "source_time": "2026-12-26T16:00"
   },
