@@ -40,7 +40,6 @@
   }
  },
  "confirm_checked": {
-  "2026-12-19": true,
   "2026-12-20": true,
   "2026-12-21": true
  },
@@ -138,99 +137,6 @@
    "value": 17.0,
    "years_since": 1
   },
-  "pre1h:88956:2026-12-19": {
-   "date": "2026-12-19",
-   "elevation": 41,
-   "enrich_pending": false,
-   "enriched_at": "2026-12-19T03:00:52+09:00",
-   "first_seen": "2026-12-19T03:00:40+09:00",
-   "flag": 12,
-   "id": "pre1h:88956:2026-12-19",
-   "last_seen": "2026-12-20T23:50:27+09:00",
-   "last_stricter_date": "2021-05-22",
-   "latitude": 27.6767,
-   "local_rank": null,
-   "local_tie": false,
-   "longitude": 128.9733,
-   "margin_abs": null,
-   "margin_pct": null,
-   "metric": "pre1h",
-   "monthly_last_stricter_date": null,
-   "monthly_rank": 1,
-   "monthly_tie": false,
-   "monthly_top3": [
-    [
-     1,
-     38.0,
-     "2015-12-02"
-    ],
-    [
-     2,
-     37.5,
-     "2023-12-30"
-    ],
-    [
-     3,
-     36.0,
-     "1999-12-01"
-    ]
-   ],
-   "monthly_years_since": null,
-   "muni": "大島郡伊仙町",
-   "name": "伊仙",
-   "notifiable": true,
-   "notified_at": "2026-12-19T03:00:40+09:00",
-   "notified_severity": "B",
-   "notify_count": 1,
-   "pref": "鹿児島県",
-   "pref_full": "鹿児島県",
-   "prev": {
-    "date": "2015-07-25",
-    "value": 114.5
-   },
-   "prev_monthly": {
-    "date": "2015-12-02",
-    "value": 38.0
-   },
-   "quality": "NORMAL",
-   "record_age_years": null,
-   "remark": "",
-   "severity": "B",
-   "short_stats": false,
-   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=88&block_no=1139&year=&month=&day=&view=",
-   "sources": [
-    "csv",
-    "rank_update"
-   ],
-   "station": "88956",
-   "stats_period": "1977/22026/12",
-   "stats_start": 1977,
-   "status": "CONFIRMED",
-   "tags": [
-    "MONTHLY_1ST"
-   ],
-   "time": "02:35",
-   "top3": [
-    [
-     1,
-     114.5,
-     "2015-07-25"
-    ],
-    [
-     2,
-     88.5,
-     "2014-06-16"
-    ],
-    [
-     3,
-     86.0,
-     "2015-06-29"
-    ]
-   ],
-   "unit": "mm",
-   "value": 41.0,
-   "years_since": 5
-  },
   "preday:69021:2026-12-26": {
    "date": "2026-12-26",
    "elevation": 19,
@@ -239,7 +145,7 @@
    "first_seen": "2026-12-26T17:20:26+09:00",
    "flag": 12,
    "id": "preday:69021:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2021-07-07",
    "latitude": 35.5233,
    "local_rank": null,
@@ -271,7 +177,7 @@
    "monthly_years_since": null,
    "muni": "西伯郡大山町",
    "name": "塩津",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T17:20:26+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -285,7 +191,7 @@
     "date": "2004-12-04",
     "value": 63.0
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -612,7 +518,7 @@
    "first_seen": "2026-12-26T14:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18038:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 44.0233,
    "local_rank": null,
@@ -625,7 +531,7 @@
    "monthly_tie": false,
    "muni": "目梨郡羅臼町",
    "name": "羅臼",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T14:20:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -636,7 +542,7 @@
     "date": "2005-12-13",
     "value": 57.0
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -722,7 +628,7 @@
    "first_seen": "2026-12-26T08:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18256:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 43.3817,
    "local_rank": null,
@@ -735,7 +641,7 @@
    "monthly_tie": false,
    "muni": "野付郡別海町",
    "name": "別海",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T14:20:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -746,7 +652,7 @@
     "date": "2016-12-23",
     "value": 51.0
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "タイ記録",
    "severity": "B",
@@ -870,7 +776,7 @@
    "first_seen": "2026-12-26T20:20:29+09:00",
    "flag": 12,
    "id": "tmin:11001:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2019-02-08",
    "latitude": 45.52,
    "local_rank": null,
@@ -902,7 +808,7 @@
    "monthly_years_since": null,
    "muni": "稚内市",
    "name": "宗谷岬",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -916,7 +822,7 @@
     "date": "2012-12-24",
     "value": -11.8
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -964,7 +870,7 @@
    "first_seen": "2026-12-26T18:50:27+09:00",
    "flag": 12,
    "id": "tmin:11046:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 45.305,
    "local_rank": 10,
@@ -996,7 +902,7 @@
    "monthly_years_since": null,
    "muni": "礼文郡礼文町",
    "name": "礼文",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1010,7 +916,7 @@
     "date": "2012-12-27",
     "value": -13.4
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "タイ記録",
    "severity": "B",
@@ -1059,7 +965,7 @@
    "first_seen": "2026-12-26T19:50:29+09:00",
    "flag": 12,
    "id": "tmin:11091:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 45.2417,
    "local_rank": null,
@@ -1091,7 +997,7 @@
    "monthly_years_since": null,
    "muni": "利尻郡利尻富士町",
    "name": "本泊",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1105,7 +1011,7 @@
     "date": "2012-12-27",
     "value": -12.9
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1153,7 +1059,7 @@
    "first_seen": "2026-12-26T19:40:28+09:00",
    "flag": 12,
    "id": "tmin:11151:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2021-02-03",
    "latitude": 45.1783,
    "local_rank": null,
@@ -1185,7 +1091,7 @@
    "monthly_years_since": null,
    "muni": "利尻郡利尻町",
    "name": "沓形",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1199,7 +1105,7 @@
     "date": "1987-12-31",
     "value": -12.3
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "タイ記録",
    "severity": "B",
@@ -1247,7 +1153,7 @@
    "first_seen": "2026-12-26T23:50:27+09:00",
    "flag": 12,
    "id": "tmin:21276:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": null,
    "latitude": 42.59,
    "local_rank": null,
@@ -1260,7 +1166,7 @@
    "monthly_tie": false,
    "muni": "勇払郡むかわ町",
    "name": "鵡川",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1271,7 +1177,7 @@
     "date": "2012-12-24",
     "value": -22.8
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1302,7 +1208,7 @@
    "first_seen": "2026-12-26T21:30:39+09:00",
    "flag": 12,
    "id": "tmin:23166:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2026-01-21",
    "latitude": 42.0667,
    "local_rank": null,
@@ -1334,7 +1240,7 @@
    "monthly_years_since": null,
    "muni": "茅部郡森町",
    "name": "森",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T23:50:27+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1348,7 +1254,7 @@
     "date": "2021-12-31",
     "value": -14.5
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1396,7 +1302,7 @@
    "first_seen": "2026-12-26T22:20:29+09:00",
    "flag": 12,
    "id": "tmin:33776:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2021-01-09",
    "latitude": 39.14,
    "local_rank": null,
@@ -1428,7 +1334,7 @@
    "monthly_years_since": null,
    "muni": "奥州市",
    "name": "若柳",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T22:20:29+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1442,7 +1348,7 @@
     "date": "1983-12-31",
     "value": -12.5
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1489,7 +1395,7 @@
    "first_seen": "2026-12-26T21:20:26+09:00",
    "flag": 12,
    "id": "tmin:54816:2026-12-26",
-   "last_seen": "2026-12-26T23:50:27+09:00",
+   "last_seen": "2026-12-27T00:00:43+09:00",
    "last_stricter_date": "2020-02-07",
    "latitude": 36.9333,
    "local_rank": null,
@@ -1521,7 +1427,7 @@
    "monthly_years_since": null,
    "muni": "妙高市",
    "name": "関山",
-   "notifiable": true,
+   "notifiable": false,
    "notified_at": "2026-12-26T21:20:26+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -1535,7 +1441,7 @@
     "date": "2012-12-27",
     "value": -7.1
    },
-   "quality": "NORMAL",
+   "quality": "CAUTION",
    "record_age_years": null,
    "remark": "",
    "severity": "B",
@@ -1575,8 +1481,8 @@
    "years_since": 6
   }
  },
- "last_run": "2026-12-26T23:50:27+09:00",
- "runs": 14145,
+ "last_run": "2026-12-27T00:00:43+09:00",
+ "runs": 14146,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -1596,33 +1502,33 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 14:40:46 GMT",
-   "last_success": "2026-12-26T23:50:28+09:00",
-   "source_time": "2026-12-26T23:20"
+   "last_modified": "Sat, 26 Dec 2026 14:50:49 GMT",
+   "last_success": "2026-12-27T00:00:43+09:00",
+   "source_time": "2026-12-26T23:30"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 14:40:44 GMT",
-   "last_success": "2026-12-26T23:50:29+09:00",
-   "source_time": "2026-12-26T23:20"
+   "last_modified": "Sat, 26 Dec 2026 14:50:45 GMT",
+   "last_success": "2026-12-27T00:00:45+09:00",
+   "source_time": "2026-12-26T23:30"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 14:40:44 GMT",
+   "last_modified": "Sat, 26 Dec 2026 15:00:46 GMT",
    "last_success": "2026-12-26T23:30:41+09:00",
    "source_time": "2026-12-26T23:00"
   },
   "snc00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 13:51:27 GMT"
+   "last_modified": "Sat, 26 Dec 2026 14:51:22 GMT"
   },
   "snd24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 13:51:51 GMT"
+   "last_modified": "Sat, 26 Dec 2026 14:51:47 GMT"
   }
  }
 }
