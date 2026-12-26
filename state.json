@@ -52,16 +52,18 @@
     "20146",
     "20276",
     "20341",
+    "20441",
     "20551",
     "20556",
     "20606",
     "20631",
     "21111",
+    "21171",
     "23166"
    ],
    "metric": "tmin",
-   "notified_at": "2026-12-27T05:40:28+09:00",
-   "notified_members": 17,
+   "notified_at": "2026-12-27T06:20:38+09:00",
+   "notified_members": 19,
    "pref": "北海道"
   },
   "tmin:岩手県:2026-12-27": {
@@ -184,7 +186,7 @@
    "first_seen": "2026-12-26T17:20:26+09:00",
    "flag": 12,
    "id": "preday:69021:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-07-07",
    "latitude": 35.5233,
    "local_rank": null,
@@ -332,7 +334,7 @@
    "first_seen": "2026-12-26T15:30:35+09:00",
    "flag": 13,
    "id": "snow24h:21031:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 42.815,
    "local_rank": null,
@@ -499,7 +501,7 @@
    "first_seen": "2026-12-26T14:20:27+09:00",
    "flag": 13,
    "id": "snow24h:68022:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 36.2033,
    "local_rank": null,
@@ -557,7 +559,7 @@
    "first_seen": "2026-12-27T01:20:29+09:00",
    "flag": 13,
    "id": "snow24h:68022:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 36.2033,
    "local_rank": null,
@@ -615,7 +617,7 @@
    "first_seen": "2026-12-27T05:20:27+09:00",
    "flag": 12,
    "id": "snow24h:82182:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 33.5817,
    "local_rank": null,
@@ -669,7 +671,7 @@
    "first_seen": "2026-12-26T14:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18038:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 44.0233,
    "local_rank": null,
@@ -779,7 +781,7 @@
    "first_seen": "2026-12-26T08:20:27+09:00",
    "flag": 12,
    "id": "snowdepth:18256:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 43.3817,
    "local_rank": null,
@@ -927,7 +929,7 @@
    "first_seen": "2026-12-26T20:20:29+09:00",
    "flag": 12,
    "id": "tmin:11001:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2019-02-08",
    "latitude": 45.52,
    "local_rank": null,
@@ -1021,7 +1023,7 @@
    "first_seen": "2026-12-26T18:50:27+09:00",
    "flag": 12,
    "id": "tmin:11046:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 45.305,
    "local_rank": 10,
@@ -1116,7 +1118,7 @@
    "first_seen": "2026-12-26T19:50:29+09:00",
    "flag": 12,
    "id": "tmin:11091:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 45.2417,
    "local_rank": null,
@@ -1210,7 +1212,7 @@
    "first_seen": "2026-12-26T19:40:28+09:00",
    "flag": 12,
    "id": "tmin:11151:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-02-03",
    "latitude": 45.1783,
    "local_rank": null,
@@ -1300,12 +1302,12 @@
    "date": "2026-12-27",
    "elevation": 27,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:20:53+09:00",
    "first_seen": "2026-12-27T05:10:29+09:00",
    "flag": 12,
    "id": "tmin:14206:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2023-01-30",
    "latitude": 42.9267,
    "local_rank": null,
    "local_tie": false,
@@ -1313,17 +1315,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
-   "monthly_tie": false,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
+   "monthly_tie": true,
+   "monthly_top3": [
+    [
+     1,
+     -22.0,
+     "2002-12-27"
+    ],
+    [
+     2,
+     -21.5,
+     "2004-12-30"
+    ],
+    [
+     3,
+     -21.5,
+     "1985-12-15"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "恵庭市",
    "name": "恵庭島松",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 石狩地方",
-   "prev": null,
+   "prev": {
+    "date": "1996-02-02",
+    "value": -26.9
+   },
    "prev_monthly": {
     "date": "2002-12-27",
     "value": -22.0
@@ -1333,12 +1357,13 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=14&block_no=0035&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "14206",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -1346,21 +1371,37 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "04:42",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -26.9,
+     "1996-02-02"
+    ],
+    [
+     2,
+     -26.8,
+     "1990-01-24"
+    ],
+    [
+     3,
+     -26.6,
+     "2001-01-14"
+    ]
+   ],
    "unit": "℃",
    "value": -22.0,
-   "years_since": null
+   "years_since": 3
   },
   "tmin:17596:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 322,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:20:56+09:00",
    "first_seen": "2026-12-27T05:10:29+09:00",
    "flag": 12,
    "id": "tmin:17596:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2019-02-09",
    "latitude": 43.7417,
    "local_rank": null,
    "local_tie": false,
@@ -1368,17 +1409,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -22.1,
+     "2012-12-28"
+    ],
+    [
+     2,
+     -21.7,
+     "2010-12-16"
+    ],
+    [
+     3,
+     -21.6,
+     "2002-12-28"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "北見市",
    "name": "留辺蘂",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 網走・北見・紋別地方",
-   "prev": null,
+   "prev": {
+    "date": "1985-01-24",
+    "value": -28.7
+   },
    "prev_monthly": {
     "date": "2012-12-28",
     "value": -22.1
@@ -1388,12 +1451,13 @@
    "remark": "",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=17&block_no=0077&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "17596",
-   "stats_period": null,
+   "stats_period": "1978/102026/12",
    "stats_start": 1978,
    "status": "PROVISIONAL",
    "tags": [
@@ -1401,21 +1465,37 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "05:32",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -28.7,
+     "1985-01-24"
+    ],
+    [
+     2,
+     -27.9,
+     "1985-01-25"
+    ],
+    [
+     3,
+     -26.9,
+     "1982-02-05"
+    ]
+   ],
    "unit": "℃",
    "value": -24.1,
-   "years_since": null
+   "years_since": 7
   },
   "tmin:18171:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 50,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:20:59+09:00",
    "first_seen": "2026-12-27T05:00:42+09:00",
    "flag": 12,
    "id": "tmin:18171:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "1986-01-25",
    "latitude": 43.5433,
    "local_rank": null,
    "local_tie": false,
@@ -1423,17 +1503,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -22.2,
+     "2012-12-25"
+    ],
+    [
+     2,
+     -21.2,
+     "2004-12-29"
+    ],
+    [
+     3,
+     -21.1,
+     "2002-12-31"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "標津郡中標津町",
    "name": "中標津",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 根室地方",
-   "prev": null,
+   "prev": {
+    "date": "1978-02-25",
+    "value": -32.9
+   },
    "prev_monthly": {
     "date": "2012-12-25",
     "value": -22.2
@@ -1443,12 +1545,13 @@
    "remark": "",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=18&block_no=0086&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "18171",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -1456,10 +1559,26 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "04:31",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -32.9,
+     "1978-02-25"
+    ],
+    [
+     2,
+     -30.7,
+     "1978-02-17"
+    ],
+    [
+     3,
+     -30.0,
+     "1978-02-24"
+    ]
+   ],
    "unit": "℃",
    "value": -22.7,
-   "years_since": null
+   "years_since": 40
   },
   "tmin:19051:2026-12-27": {
    "date": "2026-12-27",
@@ -1469,7 +1588,7 @@
    "first_seen": "2026-12-27T04:10:30+09:00",
    "flag": 12,
    "id": "tmin:19051:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-02-04",
    "latitude": 43.51,
    "local_rank": null,
@@ -1502,7 +1621,7 @@
    "muni": "川上郡弟子屈町",
    "name": "弟子屈",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -1559,12 +1678,12 @@
    "date": "2026-12-27",
    "elevation": 21,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:02+09:00",
    "first_seen": "2026-12-27T05:20:27+09:00",
    "flag": 12,
    "id": "tmin:19151:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2021-01-10",
    "latitude": 43.2917,
    "local_rank": null,
    "local_tie": false,
@@ -1572,17 +1691,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -26.0,
+     "2002-12-31"
+    ],
+    [
+     2,
+     -25.1,
+     "2012-12-28"
+    ],
+    [
+     3,
+     -24.6,
+     "2004-12-29"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "川上郡標茶町",
    "name": "標茶",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 釧路地方",
-   "prev": null,
+   "prev": {
+    "date": "2000-01-27",
+    "value": -29.5
+   },
    "prev_monthly": {
     "date": "2002-12-31",
     "value": -26.0
@@ -1592,12 +1733,13 @@
    "remark": "",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=19&block_no=0093&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "19151",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -1605,21 +1747,37 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "05:02",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -29.5,
+     "2000-01-27"
+    ],
+    [
+     2,
+     -29.4,
+     "1996-02-01"
+    ],
+    [
+     3,
+     -29.4,
+     "1978-02-01"
+    ]
+   ],
    "unit": "℃",
    "value": -26.6,
-   "years_since": null
+   "years_since": 5
   },
   "tmin:19191:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 39,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:05+09:00",
    "first_seen": "2026-12-27T04:40:27+09:00",
    "flag": 12,
    "id": "tmin:19191:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2000-01-27",
    "latitude": 43.2317,
    "local_rank": null,
    "local_tie": false,
@@ -1627,17 +1785,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -22.5,
+     "2012-12-27"
+    ],
+    [
+     2,
+     -21.3,
+     "2002-12-31"
+    ],
+    [
+     3,
+     -21.1,
+     "2012-12-28"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "阿寒郡鶴居村",
    "name": "鶴居",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 釧路地方",
-   "prev": null,
+   "prev": {
+    "date": "1985-01-25",
+    "value": -27.2
+   },
    "prev_monthly": {
     "date": "2012-12-27",
     "value": -22.5
@@ -1647,34 +1827,51 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=19&block_no=1186&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "19191",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "05:37",
-   "top3": [],
+   "time": "05:43",
+   "top3": [
+    [
+     1,
+     -27.2,
+     "1985-01-25"
+    ],
+    [
+     2,
+     -26.9,
+     "1996-02-01"
+    ],
+    [
+     3,
+     -26.9,
+     "1978-02-17"
+    ]
+   ],
    "unit": "℃",
-   "value": -23.0,
-   "years_since": null
+   "value": -23.5,
+   "years_since": 26
   },
   "tmin:19311:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 2,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:08+09:00",
    "first_seen": "2026-12-27T04:50:27+09:00",
    "flag": 12,
    "id": "tmin:19311:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2019-02-09",
    "latitude": 43.12,
    "local_rank": null,
    "local_tie": false,
@@ -1682,17 +1879,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -18.0,
+     "2012-12-25"
+    ],
+    [
+     2,
+     -17.8,
+     "2002-12-31"
+    ],
+    [
+     3,
+     -17.5,
+     "2002-12-30"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "厚岸郡浜中町",
    "name": "榊町",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 釧路地方",
-   "prev": null,
+   "prev": {
+    "date": "1978-02-24",
+    "value": -26.0
+   },
    "prev_monthly": {
     "date": "2012-12-25",
     "value": -18.0
@@ -1702,12 +1921,13 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=19&block_no=1195&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "19311",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -1715,21 +1935,37 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "05:11",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -26.0,
+     "1978-02-24"
+    ],
+    [
+     2,
+     -25.5,
+     "2019-02-09"
+    ],
+    [
+     3,
+     -25.3,
+     "1978-01-30"
+    ]
+   ],
    "unit": "℃",
    "value": -18.5,
-   "years_since": null
+   "years_since": 7
   },
   "tmin:19416:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 10,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:11+09:00",
    "first_seen": "2026-12-27T05:10:29+09:00",
    "flag": 12,
    "id": "tmin:19416:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2021-02-04",
    "latitude": 42.97,
    "local_rank": null,
    "local_tie": false,
@@ -1737,17 +1973,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -22.9,
+     "2012-12-27"
+    ],
+    [
+     2,
+     -21.6,
+     "2012-12-28"
+    ],
+    [
+     3,
+     -21.2,
+     "1985-12-16"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "白糠郡白糠町",
    "name": "白糠",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 釧路地方",
-   "prev": null,
+   "prev": {
+    "date": "1978-02-17",
+    "value": -29.2
+   },
    "prev_monthly": {
     "date": "2012-12-27",
     "value": -22.9
@@ -1757,12 +2015,13 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=19&block_no=0098&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "19416",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -1770,20 +2029,36 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "05:28",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -29.2,
+     "1978-02-17"
+    ],
+    [
+     2,
+     -26.5,
+     "1985-01-24"
+    ],
+    [
+     3,
+     -26.4,
+     "1982-02-02"
+    ]
+   ],
    "unit": "℃",
    "value": -23.6,
-   "years_since": null
+   "years_since": 5
   },
   "tmin:20146:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 210,
    "enrich_pending": false,
-   "enriched_at": "2026-12-27T05:20:43+09:00",
+   "enriched_at": "2026-12-27T06:21:11+09:00",
    "first_seen": "2026-12-27T01:50:31+09:00",
    "flag": 12,
    "id": "tmin:20146:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2019-02-09",
    "latitude": 43.4717,
    "local_rank": null,
@@ -1816,7 +2091,7 @@
    "muni": "足寄郡陸別町",
    "name": "陸別",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -1847,7 +2122,7 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "05:27",
+   "time": "05:44",
    "top3": [
     [
      1,
@@ -1866,7 +2141,7 @@
     ]
    ],
    "unit": "℃",
-   "value": -31.0,
+   "value": -31.3,
    "years_since": 7
   },
   "tmin:20276:2026-12-27": {
@@ -1877,7 +2152,7 @@
    "first_seen": "2026-12-27T04:20:26+09:00",
    "flag": 12,
    "id": "tmin:20276:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2003-01-16",
    "latitude": 43.2433,
    "local_rank": null,
@@ -1910,7 +2185,7 @@
    "muni": "足寄郡足寄町",
    "name": "足寄",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -1967,12 +2242,12 @@
    "date": "2026-12-27",
    "elevation": 58,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:14+09:00",
    "first_seen": "2026-12-27T05:20:27+09:00",
    "flag": 12,
    "id": "tmin:20341:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2020-02-09",
    "latitude": 43.1317,
    "local_rank": null,
    "local_tie": false,
@@ -1980,20 +2255,114 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -26.8,
+     "2012-12-28"
+    ],
+    [
+     2,
+     -25.3,
+     "2016-12-30"
+    ],
+    [
+     3,
+     -25.0,
+     "2016-12-25"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "中川郡本別町",
    "name": "本別",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "北海道",
+   "pref_full": "北海道 十勝地方",
+   "prev": {
+    "date": "2012-01-28",
+    "value": -29.1
+   },
+   "prev_monthly": {
+    "date": "2012-12-28",
+    "value": -26.8
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=20&block_no=0112&year=&month=&day=&view=",
+   "sources": [
+    "rank_update",
+    "csv"
+   ],
+   "station": "20341",
+   "stats_period": "1976/32026/12",
+   "stats_start": 1976,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST",
+    "PREFECTURE_CLUSTER"
+   ],
+   "time": "04:52",
+   "top3": [
+    [
+     1,
+     -29.1,
+     "2012-01-28"
+    ],
+    [
+     2,
+     -28.1,
+     "2013-01-05"
+    ],
+    [
+     3,
+     -28.1,
+     "1978-01-29"
+    ]
+   ],
+   "unit": "℃",
+   "value": -27.1,
+   "years_since": 6
+  },
+  "tmin:20441:2026-12-27": {
+   "date": "2026-12-27",
+   "elevation": 48,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-12-27T06:20:38+09:00",
+   "flag": 12,
+   "id": "tmin:20441:2026-12-27",
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": null,
+   "latitude": 42.92,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 143.4583,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "tmin",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "中川郡池田町",
+   "name": "池田",
+   "notifiable": true,
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 十勝地方",
    "prev": null,
    "prev_monthly": {
-    "date": "2012-12-28",
-    "value": -26.8
+    "date": "2012-12-20",
+    "value": -23.8
    },
    "quality": "NORMAL",
    "record_age_years": null,
@@ -2004,18 +2373,18 @@
    "sources": [
     "rank_update"
    ],
-   "station": "20341",
+   "station": "20441",
    "stats_period": null,
-   "stats_start": 1976,
+   "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "04:52",
+   "time": "05:49",
    "top3": [],
    "unit": "℃",
-   "value": -27.1,
+   "value": -24.4,
    "years_since": null
   },
   "tmin:20551:2026-12-27": {
@@ -2026,7 +2395,7 @@
    "first_seen": "2026-12-27T01:30:36+09:00",
    "flag": 12,
    "id": "tmin:20551:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2020-02-09",
    "latitude": 42.7333,
    "local_rank": 6,
@@ -2059,7 +2428,7 @@
    "muni": "帯広市",
    "name": "帯広泉",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -2121,7 +2490,7 @@
    "first_seen": "2026-12-27T05:30:48+09:00",
    "flag": 12,
    "id": "tmin:20556:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": null,
    "latitude": 42.7867,
    "local_rank": null,
@@ -2135,7 +2504,7 @@
    "muni": "中川郡幕別町",
    "name": "糠内",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -2176,7 +2545,7 @@
    "first_seen": "2026-12-27T01:00:46+09:00",
    "flag": 12,
    "id": "tmin:20606:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2019-02-09",
    "latitude": 42.6517,
    "local_rank": null,
@@ -2209,7 +2578,7 @@
    "muni": "河西郡更別村",
    "name": "更別",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -2266,12 +2635,12 @@
    "date": "2026-12-27",
    "elevation": 2,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:17+09:00",
    "first_seen": "2026-12-27T05:00:42+09:00",
    "flag": 12,
    "id": "tmin:20631:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2001-02-12",
    "latitude": 42.6867,
    "local_rank": null,
    "local_tie": false,
@@ -2279,17 +2648,39 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -21.5,
+     "1985-12-16"
+    ],
+    [
+     2,
+     -20.9,
+     "2002-12-31"
+    ],
+    [
+     3,
+     -20.4,
+     "2004-12-29"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "中川郡豊頃町",
    "name": "大津",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
    "pref_full": "北海道 十勝地方",
-   "prev": null,
+   "prev": {
+    "date": "1978-02-01",
+    "value": -27.7
+   },
    "prev_monthly": {
     "date": "1985-12-16",
     "value": -21.5
@@ -2299,12 +2690,13 @@
    "remark": "",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=20&block_no=1214&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "20631",
-   "stats_period": null,
+   "stats_period": "1977/102026/12",
    "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
@@ -2312,10 +2704,26 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "04:40",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -27.7,
+     "1978-02-01"
+    ],
+    [
+     2,
+     -27.4,
+     "1996-02-01"
+    ],
+    [
+     3,
+     -27.0,
+     "1978-02-17"
+    ]
+   ],
    "unit": "℃",
    "value": -21.9,
-   "years_since": null
+   "years_since": 25
   },
   "tmin:21111:2026-12-27": {
    "date": "2026-12-27",
@@ -2325,7 +2733,7 @@
    "first_seen": "2026-12-27T01:40:31+09:00",
    "flag": 12,
    "id": "tmin:21111:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 42.73,
    "local_rank": null,
@@ -2358,7 +2766,7 @@
    "muni": "勇払郡厚真町",
    "name": "厚真",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -2411,6 +2819,61 @@
    "value": -24.6,
    "years_since": 3
   },
+  "tmin:21171:2026-12-27": {
+   "date": "2026-12-27",
+   "elevation": 174,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2026-12-27T06:20:38+09:00",
+   "flag": 12,
+   "id": "tmin:21171:2026-12-27",
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": null,
+   "latitude": 42.63,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 141.2467,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "tmin",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "白老郡白老町",
+   "name": "森野",
+   "notifiable": true,
+   "notified_at": "2026-12-27T06:20:38+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "北海道",
+   "pref_full": "北海道 胆振地方",
+   "prev": null,
+   "prev_monthly": {
+    "date": "1977-12-27",
+    "value": -15.8
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "21171",
+   "stats_period": null,
+   "stats_start": 1977,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST",
+    "PREFECTURE_CLUSTER"
+   ],
+   "time": "05:45",
+   "top3": [],
+   "unit": "℃",
+   "value": -15.9,
+   "years_since": null
+  },
   "tmin:21276:2026-12-26": {
    "date": "2026-12-26",
    "elevation": 8,
@@ -2419,7 +2882,7 @@
    "first_seen": "2026-12-26T23:50:27+09:00",
    "flag": 12,
    "id": "tmin:21276:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2023-01-25",
    "latitude": 42.59,
    "local_rank": null,
@@ -2513,7 +2976,7 @@
    "first_seen": "2026-12-26T21:30:39+09:00",
    "flag": 12,
    "id": "tmin:23166:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2026-01-21",
    "latitude": 42.0667,
    "local_rank": null,
@@ -2607,7 +3070,7 @@
    "first_seen": "2026-12-27T02:40:27+09:00",
    "flag": 12,
    "id": "tmin:23166:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2019-02-08",
    "latitude": 42.0667,
    "local_rank": 5,
@@ -2640,7 +3103,7 @@
    "muni": "茅部郡森町",
    "name": "森",
    "notifiable": true,
-   "notified_at": "2026-12-27T05:40:28+09:00",
+   "notified_at": "2026-12-27T06:20:38+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "北海道",
@@ -2698,12 +3161,12 @@
    "date": "2026-12-27",
    "elevation": 734,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:20+09:00",
    "first_seen": "2026-12-27T05:00:42+09:00",
    "flag": 12,
    "id": "tmin:33441:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2021-01-09",
    "latitude": 39.65,
    "local_rank": null,
    "local_tie": false,
@@ -2711,8 +3174,27 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
-   "monthly_tie": false,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
+   "monthly_tie": true,
+   "monthly_top3": [
+    [
+     1,
+     -18.9,
+     "2002-12-31"
+    ],
+    [
+     2,
+     -18.5,
+     "2005-12-12"
+    ],
+    [
+     3,
+     -18.0,
+     "2024-12-19"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "宮古市",
    "name": "区界",
    "notifiable": true,
@@ -2721,7 +3203,10 @@
    "notify_count": 1,
    "pref": "岩手県",
    "pref_full": "岩手県",
-   "prev": null,
+   "prev": {
+    "date": "2021-01-09",
+    "value": -24.1
+   },
    "prev_monthly": {
     "date": "2002-12-31",
     "value": -18.9
@@ -2731,12 +3216,13 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=33&block_no=1447&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "33441",
-   "stats_period": null,
+   "stats_period": "1993/102026/12",
    "stats_start": 1993,
    "status": "PROVISIONAL",
    "tags": [
@@ -2744,10 +3230,26 @@
     "PREFECTURE_CLUSTER"
    ],
    "time": "04:31",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -24.1,
+     "2021-01-09"
+    ],
+    [
+     2,
+     -22.9,
+     "2018-02-22"
+    ],
+    [
+     3,
+     -22.5,
+     "2006-02-04"
+    ]
+   ],
    "unit": "℃",
    "value": -18.9,
-   "years_since": null
+   "years_since": 5
   },
   "tmin:33501:2026-12-27": {
    "date": "2026-12-27",
@@ -2757,7 +3259,7 @@
    "first_seen": "2026-12-27T02:10:28+09:00",
    "flag": 12,
    "id": "tmin:33501:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-01-09",
    "latitude": 39.5467,
    "local_rank": null,
@@ -2851,7 +3353,7 @@
    "first_seen": "2026-12-26T22:20:29+09:00",
    "flag": 12,
    "id": "tmin:33776:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-01-09",
    "latitude": 39.14,
    "local_rank": null,
@@ -2944,7 +3446,7 @@
    "first_seen": "2026-12-27T00:40:30+09:00",
    "flag": 12,
    "id": "tmin:33776:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2021-01-09",
    "latitude": 39.14,
    "local_rank": null,
@@ -3030,6 +3532,99 @@
    "value": -14.0,
    "years_since": 5
   },
+  "tmin:41172:2026-12-27": {
+   "date": "2026-12-27",
+   "elevation": 560,
+   "enrich_pending": false,
+   "enriched_at": "2026-12-27T06:21:21+09:00",
+   "first_seen": "2026-12-27T06:20:38+09:00",
+   "flag": 12,
+   "id": "tmin:41172:2026-12-27",
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2026-02-09",
+   "latitude": 36.75,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 139.615,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "tmin",
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
+   "monthly_tie": true,
+   "monthly_top3": [
+    [
+     1,
+     -5.5,
+     "2025-12-27"
+    ],
+    [
+     2,
+     -5.4,
+     "2024-12-29"
+    ],
+    [
+     3,
+     -4.9,
+     "2022-12-19"
+    ]
+   ],
+   "monthly_years_since": null,
+   "muni": null,
+   "name": "日光東町",
+   "notifiable": true,
+   "notified_at": "2026-12-27T06:20:38+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "栃木県",
+   "pref_full": "栃木県",
+   "prev": {
+    "date": "2023-01-26",
+    "value": -10.0
+   },
+   "prev_monthly": {
+    "date": "2025-12-27",
+    "value": -5.5
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "",
+   "severity": "B",
+   "short_stats": true,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=41&block_no=1675&year=&month=&day=&view=",
+   "sources": [
+    "csv"
+   ],
+   "station": "41172",
+   "stats_period": "2022/112026/12",
+   "stats_start": 2022,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST_TIE",
+    "SHORT_STATS"
+   ],
+   "time": "04:03",
+   "top3": [
+    [
+     1,
+     -10.0,
+     "2023-01-26"
+    ],
+    [
+     2,
+     -10.0,
+     "2023-01-25"
+    ],
+    [
+     3,
+     -8.4,
+     "2026-02-08"
+    ]
+   ],
+   "unit": "℃",
+   "value": -5.5,
+   "years_since": 0
+  },
   "tmin:54816:2026-12-26": {
    "date": "2026-12-26",
    "elevation": 349,
@@ -3038,7 +3633,7 @@
    "first_seen": "2026-12-26T21:20:26+09:00",
    "flag": 12,
    "id": "tmin:54816:2026-12-26",
-   "last_seen": "2026-12-27T06:10:34+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2020-02-07",
    "latitude": 36.9333,
    "local_rank": null,
@@ -3127,12 +3722,12 @@
    "date": "2026-12-27",
    "elevation": 349,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2026-12-27T06:21:21+09:00",
    "first_seen": "2026-12-27T04:50:27+09:00",
    "flag": 12,
    "id": "tmin:54816:2026-12-27",
-   "last_seen": "2026-12-27T06:10:34+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2026-12-27T06:20:38+09:00",
+   "last_stricter_date": "2020-02-07",
    "latitude": 36.9333,
    "local_rank": null,
    "local_tie": false,
@@ -3140,8 +3735,27 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "tmin",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     -7.1,
+     "2012-12-27"
+    ],
+    [
+     2,
+     -7.1,
+     "2012-12-25"
+    ],
+    [
+     3,
+     -6.7,
+     "1994-12-17"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "妙高市",
    "name": "関山",
    "notifiable": true,
@@ -3150,7 +3764,10 @@
    "notify_count": 1,
    "pref": "新潟県",
    "pref_full": "新潟県",
-   "prev": null,
+   "prev": {
+    "date": "2012-01-31",
+    "value": -10.5
+   },
    "prev_monthly": {
     "date": "2026-12-26",
     "value": -7.4
@@ -3160,36 +3777,53 @@
    "remark": "",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=54&block_no=0998&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "54816",
-   "stats_period": null,
+   "stats_period": "1978/112026/12",
    "stats_start": 1978,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST"
    ],
    "time": "04:22",
-   "top3": [],
+   "top3": [
+    [
+     1,
+     -10.5,
+     "2012-01-31"
+    ],
+    [
+     2,
+     -10.0,
+     "2012-02-18"
+    ],
+    [
+     3,
+     -9.9,
+     "1999-02-14"
+    ]
+   ],
    "unit": "℃",
    "value": -7.5,
-   "years_since": null
+   "years_since": 6
   },
   "tmin:71192:2026-12-27": {
    "date": "2026-12-27",
    "elevation": 781,
    "enrich_pending": false,
-   "enriched_at": "2026-12-27T05:20:46+09:00",
+   "enriched_at": "2026-12-27T06:21:21+09:00",
    "first_seen": "2026-12-27T04:20:26+09:00",
    "flag": 12,
    "id": "tmin:71192:2026-12-27",
-   "last_seen": "2026-12-27T05:20:27+09:00",
+   "last_seen": "2026-12-27T06:20:38+09:00",
    "last_stricter_date": "2026-03-11",
    "latitude": 33.87,
    "local_rank": 10,
-   "local_tie": true,
+   "local_tie": false,
    "longitude": 133.9783,
    "margin_abs": null,
    "margin_pct": null,
@@ -3248,7 +3882,7 @@
     "MONTHLY_1ST",
     "SHORT_STATS"
    ],
-   "time": "03:55",
+   "time": "04:58",
    "top3": [
     [
      1,
@@ -3267,48 +3901,48 @@
     ]
    ],
    "unit": "℃",
-   "value": -5.9,
+   "value": -6.0,
    "years_since": 0
   }
  },
- "last_run": "2026-12-27T06:10:34+09:00",
- "runs": 14184,
+ "last_run": "2026-12-27T06:20:38+09:00",
+ "runs": 14185,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 19:46:08 GMT",
-   "last_success": "2026-12-27T05:20:29+09:00",
-   "source_time": "2026-12-27T04:00"
+   "last_modified": "Sat, 26 Dec 2026 20:46:08 GMT",
+   "last_success": "2026-12-27T06:20:39+09:00",
+   "source_time": "2026-12-27T05:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 19:46:07 GMT",
-   "last_success": "2026-12-27T05:20:28+09:00",
-   "source_time": "2026-12-27T04:00"
+   "last_modified": "Sat, 26 Dec 2026 20:46:08 GMT",
+   "last_success": "2026-12-27T06:20:38+09:00",
+   "source_time": "2026-12-27T05:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 21:00:47 GMT",
-   "last_success": "2026-12-27T06:10:34+09:00",
-   "source_time": "2026-12-27T05:40"
+   "last_modified": "Sat, 26 Dec 2026 21:10:45 GMT",
+   "last_success": "2026-12-27T06:20:41+09:00",
+   "source_time": "2026-12-27T05:50"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 21:00:44 GMT",
-   "last_success": "2026-12-27T06:10:35+09:00",
-   "source_time": "2026-12-27T05:40"
+   "last_modified": "Sat, 26 Dec 2026 21:10:43 GMT",
+   "last_success": "2026-12-27T06:20:42+09:00",
+   "source_time": "2026-12-27T05:50"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Sat, 26 Dec 2026 21:00:44 GMT",
-   "last_success": "2026-12-27T05:30:51+09:00",
-   "source_time": "2026-12-27T05:00"
+   "last_modified": "Sat, 26 Dec 2026 21:10:43 GMT",
+   "last_success": "2026-12-27T06:20:44+09:00",
+   "source_time": "2026-12-27T06:00"
   },
   "snc00": {
    "etag": "",
