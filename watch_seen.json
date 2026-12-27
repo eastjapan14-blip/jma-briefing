@@ -4,16 +4,14 @@
 },
 "pending": {},
 "topics": {
+"大雪": {
+"九州北部": "2026-12-27T07:10:38.520988+00:00"
+},
 "高波・大雪・落雷": {
 "北陸": "2026-12-27T07:00:42.287823+00:00"
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261224065336_0_VPCJ50_400000.xml": "2026-12-24T07:00:56.183562+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261224070008_0_VPCJ50_016000.xml": "2026-12-24T07:00:56.183562+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261224070032_0_VPCJ50_340000.xml": "2026-12-24T07:10:27.040710+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261224070550_0_VPCJ50_370000.xml": "2026-12-24T07:10:27.040710+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261224070740_0_VPCJ50_040000.xml": "2026-12-24T07:10:27.040710+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224071810_0_VPCJ50_150000.xml": "2026-12-24T07:20:26.783172+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224072429_0_VPFJ50_410000.xml": "2026-12-24T07:30:35.570726+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261224074038_0_VPFJ50_050000.xml": "2026-12-24T07:50:27.913736+00:00",
@@ -98,6 +96,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261227020044_0_VPCJ50_400000.xml": "2026-12-27T02:10:27.412400+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261227022123_0_VPCJ50_370000.xml": "2026-12-27T02:30:36.697181+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261227065820_0_VPCJ50_150000.xml": "2026-12-27T07:00:42.287823+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261227070032_0_VPCJ50_400000.xml": "2026-12-27T07:10:38.520988+00:00",
 "https://www.youtube.com/watch?v=EBmgeYEiMPE": "2026-12-25T07:00:56.141611+00:00"
 }
 }
