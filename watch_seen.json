@@ -11,7 +11,6 @@
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261225080355_0_VPZJ50_010000.xml": "2026-12-25T08:10:29.131751+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261225124023_0_VPCJ50_340000.xml": "2026-12-25T12:50:28.698079+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261225195221_0_VPCJ50_400000.xml": "2026-12-25T20:00:42.895386+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261225195523_0_VPCJ50_016000.xml": "2026-12-25T20:00:42.895386+00:00",
