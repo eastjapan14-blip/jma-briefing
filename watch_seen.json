@@ -6,6 +6,7 @@
 "topics": {
 "強い冬型": {
 "北陸": "2026-12-28T06:50:28.178184+00:00",
+"東北": "2026-12-28T07:20:25.558942+00:00",
 "近畿": "2026-12-28T07:10:30.618121+00:00"
 }
 },
@@ -73,6 +74,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261227195033_0_VPCJ50_400000.xml": "2026-12-27T19:53:20.826644+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228064000_0_VPCJ50_150000.xml": "2026-12-28T06:50:28.178184+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228064027_0_VPZJ50_010000.xml": "2026-12-28T06:50:28.178184+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261228070024_0_VPCJ50_270000.xml": "2026-12-28T07:10:30.618121+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261228070024_0_VPCJ50_270000.xml": "2026-12-28T07:10:30.618121+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261228071711_0_VPCJ50_040000.xml": "2026-12-28T07:20:25.558942+00:00"
 }
 }
