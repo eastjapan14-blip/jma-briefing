@@ -1,7 +1,12 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"強い冬型": {
+"北陸": "2026-12-29T06:20:30.508508+00:00",
+"東北": "2026-12-29T06:20:30.508508+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261226063129_0_VPCJ50_270000.xml": "2026-12-26T06:40:43.450628+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226070509_0_VPCJ50_340000.xml": "2026-12-26T07:09:16.273764+00:00",
@@ -30,6 +35,8 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261228064027_0_VPZJ50_010000.xml": "2026-12-28T06:50:28.178184+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228070024_0_VPCJ50_270000.xml": "2026-12-28T07:10:30.618121+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228071711_0_VPCJ50_040000.xml": "2026-12-28T07:20:25.558942+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261229060022_0_VPZJ50_010000.xml": "2026-12-29T06:10:29.243378+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261229060022_0_VPZJ50_010000.xml": "2026-12-29T06:10:29.243378+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261229061011_0_VPCJ50_150000.xml": "2026-12-29T06:20:30.508508+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261229061523_0_VPCJ50_040000.xml": "2026-12-29T06:20:30.508508+00:00"
 }
 }
