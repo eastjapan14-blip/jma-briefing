@@ -1,7 +1,11 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"大雪・風雪・高波": {
+"近畿": "2026-12-29T20:40:27.994941+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261226203104_0_VPCJ50_370000.xml": "2026-12-26T20:40:29.148868+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261226203125_0_VPCJ50_270000.xml": "2026-12-26T20:40:29.148868+00:00",
@@ -19,6 +23,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261229061011_0_VPCJ50_150000.xml": "2026-12-29T06:20:30.508508+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261229061523_0_VPCJ50_040000.xml": "2026-12-29T06:20:30.508508+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261229062617_0_VPCJ50_016000.xml": "2026-12-29T06:30:38.682091+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261229063541_0_VPCJ50_270000.xml": "2026-12-29T06:40:29.049583+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261229063541_0_VPCJ50_270000.xml": "2026-12-29T06:40:29.049583+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261229203612_0_VPCJ50_270000.xml": "2026-12-29T20:40:27.994941+00:00"
 }
 }
