@@ -1,9 +1,13 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"暴風・高波": {
+"九州南部・奄美": "2026-12-30T20:00:45.056869+00:00",
+"鹿児島": "2026-12-30T20:00:45.056869+00:00"
+}
+},
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261227195033_0_VPCJ50_400000.xml": "2026-12-27T19:53:20.826644+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228064000_0_VPCJ50_150000.xml": "2026-12-28T06:50:28.178184+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228064027_0_VPZJ50_010000.xml": "2026-12-28T06:50:28.178184+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261228070024_0_VPCJ50_270000.xml": "2026-12-28T07:10:30.618121+00:00",
@@ -38,6 +42,9 @@
 "https://www.data.jma.go.jp/developer/xml/data/20261230080624_0_VPFJ50_015000.xml": "2026-12-30T08:10:28.060082+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230080655_0_VPFJ50_430000.xml": "2026-12-30T08:10:28.060082+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230081842_0_VPFJ50_060000.xml": "2026-12-30T08:20:45.679687+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261230082028_0_VPFJ50_440000.xml": "2026-12-30T08:30:07.936919+00:00"
+"https://www.data.jma.go.jp/developer/xml/data/20261230082028_0_VPFJ50_440000.xml": "2026-12-30T08:30:07.936919+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ50_010000.xml": "2026-12-30T20:00:45.056869+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261230195309_0_VPCJ50_460100.xml": "2026-12-30T20:00:45.056869+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20261230195407_0_VPFJ50_460100.xml": "2026-12-30T20:00:45.056869+00:00"
 }
 }
