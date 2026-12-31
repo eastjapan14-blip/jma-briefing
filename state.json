@@ -1,5 +1,16 @@
 {
  "clusters": {
+  "pre24h:秋田県:2027-01-01": {
+   "date": "2027-01-01",
+   "members": [
+    "32276",
+    "32286"
+   ],
+   "metric": "pre24h",
+   "notified_at": "2027-01-01T07:20:24+09:00",
+   "notified_members": 2,
+   "pref": "秋田県"
+  },
   "snow24h:北海道:2026-12-26": {
    "date": "2026-12-26",
    "members": [
@@ -111,7 +122,7 @@
    "first_seen": "2027-01-01T01:00:43+09:00",
    "flag": 1,
    "id": "pre1h:18311:2027-01-01",
-   "last_seen": "2027-01-01T07:10:42+09:00",
+   "last_seen": "2027-01-01T07:20:24+09:00",
    "last_stricter_date": "2026-08-28",
    "latitude": 43.22,
    "local_rank": null,
@@ -297,7 +308,7 @@
    "first_seen": "2027-01-01T00:30:34+09:00",
    "flag": 1,
    "id": "pre24h:32276:2027-01-01",
-   "last_seen": "2027-01-01T07:10:42+09:00",
+   "last_seen": "2027-01-01T07:20:24+09:00",
    "last_stricter_date": null,
    "latitude": 39.9383,
    "local_rank": null,
@@ -311,7 +322,7 @@
    "muni": "男鹿市",
    "name": "男鹿真山",
    "notifiable": true,
-   "notified_at": "2027-01-01T00:30:34+09:00",
+   "notified_at": "2027-01-01T07:20:24+09:00",
    "notified_severity": "B",
    "notify_count": 1,
    "pref": "秋田県",
@@ -339,12 +350,68 @@
    "stats_start": 1986,
    "status": "PROVISIONAL",
    "tags": [
-    "MONTHLY_1ST"
+    "MONTHLY_1ST",
+    "PREFECTURE_CLUSTER"
    ],
-   "time": "06:40",
+   "time": "06:50",
    "top3": [],
    "unit": "mm",
-   "value": 76.0,
+   "value": 76.5,
+   "years_since": null
+  },
+  "pre24h:32286:2027-01-01": {
+   "date": "2027-01-01",
+   "elevation": 18,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2027-01-01T07:20:24+09:00",
+   "flag": 1,
+   "id": "pre24h:32286:2027-01-01",
+   "last_seen": "2027-01-01T07:20:24+09:00",
+   "last_stricter_date": null,
+   "latitude": 39.9117,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 139.9,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre24h",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "男鹿市",
+   "name": "男鹿",
+   "notifiable": true,
+   "notified_at": "2027-01-01T07:20:24+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "秋田県",
+   "pref_full": "秋田県",
+   "prev": null,
+   "prev_monthly": {
+    "date": "2007-01-07",
+    "value": 46.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "タイ記録",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "32286",
+   "stats_period": null,
+   "stats_start": 1977,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST_TIE",
+    "PREFECTURE_CLUSTER"
+   ],
+   "time": "06:50",
+   "top3": [],
+   "unit": "mm",
+   "value": 46.0,
    "years_since": null
   },
   "preday:69021:2026-12-26": {
@@ -2849,7 +2916,7 @@
    "first_seen": "2026-12-31T01:20:32+09:00",
    "flag": 12,
    "id": "tmin:20266:2026-12-31",
-   "last_seen": "2027-01-01T07:10:42+09:00",
+   "last_seen": "2027-01-01T07:20:24+09:00",
    "last_stricter_date": "2024-02-03",
    "latitude": 43.2417,
    "local_rank": null,
@@ -5377,8 +5444,8 @@
    "years_since": null
   }
  },
- "last_run": "2027-01-01T07:10:42+09:00",
- "runs": 14928,
+ "last_run": "2027-01-01T07:20:24+09:00",
+ "runs": 14929,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -5398,9 +5465,9 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Thu, 31 Dec 2026 21:50:55 GMT",
-   "last_success": "2027-01-01T07:00:56+09:00",
-   "source_time": "2027-01-01T06:30"
+   "last_modified": "Thu, 31 Dec 2026 22:10:55 GMT",
+   "last_success": "2027-01-01T07:20:25+09:00",
+   "source_time": "2027-01-01T06:50"
   },
   "pre24h00": {
    "etag": "",
@@ -5412,7 +5479,7 @@
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Thu, 31 Dec 2026 22:00:54 GMT",
+   "last_modified": "Thu, 31 Dec 2026 22:10:54 GMT",
    "last_success": "2027-01-01T06:30:36+09:00",
    "source_time": "2027-01-01T06:00"
   },
