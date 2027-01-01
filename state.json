@@ -122,7 +122,7 @@
    "first_seen": "2027-01-01T01:00:43+09:00",
    "flag": 1,
    "id": "pre1h:18311:2027-01-01",
-   "last_seen": "2027-01-01T14:00:41+09:00",
+   "last_seen": "2027-01-01T14:10:42+09:00",
    "last_stricter_date": "2026-08-28",
    "latitude": 43.22,
    "local_rank": null,
@@ -215,7 +215,7 @@
    "first_seen": "2027-01-01T09:30:35+09:00",
    "flag": 1,
    "id": "pre1h:71066:2027-01-01",
-   "last_seen": "2027-01-01T14:00:41+09:00",
+   "last_seen": "2027-01-01T14:10:42+09:00",
    "last_stricter_date": "2024-09-11",
    "latitude": 34.0233,
    "local_rank": null,
@@ -393,6 +393,60 @@
    "value": 17.0,
    "years_since": 1
   },
+  "pre24h:13011:2027-01-01": {
+   "date": "2027-01-01",
+   "elevation": 8,
+   "enrich_pending": false,
+   "enriched_at": null,
+   "first_seen": "2027-01-01T14:10:42+09:00",
+   "flag": 1,
+   "id": "pre24h:13011:2027-01-01",
+   "last_seen": "2027-01-01T14:10:42+09:00",
+   "last_stricter_date": null,
+   "latitude": 45.0067,
+   "local_rank": null,
+   "local_tie": false,
+   "longitude": 141.8517,
+   "margin_abs": null,
+   "margin_pct": null,
+   "metric": "pre24h",
+   "monthly_rank": null,
+   "monthly_tie": false,
+   "muni": "天塩郡幌延町",
+   "name": "幌延",
+   "notifiable": true,
+   "notified_at": "2027-01-01T14:10:42+09:00",
+   "notified_severity": "B",
+   "notify_count": 1,
+   "pref": "北海道",
+   "pref_full": "北海道 宗谷地方",
+   "prev": null,
+   "prev_monthly": {
+    "date": "2013-01-26",
+    "value": 20.0
+   },
+   "quality": "NORMAL",
+   "record_age_years": null,
+   "remark": "タイ記録",
+   "severity": "B",
+   "short_stats": false,
+   "source_ref": null,
+   "sources": [
+    "rank_update"
+   ],
+   "station": "13011",
+   "stats_period": null,
+   "stats_start": 2007,
+   "status": "PROVISIONAL",
+   "tags": [
+    "MONTHLY_1ST_TIE"
+   ],
+   "time": "13:50",
+   "top3": [],
+   "unit": "mm",
+   "value": 20.0,
+   "years_since": null
+  },
   "pre24h:32276:2027-01-01": {
    "date": "2027-01-01",
    "elevation": 84,
@@ -401,7 +455,7 @@
    "first_seen": "2027-01-01T00:30:34+09:00",
    "flag": 1,
    "id": "pre24h:32276:2027-01-01",
-   "last_seen": "2027-01-01T14:00:41+09:00",
+   "last_seen": "2027-01-01T14:10:42+09:00",
    "last_stricter_date": null,
    "latitude": 39.9383,
    "local_rank": null,
@@ -460,7 +514,7 @@
    "first_seen": "2027-01-01T07:20:24+09:00",
    "flag": 1,
    "id": "pre24h:32286:2027-01-01",
-   "last_seen": "2027-01-01T14:00:41+09:00",
+   "last_seen": "2027-01-01T14:10:42+09:00",
    "last_stricter_date": null,
    "latitude": 39.9117,
    "local_rank": null,
@@ -3013,7 +3067,7 @@
    "first_seen": "2026-12-31T01:20:32+09:00",
    "flag": 12,
    "id": "tmin:20266:2026-12-31",
-   "last_seen": "2027-01-01T14:00:41+09:00",
+   "last_seen": "2027-01-01T14:10:42+09:00",
    "last_stricter_date": "2024-02-03",
    "latitude": 43.2417,
    "local_rank": null,
@@ -5541,8 +5595,8 @@
    "years_since": null
   }
  },
- "last_run": "2027-01-01T14:00:41+09:00",
- "runs": 14971,
+ "last_run": "2027-01-01T14:10:42+09:00",
+ "runs": 14972,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -5562,21 +5616,21 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 04:50:52 GMT",
-   "last_success": "2027-01-01T14:00:41+09:00",
-   "source_time": "2027-01-01T13:30"
+   "last_modified": "Fri, 01 Jan 2027 05:01:00 GMT",
+   "last_success": "2027-01-01T14:10:43+09:00",
+   "source_time": "2027-01-01T13:40"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 04:50:49 GMT",
-   "last_success": "2027-01-01T14:00:43+09:00",
-   "source_time": "2027-01-01T13:30"
+   "last_modified": "Fri, 01 Jan 2027 05:00:57 GMT",
+   "last_success": "2027-01-01T14:10:44+09:00",
+   "source_time": "2027-01-01T13:40"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 04:50:50 GMT",
+   "last_modified": "Fri, 01 Jan 2027 05:00:58 GMT",
    "last_success": "2027-01-01T13:30:36+09:00",
    "source_time": "2027-01-01T13:00"
   },
