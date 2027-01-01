@@ -122,7 +122,7 @@
    "first_seen": "2027-01-01T01:00:43+09:00",
    "flag": 1,
    "id": "pre1h:18311:2027-01-01",
-   "last_seen": "2027-01-02T00:20:23+09:00",
+   "last_seen": "2027-01-02T00:30:51+09:00",
    "last_stricter_date": "2026-08-28",
    "latitude": 43.22,
    "local_rank": null,
@@ -154,7 +154,7 @@
    "monthly_years_since": null,
    "muni": "根室市",
    "name": "厚床",
-   "notifiable": false,
+   "notifiable": true,
    "notified_at": "2027-01-01T01:00:43+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -168,7 +168,7 @@
     "date": "2000-01-13",
     "value": 8.0
    },
-   "quality": "CAUTION",
+   "quality": "NORMAL",
    "record_age_years": null,
    "remark": "タイ記録",
    "severity": "B",
@@ -215,7 +215,7 @@
    "first_seen": "2027-01-01T09:30:35+09:00",
    "flag": 1,
    "id": "pre1h:71066:2027-01-01",
-   "last_seen": "2027-01-02T00:20:23+09:00",
+   "last_seen": "2027-01-02T00:30:51+09:00",
    "last_stricter_date": "2024-09-11",
    "latitude": 34.0233,
    "local_rank": null,
@@ -247,7 +247,7 @@
    "monthly_years_since": null,
    "muni": "三好市",
    "name": "池田",
-   "notifiable": false,
+   "notifiable": true,
    "notified_at": "2027-01-01T09:30:35+09:00",
    "notified_severity": "B",
    "notify_count": 1,
@@ -261,7 +261,7 @@
     "date": "2016-01-29",
     "value": 11.5
    },
-   "quality": "CAUTION",
+   "quality": "NORMAL",
    "record_age_years": null,
    "remark": "タイ記録",
    "severity": "B",
@@ -308,7 +308,7 @@
    "first_seen": "2027-01-01T14:10:42+09:00",
    "flag": 1,
    "id": "pre24h:13011:2027-01-01",
-   "last_seen": "2027-01-02T00:20:23+09:00",
+   "last_seen": "2027-01-02T00:30:51+09:00",
    "last_stricter_date": null,
    "latitude": 45.0067,
    "local_rank": null,
@@ -347,7 +347,7 @@
    ],
    "station": "13011",
    "stats_period": null,
-   "stats_start": 2006,
+   "stats_start": 2007,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST"
@@ -366,7 +366,7 @@
    "first_seen": "2027-01-01T00:30:34+09:00",
    "flag": 1,
    "id": "pre24h:32276:2027-01-01",
-   "last_seen": "2027-01-02T00:20:23+09:00",
+   "last_seen": "2027-01-02T00:30:51+09:00",
    "last_stricter_date": null,
    "latitude": 39.9383,
    "local_rank": null,
@@ -405,7 +405,7 @@
    ],
    "station": "32276",
    "stats_period": null,
-   "stats_start": 1985,
+   "stats_start": 1986,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST",
@@ -425,7 +425,7 @@
    "first_seen": "2027-01-01T07:20:24+09:00",
    "flag": 1,
    "id": "pre24h:32286:2027-01-01",
-   "last_seen": "2027-01-02T00:20:23+09:00",
+   "last_seen": "2027-01-02T00:30:51+09:00",
    "last_stricter_date": null,
    "latitude": 39.9117,
    "local_rank": null,
@@ -464,7 +464,7 @@
    ],
    "station": "32286",
    "stats_period": null,
-   "stats_start": 1976,
+   "stats_start": 1977,
    "status": "PROVISIONAL",
    "tags": [
     "MONTHLY_1ST",
@@ -5506,8 +5506,8 @@
    "years_since": null
   }
  },
- "last_run": "2027-01-02T00:20:23+09:00",
- "runs": 15034,
+ "last_run": "2027-01-02T00:30:51+09:00",
+ "runs": 15035,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -5527,23 +5527,23 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 15:10:56 GMT",
-   "last_success": "2027-01-02T00:20:24+09:00",
-   "source_time": "2027-01-01T23:50"
+   "last_modified": "Fri, 01 Jan 2027 15:21:07 GMT",
+   "last_success": "2027-01-02T00:30:51+09:00",
+   "source_time": "2027-01-01T24:00"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 15:10:54 GMT",
-   "last_success": "2027-01-02T00:20:25+09:00",
-   "source_time": "2027-01-01T23:50"
+   "last_modified": "Fri, 01 Jan 2027 15:21:04 GMT",
+   "last_success": "2027-01-02T00:30:52+09:00",
+   "source_time": "2027-01-01T24:00"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 15:10:54 GMT",
-   "last_success": "2027-01-01T23:30:37+09:00",
-   "source_time": "2027-01-01T23:00"
+   "last_modified": "Fri, 01 Jan 2027 15:21:05 GMT",
+   "last_success": "2027-01-02T00:30:54+09:00",
+   "source_time": "2027-01-01T24:00"
   },
   "snc00": {
    "etag": "",
