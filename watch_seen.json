@@ -44,6 +44,7 @@
 },
 "topics": {
 "大雪": {
+"四国": "2027-01-01T07:40:27.390387+00:00",
 "東海": "2027-01-01T07:00:39.195741+00:00"
 },
 "大雪・高波": {
@@ -200,6 +201,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20270101072522_0_VPFJ50_050000.xml": "2027-01-01T07:30:35.467903+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270101072543_0_VPFJ50_013000.xml": "2027-01-01T07:30:35.467903+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270101072920_0_VPFJ50_060000.xml": "2027-01-01T07:30:35.467903+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20270101073805_0_VPCJ50_370000.xml": "2027-01-01T07:40:27.390387+00:00",
 "https://www.youtube.com/watch?v=vsKzpm3quyc": "2026-12-31T04:40:26.979375+00:00"
 }
 }
