@@ -122,7 +122,7 @@
    "first_seen": "2027-01-01T01:00:43+09:00",
    "flag": 1,
    "id": "pre1h:18311:2027-01-01",
-   "last_seen": "2027-01-01T09:40:24+09:00",
+   "last_seen": "2027-01-01T09:50:41+09:00",
    "last_stricter_date": "2026-08-28",
    "latitude": 43.22,
    "local_rank": null,
@@ -211,12 +211,12 @@
    "date": "2027-01-01",
    "elevation": 216,
    "enrich_pending": false,
-   "enriched_at": null,
+   "enriched_at": "2027-01-01T09:50:54+09:00",
    "first_seen": "2027-01-01T09:30:35+09:00",
    "flag": 1,
    "id": "pre1h:71066:2027-01-01",
-   "last_seen": "2027-01-01T09:40:24+09:00",
-   "last_stricter_date": null,
+   "last_seen": "2027-01-01T09:50:41+09:00",
+   "last_stricter_date": "2024-09-11",
    "latitude": 34.0233,
    "local_rank": null,
    "local_tie": false,
@@ -224,8 +224,27 @@
    "margin_abs": null,
    "margin_pct": null,
    "metric": "pre1h",
-   "monthly_rank": null,
+   "monthly_last_stricter_date": null,
+   "monthly_rank": 1,
    "monthly_tie": false,
+   "monthly_top3": [
+    [
+     1,
+     11.5,
+     "2016-01-29"
+    ],
+    [
+     2,
+     9.5,
+     "2015-01-15"
+    ],
+    [
+     3,
+     8.0,
+     "2017-01-09"
+    ]
+   ],
+   "monthly_years_since": null,
    "muni": "三好市",
    "name": "池田",
    "notifiable": true,
@@ -234,7 +253,10 @@
    "notify_count": 1,
    "pref": "徳島県",
    "pref_full": "徳島県",
-   "prev": null,
+   "prev": {
+    "date": "1983-09-28",
+    "value": 64.0
+   },
    "prev_monthly": {
     "date": "2016-01-29",
     "value": 11.5
@@ -244,22 +266,39 @@
    "remark": "タイ記録",
    "severity": "B",
    "short_stats": false,
-   "source_ref": null,
+   "source_ref": "https://www.data.jma.go.jp/stats/etrn/view/rank_a.php?prec_no=71&block_no=0720&year=&month=&day=&view=",
    "sources": [
-    "rank_update"
+    "rank_update",
+    "csv"
    ],
    "station": "71066",
-   "stats_period": null,
+   "stats_period": "1976/12027/1",
    "stats_start": 1976,
    "status": "PROVISIONAL",
    "tags": [
-    "MONTHLY_1ST_TIE"
+    "MONTHLY_1ST"
    ],
-   "time": "09:10",
-   "top3": [],
+   "time": "09:25",
+   "top3": [
+    [
+     1,
+     64.0,
+     "1983-09-28"
+    ],
+    [
+     2,
+     51.0,
+     "1987-08-31"
+    ],
+    [
+     3,
+     48.0,
+     "2004-09-29"
+    ]
+   ],
    "unit": "mm",
-   "value": 11.5,
-   "years_since": null
+   "value": 14.0,
+   "years_since": 3
   },
   "pre1h:84597:2026-12-25": {
    "date": "2026-12-25",
@@ -362,7 +401,7 @@
    "first_seen": "2027-01-01T00:30:34+09:00",
    "flag": 1,
    "id": "pre24h:32276:2027-01-01",
-   "last_seen": "2027-01-01T09:40:24+09:00",
+   "last_seen": "2027-01-01T09:50:41+09:00",
    "last_stricter_date": null,
    "latitude": 39.9383,
    "local_rank": null,
@@ -421,7 +460,7 @@
    "first_seen": "2027-01-01T07:20:24+09:00",
    "flag": 1,
    "id": "pre24h:32286:2027-01-01",
-   "last_seen": "2027-01-01T09:40:24+09:00",
+   "last_seen": "2027-01-01T09:50:41+09:00",
    "last_stricter_date": null,
    "latitude": 39.9117,
    "local_rank": null,
@@ -466,10 +505,10 @@
     "MONTHLY_1ST",
     "PREFECTURE_CLUSTER"
    ],
-   "time": "09:10",
+   "time": "09:30",
    "top3": [],
    "unit": "mm",
-   "value": 48.5,
+   "value": 49.0,
    "years_since": null
   },
   "preday:69021:2026-12-26": {
@@ -2974,7 +3013,7 @@
    "first_seen": "2026-12-31T01:20:32+09:00",
    "flag": 12,
    "id": "tmin:20266:2026-12-31",
-   "last_seen": "2027-01-01T09:40:24+09:00",
+   "last_seen": "2027-01-01T09:50:41+09:00",
    "last_stricter_date": "2024-02-03",
    "latitude": 43.2417,
    "local_rank": null,
@@ -5502,8 +5541,8 @@
    "years_since": null
   }
  },
- "last_run": "2027-01-01T09:40:24+09:00",
- "runs": 14944,
+ "last_run": "2027-01-01T09:50:41+09:00",
+ "runs": 14945,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
@@ -5523,21 +5562,21 @@
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 00:20:57 GMT",
-   "last_success": "2027-01-01T09:30:35+09:00",
-   "source_time": "2027-01-01T09:00"
+   "last_modified": "Fri, 01 Jan 2027 00:40:56 GMT",
+   "last_success": "2027-01-01T09:50:42+09:00",
+   "source_time": "2027-01-01T09:20"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 00:20:54 GMT",
-   "last_success": "2027-01-01T09:30:36+09:00",
-   "source_time": "2027-01-01T09:00"
+   "last_modified": "Fri, 01 Jan 2027 00:40:55 GMT",
+   "last_success": "2027-01-01T09:50:43+09:00",
+   "source_time": "2027-01-01T09:20"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 00:20:55 GMT",
+   "last_modified": "Fri, 01 Jan 2027 00:40:55 GMT",
    "last_success": "2027-01-01T09:30:38+09:00",
    "source_time": "2027-01-01T09:00"
   },
