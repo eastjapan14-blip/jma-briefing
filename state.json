@@ -122,7 +122,7 @@
    "first_seen": "2027-01-01T01:00:43+09:00",
    "flag": 1,
    "id": "pre1h:18311:2027-01-01",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": "2026-08-28",
    "latitude": 43.22,
    "local_rank": null,
@@ -215,7 +215,7 @@
    "first_seen": "2027-01-01T09:30:35+09:00",
    "flag": 1,
    "id": "pre1h:71066:2027-01-01",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": "2024-09-11",
    "latitude": 34.0233,
    "local_rank": null,
@@ -401,7 +401,7 @@
    "first_seen": "2027-01-01T14:10:42+09:00",
    "flag": 1,
    "id": "pre24h:13011:2027-01-01",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": null,
    "latitude": 45.0067,
    "local_rank": null,
@@ -459,7 +459,7 @@
    "first_seen": "2027-01-01T00:30:34+09:00",
    "flag": 1,
    "id": "pre24h:32276:2027-01-01",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": null,
    "latitude": 39.9383,
    "local_rank": null,
@@ -518,7 +518,7 @@
    "first_seen": "2027-01-01T07:20:24+09:00",
    "flag": 1,
    "id": "pre24h:32286:2027-01-01",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": null,
    "latitude": 39.9117,
    "local_rank": null,
@@ -3071,7 +3071,7 @@
    "first_seen": "2026-12-31T01:20:32+09:00",
    "flag": 12,
    "id": "tmin:20266:2026-12-31",
-   "last_seen": "2027-01-01T20:30:55+09:00",
+   "last_seen": "2027-01-01T20:40:47+09:00",
    "last_stricter_date": "2024-02-03",
    "latitude": 43.2417,
    "local_rank": null,
@@ -5599,42 +5599,42 @@
    "years_since": null
   }
  },
- "last_run": "2027-01-01T20:30:55+09:00",
- "runs": 15010,
+ "last_run": "2027-01-01T20:40:47+09:00",
+ "runs": 15011,
  "schema": 1,
  "sources": {
   "mntemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 09:50:46 GMT",
-   "last_success": "2027-01-01T19:40:26+09:00",
-   "source_time": "2027-01-01T18:00"
+   "last_modified": "Fri, 01 Jan 2027 10:50:35 GMT",
+   "last_success": "2027-01-01T20:40:49+09:00",
+   "source_time": "2027-01-01T19:00"
   },
   "mxtemsadext00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 09:50:45 GMT",
-   "last_success": "2027-01-01T19:40:25+09:00",
-   "source_time": "2027-01-01T18:00"
+   "last_modified": "Fri, 01 Jan 2027 10:50:34 GMT",
+   "last_success": "2027-01-01T20:40:47+09:00",
+   "source_time": "2027-01-01T19:00"
   },
   "pre1h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 11:20:56 GMT",
-   "last_success": "2027-01-01T20:30:55+09:00",
-   "source_time": "2027-01-01T20:00"
+   "last_modified": "Fri, 01 Jan 2027 11:30:57 GMT",
+   "last_success": "2027-01-01T20:40:50+09:00",
+   "source_time": "2027-01-01T20:10"
   },
   "pre24h00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 11:20:53 GMT",
-   "last_success": "2027-01-01T20:30:57+09:00",
-   "source_time": "2027-01-01T20:00"
+   "last_modified": "Fri, 01 Jan 2027 11:30:54 GMT",
+   "last_success": "2027-01-01T20:40:51+09:00",
+   "source_time": "2027-01-01T20:10"
   },
   "predaily00": {
    "etag": "",
    "fail_count": 0,
-   "last_modified": "Fri, 01 Jan 2027 11:20:54 GMT",
+   "last_modified": "Fri, 01 Jan 2027 11:30:54 GMT",
    "last_success": "2027-01-01T20:30:58+09:00",
    "source_time": "2027-01-01T20:00"
   },
