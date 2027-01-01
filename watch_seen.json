@@ -1,7 +1,14 @@
 {
 "bodies": {},
 "pending": {},
-"topics": {},
+"topics": {
+"大雪": {
+"東海": "2027-01-01T20:00:38.247030+00:00"
+},
+"高波・大雪・落雷": {
+"北陸": "2027-01-01T20:00:38.247030+00:00"
+}
+},
 "urls": {
 "https://www.data.jma.go.jp/developer/xml/data/20261229203612_0_VPCJ50_270000.xml": "2026-12-29T20:40:27.994941+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230020006_0_VPCJ50_016000.xml": "2026-12-30T02:10:38.992356+00:00",
@@ -134,6 +141,8 @@
 "https://www.data.jma.go.jp/developer/xml/data/20270101121014_0_VPFJ50_040000.xml": "2027-01-01T12:20:23.631202+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270101121420_0_VPFJ50_011000.xml": "2027-01-01T12:20:23.631202+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270101121741_0_VPCJ50_016000.xml": "2027-01-01T12:20:23.631202+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20270101195019_0_VPCJ50_230000.xml": "2027-01-01T20:00:38.247030+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20270101195616_0_VPCJ50_150000.xml": "2027-01-01T20:00:38.247030+00:00",
 "https://www.youtube.com/watch?v=vsKzpm3quyc": "2026-12-31T04:40:26.979375+00:00"
 }
 }
