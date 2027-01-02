@@ -12,6 +12,16 @@
 "topic": "暴風雪・高波",
 "updated": "2027-01-02T08:06:13Z",
 "url": "https://www.data.jma.go.jp/developer/xml/data/20270102080613_0_VPFJ50_017000.xml"
+},
+"https://www.data.jma.go.jp/developer/xml/data/20270102081616_0_VPFJ50_011000.xml": {
+"author": "稚内地方気象台",
+"content": "【宗谷地方気象解説情報（暴風雪・高波）】宗谷地方では、引き続き３日明け方にかけて猛ふぶきや吹きだまりによる交通障害、暴風に警戒してください。また、引き続き２日夜遅くにかけて高波に警戒してください。",
+"held": "2027-01-02T08:20:23.297611+00:00",
+"tier": "B",
+"title": "府県気象情報",
+"topic": "暴風雪・高波",
+"updated": "2027-01-02T08:16:15Z",
+"url": "https://www.data.jma.go.jp/developer/xml/data/20270102081616_0_VPFJ50_011000.xml"
 }
 },
 "topics": {
@@ -27,6 +37,7 @@
 "岩手": "2027-01-02T07:30:31.699857+00:00"
 },
 "暴風雪・高波": {
+"宗谷": "2027-01-02T08:20:23.297611+00:00",
 "渡島・檜山": "2027-01-02T08:10:23.563373+00:00",
 "秋田": "2027-01-02T07:30:31.699857+00:00",
 "網走・北見・紋別": "2027-01-02T07:40:23.233554+00:00",
@@ -47,8 +58,6 @@
 }
 },
 "urls": {
-"https://www.data.jma.go.jp/developer/xml/data/20261230080624_0_VPFJ50_015000.xml": "2026-12-30T08:10:28.060082+00:00",
-"https://www.data.jma.go.jp/developer/xml/data/20261230080655_0_VPFJ50_430000.xml": "2026-12-30T08:10:28.060082+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230081842_0_VPFJ50_060000.xml": "2026-12-30T08:20:45.679687+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230082028_0_VPFJ50_440000.xml": "2026-12-30T08:30:07.936919+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20261230195144_0_VPZJ50_010000.xml": "2026-12-30T20:00:45.056869+00:00",
@@ -197,6 +206,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20270102073820_0_VPFJ50_012000.xml": "2027-01-02T07:40:23.233554+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270102075503_0_VPZJ50_010000.xml": "2027-01-02T08:00:40.573973+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270102080613_0_VPFJ50_017000.xml": "2027-01-02T08:10:23.563373+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20270102081616_0_VPFJ50_011000.xml": "2027-01-02T08:20:23.297611+00:00",
 "https://www.youtube.com/watch?v=vsKzpm3quyc": "2026-12-31T04:40:26.979375+00:00"
 }
 }
