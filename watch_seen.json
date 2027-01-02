@@ -6,6 +6,9 @@
 "topics": {
 "大雪": {
 "九州北部": "2027-01-02T02:00:41.234994+00:00"
+},
+"高波・大雪・暴風雪": {
+"新潟": "2027-01-02T02:10:26.260493+00:00"
 }
 },
 "urls": {
@@ -160,6 +163,7 @@
 "https://www.data.jma.go.jp/developer/xml/data/20270101222107_0_VPFJ50_015000.xml": "2027-01-01T22:30:42.357212+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270102005806_0_VPBS50_070000.xml": "2027-01-02T01:00:51.355491+00:00",
 "https://www.data.jma.go.jp/developer/xml/data/20270102015753_0_VPCJ50_400000.xml": "2027-01-02T02:00:41.234994+00:00",
+"https://www.data.jma.go.jp/developer/xml/data/20270102020745_0_VPFJ50_150000.xml": "2027-01-02T02:10:26.260493+00:00",
 "https://www.youtube.com/watch?v=vsKzpm3quyc": "2026-12-31T04:40:26.979375+00:00"
 }
 }
